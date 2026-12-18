@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-seite="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<!-- Nur Dark (Holger 18.12.): der Artifact-Rahmen setzt data-theme nach seinem Thema, hier zurück auf dark -->
+<script>{const h=document.documentElement,f=()=>{if(h.dataset.theme!=='dark')h.dataset.theme='dark'};f();new MutationObserver(f).observe(h,{attributes:true,attributeFilter:['data-theme']})}</script>
+<title>Lens Day at KLT · neoStudio</title>
+<meta name="claude:search" content="Bildvergleich von 54 Kinoobjektiven aus einem Lens Day bei KLT Rental. Man wählt Hersteller und Linse und klickt sich durch fünf Standbilder je Linse: offene Blende, Blende 2.8, Flare und zwei Close-Focus-Bilder. Dunkle Galerie mit großen Bildern und Herstellerkarten.">
+<meta name="description" content="Lens Day at KLT Rental: cine lenses side by side, same set, same moments.">
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Teilen-Vorschau (Holger 19.12.); en.html/zh.html bekommen beim Bau übersetzte Titel/Beschreibung -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="neoStudio">
+<meta property="og:title" content="Lens Day at KLT · neoStudio">
+<meta property="og:description" content="Lens Day at KLT Rental: cine lenses side by side, same set, same moments.">
+<meta property="og:url" content="https://lens-day.vercel.app/en.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://lens-day.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lens Day · 54 Cine Lenses · KLT Rental">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lens-day.vercel.app/og.jpg">
+<link rel="alternate" hreflang="de" href="https://lens-day.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://lens-day.vercel.app/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lens-day.vercel.app/zh.html">
+<link rel="stylesheet" href="ui/tokens.css">
+<link rel="stylesheet" href="ui/marke.css">
+<link rel="stylesheet" href="seite.css">
+</head>
+<body>
+<header class="kopf">
+  <a class="kopf__marke" href="#" aria-label="neoStudio, back to top" data-ta="zum_anfang"><img src="logo.png" alt="" width="32" height="32"><span class="marke-titel">neoStudio</span></a>
+  <span class="kopf__anlass marke-klappe">LENS DAY · KLT RENTAL</span>
+  <div class="sprache" role="group" aria-label="Language" data-ta="sprache">
+    <button class="chip" data-sprache="de" lang="de" aria-label="Deutsch">DE</button><button class="chip" data-sprache="en" lang="en" aria-label="English">EN</button><button class="chip" data-sprache="zh" lang="zh-Hans" aria-label="简体中文">中文</button>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h1 class="marke-titel">Lens Day</h1>
+  </section>
+
+  <nav class="hersteller" id="hersteller" aria-label="Manufacturers" data-ta="hersteller"></nav>
+
+  <section class="buehne">
+    <div class="sucher">
+      <figure class="sucher__bild">
+        <img id="bild" alt="">
+        <button class="sucher__pfeil sucher__pfeil--zurueck" id="zurueck" aria-label="Previous moment" data-ta="zurueck">‹</button>
+        <button class="sucher__pfeil sucher__pfeil--vor" id="vor" aria-label="Next moment" data-ta="vor">›</button>
+        <button class="sucher__zoom" id="zoom" aria-pressed="false" data-tt="zoom" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
+      </figure>
+      <div class="momente" id="momente" role="tablist" aria-label="Moments" data-ta="momente"></div>
+    </div>
+
+    <aside class="karte" id="karte">
+      <div class="karte__kopf">
+        <h2 class="karte__titel" id="titel" aria-live="polite"></h2>
+        <div class="karte__werte">
+          <div><span data-t="brennweite">Focal length</span><b id="w-brennweite"></b></div>
+          <div><span data-t="blende">Aperture</span><b id="w-blende"></b></div>
+          <div><span data-t="video">Video</span><b id="w-video"></b></div>
+        </div>
+        <p class="karte__breathing" id="w-breathing" hidden></p>
+      </div>
+      <div class="karte__linsen" id="linsen" role="group" aria-label="Lenses" data-ta="linsen"></div>
+      <dl class="karte__fakten" id="fakten"></dl>
+      <div class="karte__text" id="text"></div>
+    </aside>
+  </section>
+
+  <section class="vergleich" aria-labelledby="v-titel">
+    <div class="vergleich__kopf">
+      <h2 class="marke-titel" id="v-titel" data-t="vergleich">Comparison</h2>
+      <p data-t="vergleich_text">Two lenses, the same moment. Drag the divider.</p>
+    </div>
+    <figure class="vergleich__bild" id="v-bild">
+      <img id="v-a" alt="">
+      <div class="vergleich__b"><img id="v-b" alt=""></div>
+      <div class="vergleich__linie" aria-hidden="true"></div>
+      <span class="vergleich__schild" id="v-schild-a" aria-hidden="true"></span>
+      <span class="vergleich__schild vergleich__schild--b" id="v-schild-b" aria-hidden="true"></span>
+      <button class="sucher__zoom" id="v-zoom" aria-pressed="false" data-tt="zoom" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
+      <input type="range" id="v-regler" min="0" max="100" value="50" aria-label="Divider between left and right lens" data-ta="trennlinie">
+    </figure>
+    <div class="vergleich__wahl">
+      <label class="wahl"><span data-t="links">Left</span><select id="v-wahl-a"></select></label>
+      <div class="chips" id="v-momente" role="group" aria-label="Moment to compare" data-ta="moment_vergleich"></div>
+      <label class="wahl wahl--rechts"><span data-t="rechts">Right</span><select id="v-wahl-b"></select></label>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <span class="marke-titel">neoStudio</span>
+  <span data-t="fuss">Lens Day at KLT Rental. The same set for every lens.</span>
+</footer>
+<script src="seite.js"></script>
+</body>
+</html>

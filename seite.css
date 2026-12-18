@@ -160,3 +160,10 @@ video { max-width: 100%; }
 @media (min-width: 1101px) { .sucher { position: sticky; top: 72px; } }
 @media (max-width: 760px) { .kachel { aspect-ratio: 16 / 5; } }
 .buehne { scroll-margin-top: 80px; }   /* fester Kopf verdeckt sonst den Bildanfang nach dem Sprung */
+
+/* Holger 19.12.: Sprachwahl DE / EN / 中文, auch auf dem iPhone sichtbar (Anlass-Zeile weicht dort) */
+.sprache { display: flex; gap: 4px; }
+.sprache .chip { min-width: 44px; padding: 8px 10px; font-size: 13px; letter-spacing: .04em; }
+.kopf__anlass { margin-left: auto; margin-right: 16px; }
+/* Chinesische Zeichen nicht sperren (Prüfer 19.12.) */
+:lang(zh-Hans) .karte__werte span, :lang(zh-Hans) .karte__fakten dt, :lang(zh-Hans) .karte__text h3, :lang(zh-Hans) .wahl span, :lang(zh-Hans) .vergleich__kopf h2 { letter-spacing: 0; }

@@ -10,14 +10,34 @@
 <meta name="claude:search" content="Bildvergleich von 54 Kinoobjektiven aus einem Lens Day bei KLT Rental. Man wählt Hersteller und Linse und klickt sich durch fünf Standbilder je Linse: offene Blende, Blende 2.8, Flare und zwei Close-Focus-Bilder. Dunkle Galerie mit großen Bildern und Herstellerkarten.">
 <meta name="description" content="Lens Day bei KLT Rental: Objektive im direkten Vergleich, gleiches Set, gleiche Momente.">
 <link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Teilen-Vorschau (Holger 19.12.); en.html/zh.html bekommen beim Bau übersetzte Titel/Beschreibung -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="neoStudio">
+<meta property="og:title" content="Lens Day bei KLT · neoStudio">
+<meta property="og:description" content="Lens Day bei KLT Rental: Objektive im direkten Vergleich, gleiches Set, gleiche Momente.">
+<meta property="og:url" content="https://lens-day.vercel.app/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://lens-day.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lens Day · 54 Cine Lenses · KLT Rental">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lens-day.vercel.app/og.jpg">
+<link rel="alternate" hreflang="de" href="https://lens-day.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://lens-day.vercel.app/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://lens-day.vercel.app/zh.html">
 <link rel="stylesheet" href="ui/tokens.css">
 <link rel="stylesheet" href="ui/marke.css">
 <link rel="stylesheet" href="seite.css">
 </head>
 <body>
 <header class="kopf">
-  <a class="kopf__marke" href="#" aria-label="neoStudio, zum Anfang"><img src="logo.png" alt="" width="32" height="32"><span class="marke-titel">neoStudio</span></a>
+  <a class="kopf__marke" href="#" aria-label="neoStudio, zum Anfang" data-ta="zum_anfang"><img src="logo.png" alt="" width="32" height="32"><span class="marke-titel">neoStudio</span></a>
   <span class="kopf__anlass marke-klappe">LENS DAY · KLT RENTAL</span>
+  <div class="sprache" role="group" aria-label="Sprache" data-ta="sprache">
+    <button class="chip" data-sprache="de" lang="de" aria-label="Deutsch">DE</button><button class="chip" data-sprache="en" lang="en" aria-label="English">EN</button><button class="chip" data-sprache="zh" lang="zh-Hans" aria-label="简体中文">中文</button>
+  </div>
 </header>
 
 <main>
@@ -25,30 +45,30 @@
     <h1 class="marke-titel">Lens Day</h1>
   </section>
 
-  <nav class="hersteller" id="hersteller" aria-label="Hersteller"></nav>
+  <nav class="hersteller" id="hersteller" aria-label="Hersteller" data-ta="hersteller"></nav>
 
   <section class="buehne">
     <div class="sucher">
       <figure class="sucher__bild">
         <img id="bild" alt="">
-        <button class="sucher__pfeil sucher__pfeil--zurueck" id="zurueck" aria-label="Vorheriger Moment">‹</button>
-        <button class="sucher__pfeil sucher__pfeil--vor" id="vor" aria-label="Nächster Moment">›</button>
-        <button class="sucher__zoom" id="zoom" aria-pressed="false" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
+        <button class="sucher__pfeil sucher__pfeil--zurueck" id="zurueck" aria-label="Vorheriger Moment" data-ta="zurueck">‹</button>
+        <button class="sucher__pfeil sucher__pfeil--vor" id="vor" aria-label="Nächster Moment" data-ta="vor">›</button>
+        <button class="sucher__zoom" id="zoom" aria-pressed="false" data-tt="zoom" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
       </figure>
-      <div class="momente" id="momente" role="tablist" aria-label="Momente"></div>
+      <div class="momente" id="momente" role="tablist" aria-label="Momente" data-ta="momente"></div>
     </div>
 
     <aside class="karte" id="karte">
       <div class="karte__kopf">
         <h2 class="karte__titel" id="titel" aria-live="polite"></h2>
         <div class="karte__werte">
-          <div><span>Brennweite</span><b id="w-brennweite"></b></div>
-          <div><span>Blende</span><b id="w-blende"></b></div>
-          <div><span>Video</span><b id="w-video"></b></div>
+          <div><span data-t="brennweite">Brennweite</span><b id="w-brennweite"></b></div>
+          <div><span data-t="blende">Blende</span><b id="w-blende"></b></div>
+          <div><span data-t="video">Video</span><b id="w-video"></b></div>
         </div>
         <p class="karte__breathing" id="w-breathing" hidden></p>
       </div>
-      <div class="karte__linsen" id="linsen" role="group" aria-label="Linsen"></div>
+      <div class="karte__linsen" id="linsen" role="group" aria-label="Linsen" data-ta="linsen"></div>
       <dl class="karte__fakten" id="fakten"></dl>
       <div class="karte__text" id="text"></div>
     </aside>
@@ -56,8 +76,8 @@
 
   <section class="vergleich" aria-labelledby="v-titel">
     <div class="vergleich__kopf">
-      <h2 class="marke-titel" id="v-titel">Vergleich</h2>
-      <p>Zwei Linsen, derselbe Moment. Trennlinie ziehen.</p>
+      <h2 class="marke-titel" id="v-titel" data-t="vergleich">Vergleich</h2>
+      <p data-t="vergleich_text">Zwei Linsen, derselbe Moment. Trennlinie ziehen.</p>
     </div>
     <figure class="vergleich__bild" id="v-bild">
       <img id="v-a" alt="">
@@ -65,20 +85,20 @@
       <div class="vergleich__linie" aria-hidden="true"></div>
       <span class="vergleich__schild" id="v-schild-a" aria-hidden="true"></span>
       <span class="vergleich__schild vergleich__schild--b" id="v-schild-b" aria-hidden="true"></span>
-      <button class="sucher__zoom" id="v-zoom" aria-pressed="false" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
-      <input type="range" id="v-regler" min="0" max="100" value="50" aria-label="Trennlinie zwischen linker und rechter Linse">
+      <button class="sucher__zoom" id="v-zoom" aria-pressed="false" data-tt="zoom" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
+      <input type="range" id="v-regler" min="0" max="100" value="50" aria-label="Trennlinie zwischen linker und rechter Linse" data-ta="trennlinie">
     </figure>
     <div class="vergleich__wahl">
-      <label class="wahl"><span>Links</span><select id="v-wahl-a"></select></label>
-      <div class="chips" id="v-momente" role="group" aria-label="Moment im Vergleich"></div>
-      <label class="wahl wahl--rechts"><span>Rechts</span><select id="v-wahl-b"></select></label>
+      <label class="wahl"><span data-t="links">Links</span><select id="v-wahl-a"></select></label>
+      <div class="chips" id="v-momente" role="group" aria-label="Moment im Vergleich" data-ta="moment_vergleich"></div>
+      <label class="wahl wahl--rechts"><span data-t="rechts">Rechts</span><select id="v-wahl-b"></select></label>
     </div>
   </section>
 </main>
 
 <footer class="fuss">
   <span class="marke-titel">neoStudio</span>
-  <span>Lens Day bei KLT Rental. Gleiches Set für jede Linse.</span>
+  <span data-t="fuss">Lens Day bei KLT Rental. Gleiches Set für jede Linse.</span>
 </footer>
 <script src="seite.js"></script>
 </body>
