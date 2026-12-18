@@ -109,7 +109,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .wahl { display: grid; gap: 4px; }
 .wahl span { font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
 .wahl select { min-height: 44px; padding: 8px 12px; font: inherit; color: var(--marke-text); background: var(--karte-flaeche);
-  border: 1px solid var(--ui-line); border-top: var(--karte-kante); border-radius: 0; }
+  border: 1px solid var(--ui-line); border-top: var(--karte-kante); border-radius: 0; appearance: none; -webkit-appearance: none; padding-right: 48px; }
+
+.wahl { position: relative; }
+.wahl::after { content: ""; position: absolute; right: 22px; bottom: 19px; width: 8px; height: 8px; pointer-events: none;
+  border-right: 1.5px solid var(--marke-leise); border-bottom: 1.5px solid var(--marke-leise); transform: rotate(45deg); }
 .chips { grid-column: 1 / -1; order: 3; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .chip { min-height: 44px; padding: 8px 16px; border: 1px solid var(--ui-line); border-radius: 999px; background: none; font-size: 14px; color: var(--marke-leise); }
 .chip:hover { background: var(--ui-raised); }
