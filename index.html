@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<script>{const h=document.documentElement,f=()=>{if(h.dataset.theme!=='dark')h.dataset.theme='dark'};f();new MutationObserver(f).observe(h,{attributes:true,attributeFilter:['data-theme']})}</script>
+<title>Lens Day bei KLT · neoStudio</title>
+<meta name="claude:search" content="Bildvergleich von 54 Kinoobjektiven aus einem Lens Day bei KLT Rental. Man wählt Hersteller und Linse und klickt sich durch fünf Standbilder je Linse: offene Blende, Blende 2.8, Flare und zwei Close-Focus-Bilder. Dunkle Galerie mit großen Bildern und Herstellerkarten.">
+<meta name="description" content="Lens Day bei KLT Rental: Objektive im direkten Vergleich, gleiches Set, gleiche Momente.">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="ui/tokens.css">
+<link rel="stylesheet" href="ui/marke.css">
+<link rel="stylesheet" href="seite.css">
+</head>
+<body>
+<header class="kopf">
+  <a class="kopf__marke" href="#" aria-label="neoStudio, zum Anfang"><img src="logo.png" alt="" width="32" height="32"><span class="marke-titel">neoStudio</span></a>
+  <span class="kopf__anlass marke-klappe">LENS DAY · KLT RENTAL</span>
+</header>
+
+<main>
+  <section class="intro">
+    <h1 class="marke-titel">Lens Day</h1>
+  </section>
+
+  <nav class="hersteller" id="hersteller" aria-label="Hersteller"></nav>
+
+  <section class="buehne">
+    <div class="sucher">
+      <figure class="sucher__bild">
+        <img id="bild" alt="">
+        <button class="sucher__pfeil sucher__pfeil--zurueck" id="zurueck" aria-label="Vorheriger Moment">‹</button>
+        <button class="sucher__pfeil sucher__pfeil--vor" id="vor" aria-label="Nächster Moment">›</button>
+      </figure>
+      <div class="momente" id="momente" role="tablist" aria-label="Momente"></div>
+    </div>
+
+    <aside class="karte" id="karte">
+      <div class="karte__kopf">
+        <h2 class="karte__titel" id="titel" aria-live="polite"></h2>
+        <div class="karte__werte">
+          <div><span>Brennweite</span><b id="w-brennweite"></b></div>
+          <div><span>Blende</span><b id="w-blende"></b></div>
+          <div><span>Video</span><b id="w-video"></b></div>
+        </div>
+      </div>
+      <div class="karte__linsen" id="linsen" role="group" aria-label="Linsen"></div>
+      <dl class="karte__fakten" id="fakten"></dl>
+      <div class="karte__text" id="text"></div>
+    </aside>
+  </section>
+
+  <section class="vergleich" aria-labelledby="v-titel">
+    <div class="vergleich__kopf">
+      <h2 class="marke-titel" id="v-titel">Vergleich</h2>
+      <p>Zwei Linsen, derselbe Moment. Trennlinie ziehen.</p>
+    </div>
+    <figure class="vergleich__bild" id="v-bild">
+      <img id="v-a" alt="">
+      <img id="v-b" alt="">
+      <div class="vergleich__linie" aria-hidden="true"></div>
+      <span class="vergleich__schild" id="v-schild-a" aria-hidden="true"></span>
+      <span class="vergleich__schild vergleich__schild--b" id="v-schild-b" aria-hidden="true"></span>
+      <input type="range" id="v-regler" min="0" max="100" value="50" aria-label="Trennlinie zwischen linker und rechter Linse">
+    </figure>
+    <div class="vergleich__wahl">
+      <label class="wahl"><span>Links</span><select id="v-wahl-a"></select></label>
+      <div class="chips" id="v-momente" role="group" aria-label="Moment im Vergleich"></div>
+      <label class="wahl wahl--rechts"><span>Rechts</span><select id="v-wahl-b"></select></label>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <span class="marke-titel">neoStudio</span>
+  <span>Lens Day bei KLT Rental. Gleiches Set für jede Linse.</span>
+</footer>
+<script src="seite.js"></script>
+</body>
+</html>

@@ -1,0 +1,1953 @@
+[
+ {
+  "id": "cooke",
+  "name": "Cooke",
+  "serien": [
+   {
+    "id": "s4ff",
+    "marke": "Cooke",
+    "serie": "S4FF",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595697/9616ea47fd"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595703/302d86f39d"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595702/64feb268c3"
+     }
+    ],
+    "brennweiten_verfuegbar": "18, 25, 35, 50, 75, 100 mm",
+    "lichtstaerke": "T2.0 (T2–T16)",
+    "bildkreis": "Full Frame (36x24 mm, Diagonale 43,27 mm)",
+    "gewicht": null,
+    "mount": "PL (LPL optional)",
+    "besonderheiten": "Neu (Okt. 2026) entwickelte Full-Frame-Version des S4/i-Looks, kein Rehousing des S35-S4; gemeinsamer Frontdurchmesser 87 mm, /i-Metadaten.",
+    "charakter": "Klassischer Cooke-Look: warme, weiche Hauttöne, sanfter Kontrast, kontrollierte Flares, rundes unaufdringliches Bokeh.",
+    "quellen": [
+     "https://www.cined.com/cooke-s4-ff-i-announced-full-frame-t2-0-primes-385mm-average-close-focus-87mm-front-diameter/",
+     "https://petapixel.com/2026/10/22/cooke-brings-its-legendary-s4-i-s35-lenses-to-full-frame-cinema-cameras/",
+     "https://www.newsshooter.com/2026/10/20/cooke-s4-ff-i/"
+    ]
+   },
+   {
+    "id": "ap3",
+    "marke": "Cooke",
+    "serie": "AP3",
+    "linsen": [
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T2.4",
+      "momente": [
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595484/c1790b2640"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.4",
+      "momente": [
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595545/e5e175e0e8"
+     },
+     {
+      "id": "85mm",
+      "brennweite": "85mm",
+      "blende": "T2.4",
+      "momente": [
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595549/4b22c94851"
+     }
+    ],
+    "brennweiten_verfuegbar": "32, 40, 50, 75, 85 Macro, 100, 135, 180 mm",
+    "lichtstaerke": "T2.3 (85 Macro T2.8)",
+    "bildkreis": "Full Frame plus (über 36x24 mm)",
+    "gewicht": "ca. 3,5–5 kg (50 mm ca. 4 kg, 135 mm ca. 5 kg)",
+    "mount": "PL",
+    "besonderheiten": "1.8x Squeeze",
+    "charakter": "Klassischer Cooke-Anamorph: warm, weiche Hauttöne, kontrollierte blaue Streaks, ovales Bokeh, sanfter Kontrast; SF-Variante mit stärkeren Flares.",
+    "quellen": [
+     "https://cookeoptics.com/wp-content/uploads/2022/10/COOKE_Anamorphic-i-Full-Frame_Specification_110222.pdf",
+     "https://nofilmschool.com/cooke-85mm-macro-anamorphic",
+     "https://www.adorama.com/coeaff50.html"
+    ]
+   },
+   {
+    "id": "panchro-classic",
+    "marke": "Cooke",
+    "serie": "Panchro Classic",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.2",
+      "momente": [
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595548/3c2bed4813"
+     },
+     {
+      "id": "32mm",
+      "brennweite": "32mm",
+      "blende": "T2.2",
+      "momente": [
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595572/82645851c5"
+     }
+    ],
+    "brennweiten_verfuegbar": "18, 21, 25, 32, 40, 50, 65 Macro, 75, 100, 135, 152 mm (Serie 18–152 mm, 12 Objektive)",
+    "lichtstaerke": "T2.2 (65 T2.4, 100 T2.6, 135 T2.8, 152 T3)",
+    "bildkreis": "Full Frame (36 x 24 mm)",
+    "gewicht": "ca. 1,4–2,8 kg (50 mm 1,5 kg, 75 mm 1,8 kg)",
+    "mount": "PL",
+    "besonderheiten": "Nachbau des historischen Speed-Panchro-Looks mit moderner Mechanik und /i-Metadaten.",
+    "charakter": "Vintage-Look mit niedrigem Kontrast, weichen Highlights, warmen Farben, charakteristischen Flares und leichtem Glow bei Offenblende.",
+    "quellen": [
+     "https://cookeoptics.com/wp-content/uploads/2021/12/PANCHRO_Specs.pdf",
+     "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/cooke-panchro-classic-full-frame-prime-lenses",
+     "https://www.bhphotovideo.com/c/product/1345526-REG/cooke_ckepc_50_50mm_panchro_i_classic.html"
+    ]
+   },
+   {
+    "id": "sp3",
+    "marke": "Cooke",
+    "serie": "SP3",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.4",
+      "momente": [
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595709/b92da6c250"
+     },
+     {
+      "id": "32mm",
+      "brennweite": "32mm",
+      "blende": "T2.4",
+      "momente": [
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595760/2d7eb90add"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.4",
+      "momente": [
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595788/27355c9327"
+     }
+    ],
+    "brennweiten_verfuegbar": "25, 32, 50, 75, 100 mm",
+    "lichtstaerke": "T2.4 (T2.4–T16)",
+    "bildkreis": "Full Frame (S35 kompatibel)",
+    "gewicht": "ca. 0,5–0,58 kg (25 mm 575 g, übrige 500–520 g)",
+    "mount": "PL (E fest, RF/L/M als Zubehör)",
+    "besonderheiten": "Kompakt, Front 64 mm, 9 Lamellen Iris, 0.8-MOD-Zahnräder.",
+    "charakter": "Cooke-Look mit leichtem Vintage-Einschlag: weich, warme Hauttöne, sanfte Flares, ruhiges Bokeh.",
+    "quellen": [
+     "https://cookeoptics.com/wp-content/uploads/2023/08/COOKE_SP3_Specification_022924.pdf",
+     "https://www.keslowcamera.com/gear/cooke-sp3-primes",
+     "https://petapixel.com/2023/09/05/cookes-sp3-lenses-bring-vintage-cooke-look-to-modern-cameras"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "arri",
+  "name": "ARRI",
+  "serien": [
+   {
+    "id": "enso",
+    "marke": "ARRI",
+    "serie": "Enso",
+    "linsen": [
+     {
+      "id": "24mm",
+      "brennweite": "24mm",
+      "blende": "T2.1",
+      "momente": [
+       {
+        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256594991/629ec244df"
+     },
+     {
+      "id": "47mm",
+      "brennweite": "47mm",
+      "blende": "T2.1",
+      "momente": [
+       {
+        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256594990/c0d6ee09f1"
+     }
+    ],
+    "brennweiten_verfuegbar": "10.5, 14, 18, 21, 24, 28, 32, 40, 47, 58, 75, 105, 150, 250 mm (+350/500 mit Extender)",
+    "lichtstaerke": "T2.1 (10.5 mm T2.8, 14 mm T2.5, 150/250 mm T2.5/T2.8)",
+    "bildkreis": "Large Format (ca. 43 mm)",
+    "gewicht": "ca. 1,4 kg (21 mm) bis 2,3 kg (10.5 mm)",
+    "mount": "LPL (LDS/ /i)",
+    "besonderheiten": "Abstimmbar (tuneable) LF-Primes, 14 Brennweiten, Frontdurchmesser meist 95 mm, gleiche Zahnringlage.",
+    "charakter": "Moderner, sauberer ARRI-Look mit sanftem Kontrast und neutralen Farben; wegen Tuning anpassbar (Flare, Bokeh), eher sanft als clinical.",
+    "quellen": [
+     "https://www.arri.com/en/cine-lenses/enso-prime-lenses/enso-lenses-technical-data",
+     "https://www.bhphotovideo.com/c/product/1879090-REG/arri_kk_0053525_enso_prime_58mm_t2_1.html",
+     "https://www.keslowcamera.com/gear/arri-enso-prime-lenses/"
+    ]
+   },
+   {
+    "id": "signature-prime",
+    "marke": "ARRI",
+    "serie": "Signature Prime",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T1.8",
+      "momente": [
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256594989/d2a1f8684a"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T1.8",
+      "momente": [
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256594996/9ee7ba86dd"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T1.8",
+      "momente": [
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595149/c124baf56a"
+     }
+    ],
+    "brennweiten_verfuegbar": "12, 15, 18, 21, 25, 29, 35, 40, 47, 58, 75, 95, 125, 150, 200, 280 mm",
+    "lichtstaerke": "T1.8 (bis 150 mm), 200 mm T2.5, 280 mm T2.8",
+    "bildkreis": "Large Format (ca. 46 mm)",
+    "gewicht": "ca. 1,8 kg (47 mm) bis ca. 2,8 kg (12 mm)",
+    "mount": "LPL",
+    "besonderheiten": "Für ALEXA LF entwickelt, 16 Brennweiten, große Frontelemente (meist 114 mm), /i und LDS.",
+    "charakter": "Sehr weicher, organischer Look mit sanftem Kontrastabfall, schöne Hauttöne, große cremige Bokeh, Flares eher ruhig.",
+    "quellen": [
+     "https://www.keslowcamera.com/gear/arri-signature-primes/",
+     "https://www.bhphotovideo.com/c/product/1389617-REG/arri_kk_0019104_arri_signature_prime_47_t1_8.html",
+     "https://www.provideocoalition.com/quick-look-signature-primes/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "atlas",
+  "name": "Atlas",
+  "serien": [
+   {
+    "id": "mercury",
+    "marke": "Atlas",
+    "serie": "Mercury",
+    "linsen": [
+     {
+      "id": "36mm",
+      "brennweite": "36mm",
+      "blende": "T2.2",
+      "momente": [
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595164/173823e644"
+     },
+     {
+      "id": "42mm",
+      "brennweite": "42mm",
+      "blende": "T2.2",
+      "momente": [
+       {
+        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595167/ff5f851dea"
+     },
+     {
+      "id": "54mm",
+      "brennweite": "54mm",
+      "blende": "T2.2",
+      "momente": [
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595190/736fb71844"
+     }
+    ],
+    "brennweiten_verfuegbar": "36, 42, 54, 72, 95, 138 mm",
+    "lichtstaerke": "T2.2 (T2.2–T16)",
+    "bildkreis": "Full Frame (36.7 x 25.54 mm)",
+    "gewicht": "ca. 1,1–1,3 kg (36 mm 1,2 kg, 42 mm 1,1 kg, 54 mm ca. 1,3 kg)",
+    "mount": "PL",
+    "besonderheiten": "1.5x Anamorphot, Frontdurchmesser 95 mm, Close Focus 0,45–0,75 m.",
+    "charakter": "Anamorphotischer Look mit kontrolliertem Kontrast, horizontale blaue Streaks, ovales Bokeh, moderate Verzeichnung, recht sauber und modern.",
+    "quellen": [
+     "https://atlaslensco.com/pages/mercury-series-anamorphic-lenses",
+     "https://www.keslowcamera.com/gear/atlas-mercury-anamorphic-primes/",
+     "https://www.redsharknews.com/atlas-adds-54mm-95mm-and-138mm-to-mercury-series-lenses"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "blazar",
+  "name": "Blazar",
+  "serien": [
+   {
+    "id": "mantis",
+    "marke": "Blazar",
+    "serie": "Mantis",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.4",
+      "momente": [
+       {
+        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595282/bb245868f2"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595294/7004d69591"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595295/35a613ad2c"
+     },
+     {
+      "id": "75mm",
+      "brennweite": "75mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595336/f1298dc0f6"
+     }
+    ],
+    "brennweiten_verfuegbar": "25, 35, 50, 75, 100, 135 mm",
+    "lichtstaerke": "T2.0 (35/50/75), T2.4 (25/100), T3.2 (135)",
+    "bildkreis": "Full Frame (36 x 24 mm)",
+    "gewicht": "ca. 0,8 kg (1,7 lb)",
+    "mount": "PL, E, EF, L, RF, Z (wechselbar)",
+    "besonderheiten": "Leichte 1.33x Anamorphoten, 80 mm Front, 77 mm Filtergewinde; Squeeze real eher ca. 1,4x.",
+    "charakter": "Dezent anamorphotisch mit Streaks und leicht ovalem Bokeh, relativ sauber, geringe Verzeichnung, weiche Abbildung.",
+    "quellen": [
+     "https://cined.com/blazar-mantis-1-33x-anamorphic-full-frame-lightweight-lens-series-announced",
+     "https://www.newsshooter.com/2025/04/06/blazar-lens-mantis-1-33x-anamorphic-lenses-first-look/",
+     "https://www.rubbermonkey.co.nz/Blazar-MANTIS-75mm-T2-0-1-33x-Anamorphic-Lens-ARRI-PL"
+    ]
+   },
+   {
+    "id": "remus",
+    "marke": "Blazar",
+    "serie": "Remus",
+    "linsen": [
+     {
+      "id": "33mm",
+      "brennweite": "33mm",
+      "blende": "T1.8",
+      "momente": [
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595433/a326046bf8"
+     },
+     {
+      "id": "45mm",
+      "brennweite": "45mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595434/1df5876659"
+     },
+     {
+      "id": "65mm",
+      "brennweite": "65mm",
+      "blende": "T2.0",
+      "momente": [
+       {
+        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595462/0ddbca0e8e"
+     }
+    ],
+    "brennweiten_verfuegbar": "33, 35, 45, 50, 65, 85, 100, 125 mm",
+    "lichtstaerke": "T1.6 (35 S35) bis T4.0 (125); 33 T1.8, 45/50/65 T2.0, 85/100 T2.8",
+    "bildkreis": "Full Frame (36 x 24 mm); 35 mm nur S35",
+    "gewicht": "ca. 0,7–0,8 kg (45 mm 720 g, 65 mm 782 g)",
+    "mount": "PL, EF",
+    "besonderheiten": "Frontanamorphoten mit 1.5x, kaum große Hinterlinse (speedboosterbar), erhältlich mit Silver/Blue Flare.",
+    "charakter": "Charaktervoller Budget-Anamorph: kräftige Streaks, deutliche Flares, ovales Bokeh, leicht weich mit Randabfall, warm-neutral.",
+    "quellen": [
+     "https://www.provideocoalition.com/review-blazar-remus-1-5x-anamorphic-lenses/",
+     "https://www.cined.com/blazar-remus-1-5x-anamorphic-lens-series-announced/",
+     "https://www.newsshooter.com/2024/07/01/blazar-remus-s35-35mm-t1-6-1-5x-anamorphic-lens-review/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zero-optics",
+  "name": "Zero Optics",
+  "serien": [
+   {
+    "id": "zero-fd",
+    "marke": "Canon",
+    "serie": "Zero FD",
+    "linsen": [
+     {
+      "id": "24mm",
+      "brennweite": "24mm",
+      "blende": "T1.6",
+      "momente": [
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596673/7ad25e3c6b"
+     },
+     {
+      "id": "55mm",
+      "brennweite": "55mm",
+      "blende": "T1.4",
+      "momente": [
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596723/d999963726"
+     }
+    ],
+    "brennweiten_verfuegbar": null,
+    "lichtstaerke": "24 mm T1.6; 55 mm ca. T1.3-1.4",
+    "bildkreis": "Full Frame (FD-Originalformat)",
+    "gewicht": "24 mm ca. 0,8 kg (1,75 lb)",
+    "mount": "PL",
+    "besonderheiten": "Rehousing der Canon-FD-Asphärenlinsen (Zero Optics, LA): gleiche Zahnräder, 95 mm Front, neue Iris.",
+    "charakter": "Vintage-Look: weicher Mikrokontrast, warme Farben, lebendige Flares, leichter Bildfeldabfall; 24/1.4 asphärisch.",
+    "quellen": [
+     "https://www.keslowcamera.com/gear/canon-fd-zero-optik-rehoused/",
+     "https://www.pstechnik.de/lens-rehousing/canon-fd"
+    ]
+   },
+   {
+    "id": "zero",
+    "marke": "Mamiya",
+    "serie": "Zero",
+    "linsen": [
+     {
+      "id": "48mm",
+      "brennweite": "48mm",
+      "blende": "T1.7",
+      "momente": [
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596735/504424a119"
+     }
+    ],
+    "brennweiten_verfuegbar": null,
+    "lichtstaerke": "T1.7 (48 mm)",
+    "bildkreis": null,
+    "gewicht": "ca. 0,66 kg (48 mm)",
+    "mount": "PL",
+    "besonderheiten": "48 mm T1.7 aus Mamiya-Rangefinder-Kamera, Zero-Optics-Rehousing, 95 mm Front, Close Focus ca. 0,48 m.",
+    "charakter": "Einfachvergüteter Vintage-Look: starke bunte Flares, weicher Kontrast, warme Farben, Glow.",
+    "quellen": [
+     "https://no-drama.co.uk/?p=3600"
+    ]
+   },
+   {
+    "id": "zero-af",
+    "marke": "Minolta",
+    "serie": "Zero AF",
+    "linsen": [
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T1.6",
+      "momente": [
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596758/ca39f6ef91"
+     }
+    ],
+    "brennweiten_verfuegbar": null,
+    "lichtstaerke": null,
+    "bildkreis": null,
+    "gewicht": null,
+    "mount": "PL",
+    "besonderheiten": "Zero Optics rehoust einige AF-Minolta-Linsen; schnelle 35er gelten als stark.",
+    "charakter": "Typischer Rehousing-Vintage-Look: weich, warme Farben, lebendige Flares.",
+    "quellen": [
+     "https://mail.cinelenswiki.com/lens:zero_optikminoltarokkor35mmf1.8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dzo",
+  "name": "DZO",
+  "serien": [
+   {
+    "id": "arles-zoom-25-75",
+    "marke": "DZO",
+    "serie": "Arles Zoom 25-75",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.6",
+      "momente": [
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595792/8b36d11b13"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T2.6",
+      "momente": [
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595911/8e394845cf"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.6",
+      "momente": [
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595944/6662f2cd89"
+     }
+    ],
+    "brennweiten_verfuegbar": "Zooms 25-75 mm und 65-180 mm (zusätzlich Arles Primes)",
+    "lichtstaerke": "T2.6",
+    "bildkreis": "Full Frame (43,5 mm)",
+    "gewicht": "ca. 1,77 kg (PL)",
+    "mount": "PL",
+    "besonderheiten": "Prime-abgestimmt, leichter als Catta.",
+    "charakter": "Modern, sauber und scharf mit moderatem Kontrast, neutral-warme Farben, wenig Flare; auf die Arles-Primes abgestimmt.",
+    "quellen": [
+     "https://www.newsshooter.com/2026/09/11/dzofilm-arles-25-75mm-65-180mm-t2-6-zooms-prime-matched-full-frame-set-at-ibc-2026/",
+     "https://petapixel.com/2026/09/08/dzofilms-full-frame-arles-zooms-promise-prime-level-performance/"
+    ]
+   },
+   {
+    "id": "pictor-zoom-20-55",
+    "marke": "DZO",
+    "serie": "Pictor Zoom 20-55",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.8",
+      "momente": [
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_2.jpg",
+        "titel": "Offenblende 2.8 · kein Abblenden"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595951/79551abe72"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T2.8",
+      "momente": [
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_2.jpg",
+        "titel": "Offenblende 2.8 · kein Abblenden"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256595962/7df8b840cf"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.8",
+      "momente": [
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_2.jpg",
+        "titel": "Offenblende 2.8 · kein Abblenden"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596048/5a4042dc6b"
+     }
+    ],
+    "brennweiten_verfuegbar": "20-55 mm und 50-125 mm (Pictor Zoom Serie)",
+    "lichtstaerke": "T2.8",
+    "bildkreis": "Super 35",
+    "gewicht": "ca. 1,52 kg",
+    "mount": "PL / EF (wechselbar)",
+    "besonderheiten": "Parfokaler S35-Zoom, 95 mm Front, 86 mm Filter, Close Focus ca. 0,6 m.",
+    "charakter": "Neutraler bis leicht warmer Zoom-Look, moderater Kontrast, wenig Flare, sauber und leicht weich.",
+    "quellen": [
+     "https://www.holdan.co.uk/DZOFILM/pictor-zoom-20-55mm-t2-8-pl-ef",
+     "https://www.newsshooter.com/2020/11/03/dzofilm-pictor-zoom-s35-20-55mm-t2-8-50-125mm-t2-8-review/",
+     "https://cameradecision.com/lenses/cinelens/DZOFilm-Pictor-20-to-55mm-T2.8-Super35-Parfocal"
+    ]
+   },
+   {
+    "id": "vespid-2",
+    "marke": "DZO",
+    "serie": "Vespid 2",
+    "linsen": [
+     {
+      "id": "24mm",
+      "brennweite": "24mm",
+      "blende": "T1.9",
+      "momente": [
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596079/62fcd2e35b"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T1.9",
+      "momente": [
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596080/5190d43a8f"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T1.9",
+      "momente": [
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596106/7d20aef6e2"
+     }
+    ],
+    "brennweiten_verfuegbar": "18, 24, 35, 50, 85, 105 mm",
+    "lichtstaerke": "T1.9",
+    "bildkreis": "Full Frame / VistaVision",
+    "gewicht": "ca. 0,78–0,84 kg (24 mm 776 g, 35 mm 800 g, 50 mm 836 g)",
+    "mount": "PL",
+    "besonderheiten": "Zweite Generation, 20 % leichter, 80 mm Front, mit Metadaten-Option.",
+    "charakter": "Moderner, sauberer Look mit weichem Kontrast, leicht warmer Farbe, moderate Flares, rundes Bokeh.",
+    "quellen": [
+     "https://theasc.com/articles/dzofilm-unveils-vespid-2",
+     "https://www.adorama.com/dzov26setix.html",
+     "https://www.cined.com/dzofilm-vespid-prime-ii-first-look-affordable-full-frame-prime-lenses/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "elysas",
+  "name": "Elysas",
+  "serien": [
+   {
+    "id": "muse-prime",
+    "marke": "Elysas",
+    "serie": "Muse Prime",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T1.8",
+      "momente": [
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596194/aac12b18b2"
+     },
+     {
+      "id": "32mm",
+      "brennweite": "32mm",
+      "blende": "T1.8",
+      "momente": [
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596212/7d42b8f578"
+     },
+     {
+      "id": "40mm",
+      "brennweite": "40mm",
+      "blende": "T1.8",
+      "momente": [
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596222/70a3ac6285"
+     }
+    ],
+    "brennweiten_verfuegbar": "25, 32, 40, 50, 75, 100, 135 Macro mm",
+    "lichtstaerke": "T1.8 (135 mm T2.8)",
+    "bildkreis": "Large Format (46,5 mm)",
+    "gewicht": null,
+    "mount": "PL, LPL",
+    "besonderheiten": "Vollmetall, 95 mm Front, 86 mm Filter, anpassbare Optik (Bokeh/Flare/Schärfe).",
+    "charakter": "Modern, schnell, mit sanftem Look und cremigem Bokeh; Flare/Bokeh per Custom-Option veränderbar.",
+    "quellen": [
+     "https://www.newsshooter.com/2025/04/06/elysas-muse-t1-8-lf-cine-lenses-first-look/",
+     "https://crashzoom.prezly.com/elysas-releases-muse-prime-lenses-with-larger-than-lf-coverage-and-custom-options-for-one-of-a-kind-bokeh-sharpness-and-flare",
+     "https://hotrodcameras.com/collections/elysas/products/elysas-muse-prime-3-lens-kit-pl-mount"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ps-leica",
+  "name": "P&S / Leica",
+  "serien": [
+   {
+    "id": "r",
+    "marke": "P&S / Leica",
+    "serie": "R",
+    "linsen": [
+     {
+      "id": "28mm",
+      "brennweite": "28mm",
+      "blende": "T2.8",
+      "momente": [
+       {
+        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_2.jpg",
+        "titel": "Offenblende 2.8 · kein Abblenden"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596246/d70abe8859"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T1.6",
+      "momente": [
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596343/86c74af684"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T1.6",
+      "momente": [
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596361/9f8df13835"
+     }
+    ],
+    "brennweiten_verfuegbar": "u.a. 28, 35, 50 mm",
+    "lichtstaerke": "28 mm T3.2 (f/2.8), 35 mm T2.0, 50 mm T2.0",
+    "bildkreis": "Full Frame",
+    "gewicht": "28 mm 1,1 kg, 35 mm 1,5 kg, 50 mm 1,3 kg",
+    "mount": "PL",
+    "besonderheiten": "Rehousing von Elmarit-R/Summilux-R mit neuer Fokus- und Irismechanik, Datenblatt 2021.",
+    "charakter": "Leica-Look: hoher Mikrokontrast, aber weiche Hauttöne, moderate Flares, schönes Bokeh; leichter Vintage-Charme.",
+    "quellen": [
+     "https://www.pstechnik.de/lens-rehousing/leica-r",
+     "https://www.pstechnik.de/tpl/download/Leica-R_Rehousing_TechnicalData_20210519.pdf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "richard-gale",
+  "name": "Richard Gale",
+  "serien": [
+   {
+    "id": "clavius",
+    "marke": "Richard Gale",
+    "serie": "Clavius",
+    "linsen": [
+     {
+      "id": "28mm",
+      "brennweite": "28mm",
+      "blende": "T2",
+      "momente": [
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596367/cfa1c4695b"
+     },
+     {
+      "id": "38mm",
+      "brennweite": "38mm",
+      "blende": "T2",
+      "momente": [
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596397/3224140eb4"
+     },
+     {
+      "id": "58mm",
+      "brennweite": "58mm",
+      "blende": "T2",
+      "momente": [
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596428/174a7faafa"
+     }
+    ],
+    "brennweiten_verfuegbar": "28, 38, 58, 88 mm",
+    "lichtstaerke": "T2",
+    "bildkreis": "Full Frame / VistaVision",
+    "gewicht": "ca. 0,9–1,24 kg (28 mm 1,24, 38 mm 1,13, 58 mm 0,9, 88 mm 1,24)",
+    "mount": "PL",
+    "besonderheiten": "Front 95 mm, Filter 86 mm; Optik auf 58/2-MMZ-Block (ca. 1971) beruhend; Close Focus 0,33–1 m.",
+    "charakter": "Starker Vintage-Charakter: kräftige Flares, deutliche Aberrationen, weiche Offenblende, cremiges Bokeh; klärt sich ab T5.6.",
+    "quellen": [
+     "https://www.sharegrid.com/learn/lens-sets/richard-gale-optics-uk-clavius",
+     "https://hdgear.tv/catalog/lenses/prime/richard-gale-clavius-primes",
+     "https://www.newsshooter.com/2024/10/25/richard-gale-optics-clavius-lens-sets-available-to-ship-now/"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "thypoch",
+  "name": "Thypoch",
+  "serien": [
+   {
+    "id": "simera-c",
+    "marke": "Thypoch",
+    "serie": "Simera C",
+    "linsen": [
+     {
+      "id": "28mm",
+      "brennweite": "28mm",
+      "blende": "T1.5",
+      "momente": [
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596457/9e7334bf4f"
+     },
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T1.5",
+      "momente": [
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596524/83dbc0a165"
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T1.5",
+      "momente": [
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596542/18ee17b44b"
+     }
+    ],
+    "brennweiten_verfuegbar": "21, 28, 35, 50, 75 mm",
+    "lichtstaerke": "T1.5 (T1.5–T16)",
+    "bildkreis": "Full Frame",
+    "gewicht": "ca. 0,38–0,49 kg (28 mm 398 g, 50 mm 416 g, 75 mm 450 g, 21 mm 491 g)",
+    "mount": "E",
+    "besonderheiten": "Kompakte Cine-Version mit 16 Lamellen, Front 67 mm, M62-Filter, mit Zahnrädern.",
+    "charakter": "Moderne Leica-M-naher Look: scharf, kontrastreich, saubere Farben, runde Blendensterne und cremiges Bokeh.",
+    "quellen": [
+     "https://www.cined.com/thypoch-simera-c-cine-lenses-released-compact-cinema-primes/",
+     "https://petapixel.com/2024/10/17/thypochs-new-simera-c-e-mount-cine-lenses-are-affordable-and-lightweight",
+     "https://www.adorama.com/tysc15e.html"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tribe7",
+  "name": "Tribe7",
+  "serien": [
+   {
+    "id": "blackwing-t",
+    "marke": "Tribe7",
+    "serie": "Blackwing T",
+    "linsen": [
+     {
+      "id": "27mm",
+      "brennweite": "27mm",
+      "blende": "T1.9",
+      "momente": [
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596557/27a34b49e1"
+     },
+     {
+      "id": "37mm",
+      "brennweite": "37mm",
+      "blende": "T1.9",
+      "momente": [
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596657/2de3a64f80"
+     },
+     {
+      "id": "47mm",
+      "brennweite": "47mm",
+      "blende": "T1.9",
+      "momente": [
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ],
+      "vimeo": "https://vimeo.com/1256596663/99140652d2"
+     }
+    ],
+    "brennweiten_verfuegbar": "27, 37, 47, 57, 77, 107, 137 mm",
+    "lichtstaerke": "T1.9 (T1.9–T22)",
+    "bildkreis": "Full Frame / Large Format",
+    "gewicht": "ca. 1,45–1,7 kg (27 mm 1,63, 37 mm 1,5, 47 mm 1,45 kg)",
+    "mount": "PL",
+    "besonderheiten": "Getunete Fotoobjektive mit Cine-Gehäuse; T-Tuned = Blackwing-Look mit definierten Flares/Kontrast.",
+    "charakter": "Charaktervoll: sanfter Kontrast, warme Haut, kräftige Flares und cremiges Bokeh, kontrollierter Randabfall, 'organic' Look.",
+    "quellen": [
+     "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/tribe7-blackwing7-t-tuned-cine-lenses",
+     "https://www.keslowcamera.com/gear/tribe7-blackwing7-primes/",
+     "https://www.fusion.servicevision.es/en/?p=16788"
+    ]
+   }
+  ]
+ }
+]

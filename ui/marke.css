@@ -1,0 +1,39 @@
+
+
+:root {
+  --marke-schwarz: #0e0f11;
+  --marke-flaeche: #17191c;
+  --marke-amber: #e2a256;
+  --marke-teal: #3aa39a;
+  --marke-text: #ece8e1;
+  --marke-leise: #9c968c;
+  --marke-titel: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --marke-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --marke-sperrung: .12em;
+  --marke-breitbild: 2.39;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --marke-schwarz: #f4f1ec; --marke-flaeche: #ffffff; --marke-amber: #9a5a14;
+    --marke-teal: #17736b; --marke-text: #1c1b19; --marke-leise: #5e594f;
+  }
+}
+:root[data-theme="light"], [data-theme="light"] {
+  --marke-schwarz: #f4f1ec; --marke-flaeche: #ffffff; --marke-amber: #9a5a14;
+  --marke-teal: #17736b; --marke-text: #1c1b19; --marke-leise: #5e594f;
+}
+
+
+.marke-titel { font-family: var(--marke-titel); font-weight: 600; text-transform: uppercase;
+  letter-spacing: var(--marke-sperrung); color: var(--marke-text); }
+
+.marke-klappe { font-family: var(--marke-mono); font-size: 12px; color: var(--marke-leise); letter-spacing: .04em; }
+
+.marke-breitbild { aspect-ratio: var(--marke-breitbild); max-width: 100%; overflow: hidden;
+  background: #000; box-shadow: 0 0 0 10px #000; }
+.marke-breitbild > img, .marke-breitbild > svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.marke-licht { background:
+  radial-gradient(60% 80% at 0% 50%, color-mix(in srgb, var(--marke-amber) 22%, transparent), transparent 70%),
+  radial-gradient(60% 80% at 100% 50%, color-mix(in srgb, var(--marke-teal) 20%, transparent), transparent 70%),
+  var(--marke-schwarz); }

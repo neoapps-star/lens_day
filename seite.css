@@ -1,0 +1,150 @@
+
+:root {
+  --karte-flaeche: color-mix(in srgb, var(--marke-schwarz) 88%, transparent);
+  --karte-kante: 4px solid var(--marke-teal);
+  --rand: clamp(16px, 4vw, 48px);
+}
+* { box-sizing: border-box; }
+html { background: var(--marke-schwarz); }
+body { margin: 0; font-family: var(--marke-titel); color: var(--marke-text); font-size: 15px; line-height: var(--ui-zeile);
+  background: var(--marke-schwarz); min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--ui-focus); outline-offset: 2px; }
+
+
+.kopf { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 12px var(--rand); background: var(--karte-flaeche); border-bottom: 1px solid var(--ui-line);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+.kopf__marke { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 44px; }
+.kopf__marke img { width: 32px; height: 32px; }
+.kopf__marke span { font-size: 15px; }
+.kopf__anlass { font-size: 13px; }
+
+
+.intro { padding: 32px var(--rand) 16px; }
+.intro.marke-licht, .intro { background:
+  radial-gradient(50% 120% at 0% 0%, color-mix(in srgb, var(--marke-amber) 16%, transparent), transparent 70%),
+  radial-gradient(50% 120% at 100% 0%, color-mix(in srgb, var(--marke-teal) 18%, transparent), transparent 70%); }
+.intro h1 { margin: 0; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: .18em; font-weight: 500; }
+.intro p { margin: 16px 0 0; max-width: 60ch; font-size: 17px; color: var(--marke-leise); }
+
+
+.hersteller { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; padding: 8px var(--rand) 24px; }
+.kachel { position: relative; display: block; aspect-ratio: 16 / 7; padding: 0; border: 1px solid var(--ui-line);
+  border-radius: 14px; overflow: hidden; background: var(--ui-surface); text-align: left; }
+.kachel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 40%;
+  opacity: .55; transition: opacity 150ms; }
+.kachel:hover img, .kachel[aria-current="true"] img { opacity: .85; }
+.kachel__schild { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 14px 12px;   
+  background: linear-gradient(to top, var(--ui-surface) 35%, transparent); }
+.kachel__schild b { display: block; font-weight: 600; text-transform: uppercase; letter-spacing: var(--marke-sperrung); font-size: 17px; }
+.kachel__schild span { display: block; font-size: 14px; color: var(--marke-leise); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.kachel__zahl { color: var(--marke-text) !important; }
+.kachel[aria-current="true"] { border-color: var(--marke-teal); box-shadow: 0 0 0 1px var(--marke-teal); }
+
+
+.buehne { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 24px; padding: 0 var(--rand) 48px; align-items: start; }
+.sucher__bild { position: relative; margin: 0; background: var(--ui-bg); border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 9; }
+.sucher__bild img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.sucher__pfeil { position: absolute; top: 50%; translate: 0 -50%; width: 48px; height: 48px; border: 0; border-radius: 999px;
+  background: var(--karte-flaeche); font-size: 28px; line-height: 1; opacity: .8; }
+.sucher__pfeil:hover { opacity: 1; }
+.sucher__pfeil--zurueck { left: 12px; }
+.sucher__pfeil--vor { right: 12px; }
+
+.momente { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
+.moment { padding: 0; border: 1px solid var(--ui-line); border-radius: 10px; overflow: hidden; background: var(--ui-surface); text-align: left; }
+.moment img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; opacity: .7; }
+.moment span { display: block; padding: 6px 8px; font-size: 13px; color: var(--marke-leise); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.moment[aria-selected="true"] { border-color: var(--marke-teal); }
+.moment[aria-selected="true"] img { opacity: 1; }
+.moment[aria-selected="true"] span { color: var(--marke-text); }
+
+
+.karte { background: var(--karte-flaeche); border-top: var(--karte-kante); }
+.karte__kopf { padding: 12px 16px 16px; }
+.karte__titel { margin: 0; padding-bottom: 10px; border-bottom: 1px solid color-mix(in srgb, var(--marke-text) 60%, transparent);
+  text-align: center; font-size: 21px; font-weight: 500; text-transform: uppercase; letter-spacing: var(--marke-sperrung); word-spacing: .3em; }
+.karte__werte { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 10px; text-align: center; }
+.karte__werte > div + div { border-left: 1px solid color-mix(in srgb, var(--marke-text) 60%, transparent); }
+.karte__werte span, .karte__fakten dt { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
+.karte__werte b { display: block; margin-top: 4px; font-size: clamp(16px, 4.6vw, 21px); font-weight: 600; overflow-wrap: anywhere; }   
+
+.karte__linsen { border-top: 1px solid var(--ui-line); }
+.linse { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 44px; padding: 8px 16px;
+  border: 0; border-left: 3px solid transparent; background: none; text-align: left; }
+.linse:hover { background: var(--ui-raised); }
+.linse[aria-current="true"] { background: color-mix(in srgb, var(--marke-teal) 12%, transparent); border-left-color: var(--marke-teal); }
+.linse small { font-family: var(--marke-mono); font-size: 13px; color: var(--marke-leise); }
+.linse__gruppe { padding: 12px 16px 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
+
+.karte__fakten { margin: 0; padding: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; border-top: 1px solid var(--ui-line); }
+.karte__fakten dd { margin: 2px 0 0; font-size: 14px; }
+.karte__fakten .breit { grid-column: 1 / -1; }
+.karte__text { padding: 0 16px 16px; font-size: 14px; }
+.karte__text h3 { margin: 12px 0 4px; font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
+.karte__text h3 small { text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 400; }
+.karte__text p { margin: 0; }
+.karte__text .hinweis { margin-top: 12px; font-size: 13px; color: var(--ui-warn); }
+.karte__text a { color: var(--ui-accent); display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; }
+
+
+.vergleich { padding: 0 var(--rand) 48px; }
+.vergleich__kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; padding: 24px 0 16px; border-top: 1px solid var(--ui-line); }
+.vergleich__kopf h2 { margin: 0; font-size: 21px; font-weight: 500; letter-spacing: .18em; }
+.vergleich__kopf p { margin: 0; color: var(--marke-leise); }
+.vergleich__bild { --teil: 50%; position: relative; margin: 0; aspect-ratio: 16 / 9; background: var(--ui-bg); border-radius: 14px; overflow: hidden; }
+.vergleich__bild img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+#v-b { clip-path: inset(0 0 0 var(--teil)); }
+.vergleich__linie { position: absolute; top: 0; bottom: 0; left: var(--teil); width: 2px; translate: -1px 0; background: var(--marke-teal); pointer-events: none; }
+.vergleich__linie::after { content: '‹ ›'; position: absolute; top: 50%; left: 50%; translate: -50% -50%; display: grid; place-items: center;
+  width: 48px; height: 48px; border-radius: 999px; background: var(--karte-flaeche); border: 2px solid var(--marke-teal); font-size: 17px; }
+.vergleich__schild { position: absolute; top: 12px; left: 12px; max-width: 45%; padding: 6px 10px; background: var(--karte-flaeche);
+  border-top: var(--karte-kante); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--marke-text); pointer-events: none; }
+.vergleich__schild--b { left: auto; right: 12px; }
+.vergleich__bild input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+.vergleich__bild:has(input:focus-visible) { outline: 2px solid var(--ui-focus); outline-offset: 2px; }
+.vergleich__wahl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: center; margin-top: 16px; }
+.wahl { display: grid; gap: 4px; }
+.wahl span { font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
+.wahl select { min-height: 44px; padding: 8px 12px; font: inherit; color: var(--marke-text); background: var(--karte-flaeche);
+  border: 1px solid var(--ui-line); border-top: var(--karte-kante); border-radius: 0; }
+.chips { grid-column: 1 / -1; order: 3; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.chip { min-height: 44px; padding: 8px 16px; border: 1px solid var(--ui-line); border-radius: 999px; background: none; font-size: 14px; color: var(--marke-leise); }
+.chip:hover { background: var(--ui-raised); }
+.chip[aria-pressed="true"] { color: var(--marke-text); border-color: var(--marke-teal); background: color-mix(in srgb, var(--marke-teal) 12%, transparent); }
+
+.fuss { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; padding: 24px var(--rand); border-top: 1px solid var(--ui-line);
+  font-size: 13px; color: var(--marke-leise); }
+
+@media (max-width: 1100px) {
+  .buehne { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .momente { grid-template-columns: repeat(5, 120px); overflow-x: auto; scroll-snap-type: x mandatory; }
+  .moment { scroll-snap-align: start; }
+  .moment span { white-space: normal; }   
+  .sucher__pfeil { width: 44px; height: 44px; }
+  .kopf__anlass { display: none; }
+  .vergleich__wahl { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+.kachel__serien { white-space: normal !important; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 2; min-height: 2.7em; line-height: 1.35; }
+
+.moment span { white-space: normal; overflow: visible; text-overflow: clip; }
+
+html, body { overflow-x: clip; -webkit-text-size-adjust: 100%; }
+body { padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+.kopf { padding-top: max(12px, env(safe-area-inset-top)); }
+.wahl select, input, textarea { font-size: 16px; }
+video { max-width: 100%; }
+@media (max-width: 760px) { body { font-size: 16px; }
+  .moment span, .linse small, .vergleich__schild, .fuss, .karte__text .hinweis, .karte__text h3 small,
+  .wahl span, .karte__werte span, .karte__fakten dt, .linse__gruppe, .karte__text h3 { font-size: 14px; } }
+
+.karte__werte a { color: var(--marke-teal); text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+@media (min-width: 1101px) { .sucher { position: sticky; top: 72px; } }
+@media (max-width: 760px) { .kachel { aspect-ratio: 16 / 5; } }
+.buehne { scroll-margin-top: 80px; }   
