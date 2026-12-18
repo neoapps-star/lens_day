@@ -52,6 +52,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .sucher__pfeil:hover { opacity: 1; }
 .sucher__pfeil--zurueck { left: 12px; }
 .sucher__pfeil--vor { right: 12px; }
+.sucher__bild img { transition: transform .35s ease; }
+.sucher__zoom { position: absolute; right: 12px; bottom: 12px; min-width: 72px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--ui-line);
+  border-radius: 999px; background: var(--karte-flaeche); color: var(--marke-text); font: inherit; font-size: 14px; font-variant-numeric: tabular-nums; opacity: .85; }
+.sucher__zoom:hover { opacity: 1; }
+.sucher__zoom[aria-pressed="true"] { border-color: var(--marke-teal); opacity: 1; }
 
 .momente { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin-top: 12px; }
 .moment { padding: 0; border: 1px solid var(--ui-line); border-radius: 10px; overflow: hidden; background: var(--ui-surface); text-align: left; }

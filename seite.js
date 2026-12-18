@@ -38,12 +38,22 @@ function zeichneHersteller() {
 function zeichneBild() {
   const { h, s, l, m } = aktuell();
   $('bild').src = m.bild;
+  zoomSetzen();
   $('bild').alt = `${s.marke} ${s.serie} ${l.brennweite}, Moment: ${m.titel}`;
   $('momente').replaceChildren(...l.momente.map((x, i) =>
     el('button', { class: 'moment', role: 'tab', 'aria-selected': String(i === z.m), onclick: () => { z.m = i; zeichneBild(); hashSetzen(); } },
       el('img', { src: x.bild, alt: '', loading: 'lazy' }), el('span', {}, x.titel))));
   new Image().src = l.momente[(z.m + 1) % l.momente.length].bild;
 }
+let zoom = 1;
+function zoomSetzen() {
+  const [gx, gy] = aktuell().l.gesicht || [0.5, 0.5];
+  const mitte = (g) => Math.min(1 - 0.5 / zoom, Math.max(0.5 / zoom, g));
+  $('bild').style.transform = zoom === 1 ? '' : `scale(${zoom}) translate(${(0.5 - mitte(gx)) * 100}%, ${(0.5 - mitte(gy)) * 100}%)`;
+  $('zoom').textContent = `${zoom * 100} %`;
+  $('zoom').setAttribute('aria-pressed', String(zoom > 1));
+}
+$('zoom').onclick = () => { zoom = zoom === 4 ? 1 : zoom * 2; zoomSetzen(); };
 
 function zeichneKarte() {
   const { h, s, l } = aktuell();
