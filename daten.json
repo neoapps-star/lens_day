@@ -2,6 +2,7 @@
  {
   "id": "cooke",
   "name": "Cooke",
+  "kurz": "S4FF, AP3, Panchro Classic, SP3",
   "serien": [
    {
     "id": "s4ff",
@@ -12,11 +13,16 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T2.0",
+      "clip": "C014",
       "gesicht": [
        0.505,
        0.262
       ],
       "vimeo": "https://vimeo.com/1256595697/9616ea47fd",
+      "breathing": {
+       "prozent": 6.9,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_1.jpg",
@@ -44,11 +50,16 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T2.0",
+      "clip": "C015",
       "gesicht": [
        0.493,
        0.232
       ],
       "vimeo": "https://vimeo.com/1256595703/302d86f39d",
+      "breathing": {
+       "prozent": 9.7,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_1.jpg",
@@ -76,11 +87,16 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T2.0",
+      "clip": "C016",
       "gesicht": [
        0.491,
        0.34
       ],
       "vimeo": "https://vimeo.com/1256595702/64feb268c3",
+      "breathing": {
+       "prozent": 5.6,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_1.jpg",
@@ -116,7 +132,8 @@
      "https://www.cined.com/cooke-s4-ff-i-announced-full-frame-t2-0-primes-385mm-average-close-focus-87mm-front-diameter/",
      "https://petapixel.com/2026/10/22/cooke-brings-its-legendary-s4-i-s35-lenses-to-full-frame-cinema-cameras/",
      "https://www.newsshooter.com/2026/10/20/cooke-s4-ff-i/"
-    ]
+    ],
+    "serie_lang": "S4/i FF (S4 FF/i)"
    },
    {
     "id": "ap3",
@@ -127,6 +144,7 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T2.4",
+      "clip": "C059",
       "gesicht": [
        0.507,
        0.329
@@ -139,7 +157,7 @@
        },
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_3.jpg",
@@ -159,6 +177,7 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T2.4",
+      "clip": "C060",
       "gesicht": [
        0.526,
        0.332
@@ -171,7 +190,7 @@
        },
        {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_3.jpg",
@@ -191,6 +210,7 @@
       "id": "85mm",
       "brennweite": "85mm",
       "blende": "T2.4",
+      "clip": "C061",
       "gesicht": [
        0.539,
        0.416
@@ -203,7 +223,7 @@
        },
        {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_3.jpg",
@@ -221,6 +241,7 @@
      }
     ],
     "brennweiten_verfuegbar": "32, 40, 50, 75, 85 Macro, 100, 135, 180 mm",
+    "lichtstaerke": "T2.3 (85 Macro T2.8)",
     "bildkreis": "Full Frame plus (über 36x24 mm)",
     "gewicht": "ca. 3,5–5 kg (50 mm ca. 4 kg, 135 mm ca. 5 kg)",
     "mount": "PL",
@@ -230,7 +251,8 @@
      "https://cookeoptics.com/wp-content/uploads/2022/10/COOKE_Anamorphic-i-Full-Frame_Specification_110222.pdf",
      "https://nofilmschool.com/cooke-85mm-macro-anamorphic",
      "https://www.adorama.com/coeaff50.html"
-    ]
+    ],
+    "serie_lang": "Anamorphic/i Full Frame Plus"
    },
    {
     "id": "panchro-classic",
@@ -241,6 +263,7 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T2.2",
+      "clip": "C037",
       "gesicht": [
        0.524,
        0.364
@@ -273,6 +296,7 @@
       "id": "32mm",
       "brennweite": "32mm",
       "blende": "T2.2",
+      "clip": "C038",
       "gesicht": [
        0.528,
        0.221
@@ -313,7 +337,8 @@
      "https://cookeoptics.com/wp-content/uploads/2021/12/PANCHRO_Specs.pdf",
      "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/cooke-panchro-classic-full-frame-prime-lenses",
      "https://www.bhphotovideo.com/c/product/1345526-REG/cooke_ckepc_50_50mm_panchro_i_classic.html"
-    ]
+    ],
+    "serie_lang": "Panchro/i Classic (FF)"
    },
    {
     "id": "sp3",
@@ -324,6 +349,7 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T2.4",
+      "clip": "C062",
       "gesicht": [
        0.518,
        0.315
@@ -336,7 +362,7 @@
        },
        {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_3.jpg",
@@ -356,6 +382,7 @@
       "id": "32mm",
       "brennweite": "32mm",
       "blende": "T2.4",
+      "clip": "C063",
       "gesicht": [
        0.524,
        0.241
@@ -368,7 +395,7 @@
        },
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_3.jpg",
@@ -388,6 +415,7 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T2.4",
+      "clip": "C064",
       "gesicht": [
        0.513,
        0.352
@@ -400,7 +428,7 @@
        },
        {
         "bild": "bilder/10_Cooke_SP3_50mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/10_Cooke_SP3_50mm_T2.4_3.jpg",
@@ -428,13 +456,15 @@
      "https://cookeoptics.com/wp-content/uploads/2023/08/COOKE_SP3_Specification_022924.pdf",
      "https://www.keslowcamera.com/gear/cooke-sp3-primes",
      "https://petapixel.com/2023/09/05/cookes-sp3-lenses-bring-vintage-cooke-look-to-modern-cameras"
-    ]
+    ],
+    "serie_lang": "SP3 (Speed Panchro)"
    }
   ]
  },
  {
   "id": "arri",
   "name": "ARRI",
+  "kurz": "Moderne Large-Format-Primes aus München.",
   "serien": [
    {
     "id": "enso",
@@ -445,11 +475,16 @@
       "id": "24mm",
       "brennweite": "24mm",
       "blende": "T2.1",
+      "clip": "C045",
       "gesicht": [
        0.501,
        0.321
       ],
       "vimeo": "https://vimeo.com/1256594991/629ec244df",
+      "breathing": {
+       "prozent": 1.2,
+       "stufe": "keines"
+      },
       "momente": [
        {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_1.jpg",
@@ -457,7 +492,7 @@
        },
        {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_3.jpg",
@@ -477,11 +512,16 @@
       "id": "47mm",
       "brennweite": "47mm",
       "blende": "T2.1",
+      "clip": "C046",
       "gesicht": [
        0.517,
        0.333
       ],
       "vimeo": "https://vimeo.com/1256594990/c0d6ee09f1",
+      "breathing": {
+       "prozent": 2.3,
+       "stufe": "gering"
+      },
       "momente": [
        {
         "bild": "bilder/02_ARRI_Enso_47mm_T2.1_1.jpg",
@@ -517,7 +557,8 @@
      "https://www.arri.com/en/cine-lenses/enso-prime-lenses/enso-lenses-technical-data",
      "https://www.bhphotovideo.com/c/product/1879090-REG/arri_kk_0053525_enso_prime_58mm_t2_1.html",
      "https://www.keslowcamera.com/gear/arri-enso-prime-lenses/"
-    ]
+    ],
+    "serie_lang": "Enso Prime"
    },
    {
     "id": "signature-prime",
@@ -528,11 +569,16 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T1.8",
+      "clip": "C042",
       "gesicht": [
        0.501,
        0.309
       ],
       "vimeo": "https://vimeo.com/1256594989/d2a1f8684a",
+      "breathing": {
+       "prozent": 2.5,
+       "stufe": "mittel"
+      },
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_1.jpg",
@@ -560,11 +606,16 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T1.8",
+      "clip": "C043",
       "gesicht": [
        0.509,
        0.232
       ],
       "vimeo": "https://vimeo.com/1256594996/9ee7ba86dd",
+      "breathing": {
+       "prozent": 0.7,
+       "stufe": "keines"
+      },
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_1.jpg",
@@ -592,11 +643,16 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T1.8",
+      "clip": "C044",
       "gesicht": [
        0.493,
        0.28
       ],
       "vimeo": "https://vimeo.com/1256595149/c124baf56a",
+      "breathing": {
+       "prozent": 1.7,
+       "stufe": "gering"
+      },
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_1.jpg",
@@ -632,13 +688,15 @@
      "https://www.keslowcamera.com/gear/arri-signature-primes/",
      "https://www.bhphotovideo.com/c/product/1389617-REG/arri_kk_0019104_arri_signature_prime_47_t1_8.html",
      "https://www.provideocoalition.com/quick-look-signature-primes/"
-    ]
+    ],
+    "serie_lang": "Signature Prime"
    }
   ]
  },
  {
   "id": "atlas",
   "name": "Atlas",
+  "kurz": "Mercury",
   "serien": [
    {
     "id": "mercury",
@@ -649,6 +707,7 @@
       "id": "36mm",
       "brennweite": "36mm",
       "blende": "T2.2",
+      "clip": "C047",
       "gesicht": [
        0.507,
        0.326
@@ -681,6 +740,7 @@
       "id": "42mm",
       "brennweite": "42mm",
       "blende": "T2.2",
+      "clip": "C048",
       "gesicht": [
        0.493,
        0.291
@@ -713,6 +773,7 @@
       "id": "54mm",
       "brennweite": "54mm",
       "blende": "T2.2",
+      "clip": "C049",
       "gesicht": [
        0.506,
        0.354
@@ -753,13 +814,15 @@
      "https://atlaslensco.com/pages/mercury-series-anamorphic-lenses",
      "https://www.keslowcamera.com/gear/atlas-mercury-anamorphic-primes/",
      "https://www.redsharknews.com/atlas-adds-54mm-95mm-and-138mm-to-mercury-series-lenses"
-    ]
+    ],
+    "serie_lang": "Mercury (1.5x Anamorphic)"
    }
   ]
  },
  {
   "id": "blazar",
   "name": "Blazar",
+  "kurz": "Mantis, Remus",
   "serien": [
    {
     "id": "mantis",
@@ -770,6 +833,7 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T2.4",
+      "clip": "C055",
       "gesicht": [
        0.508,
        0.349
@@ -782,7 +846,7 @@
        },
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_3.jpg",
@@ -802,6 +866,7 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T2.0",
+      "clip": "C056",
       "gesicht": [
        0.504,
        0.296
@@ -834,6 +899,7 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T2.0",
+      "clip": "C057",
       "gesicht": [
        0.522,
        0.301
@@ -866,6 +932,7 @@
       "id": "75mm",
       "brennweite": "75mm",
       "blende": "T2.0",
+      "clip": "C058",
       "gesicht": [
        0.537,
        0.412
@@ -906,7 +973,8 @@
      "https://cined.com/blazar-mantis-1-33x-anamorphic-full-frame-lightweight-lens-series-announced",
      "https://www.newsshooter.com/2025/04/06/blazar-lens-mantis-1-33x-anamorphic-lenses-first-look/",
      "https://www.rubbermonkey.co.nz/Blazar-MANTIS-75mm-T2-0-1-33x-Anamorphic-Lens-ARRI-PL"
-    ]
+    ],
+    "serie_lang": "Mantis (1.33x Anamorphic)"
    },
    {
     "id": "remus",
@@ -917,6 +985,7 @@
       "id": "33mm",
       "brennweite": "33mm",
       "blende": "T1.8",
+      "clip": "C051",
       "gesicht": [
        0.509,
        0.3
@@ -949,6 +1018,7 @@
       "id": "45mm",
       "brennweite": "45mm",
       "blende": "T2.0",
+      "clip": "C052",
       "gesicht": [
        0.53,
        0.306
@@ -981,6 +1051,7 @@
       "id": "65mm",
       "brennweite": "65mm",
       "blende": "T2.0",
+      "clip": "C054",
       "gesicht": [
        0.505,
        0.37
@@ -1021,13 +1092,15 @@
      "https://www.provideocoalition.com/review-blazar-remus-1-5x-anamorphic-lenses/",
      "https://www.cined.com/blazar-remus-1-5x-anamorphic-lens-series-announced/",
      "https://www.newsshooter.com/2024/07/01/blazar-remus-s35-35mm-t1-6-1-5x-anamorphic-lens-review/"
-    ]
+    ],
+    "serie_lang": "Remus (1.5x Anamorphic)"
    }
   ]
  },
  {
   "id": "zero-optics",
   "name": "Zero Optics",
+  "kurz": "Vintage-Fotoglas, neu gefasst für Kino.",
   "serien": [
    {
     "id": "zero-fd",
@@ -1038,11 +1111,16 @@
       "id": "24mm",
       "brennweite": "24mm",
       "blende": "T1.6",
+      "clip": "C017",
       "gesicht": [
        0.492,
        0.298
       ],
       "vimeo": "https://vimeo.com/1256596673/7ad25e3c6b",
+      "breathing": {
+       "prozent": 5.3,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_1.jpg",
@@ -1070,11 +1148,16 @@
       "id": "55mm",
       "brennweite": "55mm",
       "blende": "T1.4",
+      "clip": "C021",
       "gesicht": [
        0.491,
        0.313
       ],
       "vimeo": "https://vimeo.com/1256596723/d999963726",
+      "breathing": {
+       "prozent": 9.1,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_1.jpg",
@@ -1100,7 +1183,7 @@
      }
     ],
     "brennweiten_verfuegbar": null,
-    "lichtstaerke": "24 mm T1.6; 55 mm ca. T1.3-1.4",
+    "lichtstaerke": "24 mm T1.6; 55 mm ca. T1.3-1.4 (Zero nicht bestätigt)",
     "bildkreis": "Full Frame (FD-Originalformat)",
     "gewicht": "24 mm ca. 0,8 kg (1,75 lb)",
     "mount": "PL",
@@ -1109,7 +1192,8 @@
     "quellen": [
      "https://www.keslowcamera.com/gear/canon-fd-zero-optik-rehoused/",
      "https://www.pstechnik.de/lens-rehousing/canon-fd"
-    ]
+    ],
+    "serie_lang": "FD rehoused (Zero FD)"
    },
    {
     "id": "zero",
@@ -1120,11 +1204,16 @@
       "id": "48mm",
       "brennweite": "48mm",
       "blende": "T1.7",
+      "clip": "C020",
       "gesicht": [
        0.463,
        0.311
       ],
       "vimeo": "https://vimeo.com/1256596735/504424a119",
+      "breathing": {
+       "prozent": 13.4,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_1.jpg",
@@ -1158,7 +1247,8 @@
     "charakter": "Einfachvergüteter Vintage-Look: starke bunte Flares, weicher Kontrast, warme Farben, Glow.",
     "quellen": [
      "https://no-drama.co.uk/?p=3600"
-    ]
+    ],
+    "serie_lang": "Mamiya Super Deluxe rehoused"
    },
    {
     "id": "zero-af",
@@ -1169,11 +1259,16 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T1.6",
+      "clip": "C018",
       "gesicht": [
        0.482,
        0.273
       ],
       "vimeo": "https://vimeo.com/1256596758/ca39f6ef91",
+      "breathing": {
+       "prozent": 16.3,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_1.jpg",
@@ -1199,20 +1294,23 @@
      }
     ],
     "brennweiten_verfuegbar": null,
+    "lichtstaerke": null,
     "bildkreis": null,
     "gewicht": null,
-    "mount": "PL",
+    "mount": "PL (nicht bestätigt)",
     "besonderheiten": "Zero Optics rehoust einige AF-Minolta-Linsen; schnelle 35er gelten als stark.",
     "charakter": "Typischer Rehousing-Vintage-Look: weich, warme Farben, lebendige Flares.",
     "quellen": [
      "https://mail.cinelenswiki.com/lens:zero_optikminoltarokkor35mmf1.8"
-    ]
+    ],
+    "serie_lang": "Minolta (AF) rehoused"
    }
   ]
  },
  {
   "id": "dzo",
   "name": "DZO",
+  "kurz": "Arles Zoom 25-75, Pictor Zoom 20-55, Vespid 2",
   "serien": [
    {
     "id": "arles-zoom-25-75",
@@ -1223,11 +1321,16 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T2.6",
+      "clip": "A001C003",
       "gesicht": [
        0.507,
        0.37
       ],
       "vimeo": "https://vimeo.com/1256595792/8b36d11b13",
+      "breathing": {
+       "prozent": 1.0,
+       "stufe": "keines"
+      },
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_1.jpg",
@@ -1235,7 +1338,7 @@
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_3.jpg",
@@ -1255,11 +1358,16 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T2.6",
+      "clip": "A001C005",
       "gesicht": [
        0.509,
        0.25
       ],
       "vimeo": "https://vimeo.com/1256595911/8e394845cf",
+      "breathing": {
+       "prozent": 2.7,
+       "stufe": "mittel"
+      },
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_1.jpg",
@@ -1267,7 +1375,7 @@
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_3.jpg",
@@ -1287,11 +1395,16 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T2.6",
+      "clip": "A001C006",
       "gesicht": [
        0.511,
        0.321
       ],
       "vimeo": "https://vimeo.com/1256595944/6662f2cd89",
+      "breathing": {
+       "prozent": 5.9,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_1.jpg",
@@ -1299,7 +1412,7 @@
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_3.jpg",
@@ -1326,7 +1439,8 @@
     "quellen": [
      "https://www.newsshooter.com/2026/09/11/dzofilm-arles-25-75mm-65-180mm-t2-6-zooms-prime-matched-full-frame-set-at-ibc-2026/",
      "https://petapixel.com/2026/09/08/dzofilms-full-frame-arles-zooms-promise-prime-level-performance/"
-    ]
+    ],
+    "serie_lang": "Arles Zoom 25-75 T2.6"
    },
    {
     "id": "pictor-zoom-20-55",
@@ -1337,6 +1451,7 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T2.8",
+      "clip": "C039",
       "gesicht": [
        0.518,
        0.298
@@ -1369,6 +1484,7 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T2.8",
+      "clip": "C040",
       "gesicht": [
        0.506,
        0.224
@@ -1401,6 +1517,7 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T2.8",
+      "clip": "C041",
       "gesicht": [
        0.529,
        0.307
@@ -1441,7 +1558,8 @@
      "https://www.holdan.co.uk/DZOFILM/pictor-zoom-20-55mm-t2-8-pl-ef",
      "https://www.newsshooter.com/2020/11/03/dzofilm-pictor-zoom-s35-20-55mm-t2-8-50-125mm-t2-8-review/",
      "https://cameradecision.com/lenses/cinelens/DZOFilm-Pictor-20-to-55mm-T2.8-Super35-Parfocal"
-    ]
+    ],
+    "serie_lang": "Pictor Zoom 20-55 T2.8"
    },
    {
     "id": "vespid-2",
@@ -1452,11 +1570,16 @@
       "id": "24mm",
       "brennweite": "24mm",
       "blende": "T1.9",
+      "clip": "C031",
       "gesicht": [
        0.506,
        0.319
       ],
       "vimeo": "https://vimeo.com/1256596079/62fcd2e35b",
+      "breathing": {
+       "prozent": 4.2,
+       "stufe": "mittel"
+      },
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_1.jpg",
@@ -1464,7 +1587,7 @@
        },
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_3.jpg",
@@ -1484,11 +1607,16 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T1.9",
+      "clip": "C032",
       "gesicht": [
        0.496,
        0.228
       ],
       "vimeo": "https://vimeo.com/1256596080/5190d43a8f",
+      "breathing": {
+       "prozent": 4.5,
+       "stufe": "mittel"
+      },
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_1.jpg",
@@ -1516,11 +1644,16 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T1.9",
+      "clip": "C033",
       "gesicht": [
        0.507,
        0.306
       ],
       "vimeo": "https://vimeo.com/1256596106/7d20aef6e2",
+      "breathing": {
+       "prozent": 4.3,
+       "stufe": "mittel"
+      },
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_1.jpg",
@@ -1556,13 +1689,15 @@
      "https://theasc.com/articles/dzofilm-unveils-vespid-2",
      "https://www.adorama.com/dzov26setix.html",
      "https://www.cined.com/dzofilm-vespid-prime-ii-first-look-affordable-full-frame-prime-lenses/"
-    ]
+    ],
+    "serie_lang": "Vespid 2"
    }
   ]
  },
  {
   "id": "elysas",
   "name": "Elysas",
+  "kurz": "Muse Prime",
   "serien": [
    {
     "id": "muse-prime",
@@ -1573,11 +1708,16 @@
       "id": "25mm",
       "brennweite": "25mm",
       "blende": "T1.8",
+      "clip": "C025",
       "gesicht": [
        0.507,
        0.312
       ],
       "vimeo": "https://vimeo.com/1256596194/aac12b18b2",
+      "breathing": {
+       "prozent": 2.4,
+       "stufe": "gering"
+      },
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_1.jpg",
@@ -1605,11 +1745,16 @@
       "id": "32mm",
       "brennweite": "32mm",
       "blende": "T1.8",
+      "clip": "C026",
       "gesicht": [
        0.514,
        0.271
       ],
       "vimeo": "https://vimeo.com/1256596212/7d42b8f578",
+      "breathing": {
+       "prozent": 1.5,
+       "stufe": "gering"
+      },
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_1.jpg",
@@ -1637,11 +1782,16 @@
       "id": "40mm",
       "brennweite": "40mm",
       "blende": "T1.8",
+      "clip": "C027",
       "gesicht": [
        0.512,
        0.236
       ],
       "vimeo": "https://vimeo.com/1256596222/70a3ac6285",
+      "breathing": {
+       "prozent": 3.1,
+       "stufe": "mittel"
+      },
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_1.jpg",
@@ -1677,13 +1827,15 @@
      "https://www.newsshooter.com/2025/04/06/elysas-muse-t1-8-lf-cine-lenses-first-look/",
      "https://crashzoom.prezly.com/elysas-releases-muse-prime-lenses-with-larger-than-lf-coverage-and-custom-options-for-one-of-a-kind-bokeh-sharpness-and-flare",
      "https://hotrodcameras.com/collections/elysas/products/elysas-muse-prime-3-lens-kit-pl-mount"
-    ]
+    ],
+    "serie_lang": "Muse Prime"
    }
   ]
  },
  {
   "id": "ps-leica",
   "name": "P&S / Leica",
+  "kurz": "R",
   "serien": [
    {
     "id": "r",
@@ -1694,11 +1846,16 @@
       "id": "28mm",
       "brennweite": "28mm",
       "blende": "T2.8",
+      "clip": "C034",
       "gesicht": [
        0.493,
        0.293
       ],
       "vimeo": "https://vimeo.com/1256596246/d70abe8859",
+      "breathing": {
+       "prozent": 9.2,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_1.jpg",
@@ -1726,11 +1883,16 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T1.6",
+      "clip": "C035",
       "gesicht": [
        0.519,
        0.24
       ],
       "vimeo": "https://vimeo.com/1256596343/86c74af684",
+      "breathing": {
+       "prozent": 5.2,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_1.jpg",
@@ -1758,6 +1920,7 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T1.6",
+      "clip": "C036",
       "gesicht": [
        0.525,
        0.296
@@ -1787,7 +1950,8 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "u.a. 28, 35, 50 mm",
+    "brennweiten_verfuegbar": "u.a. 28, 35, 50 mm (weitere Brennweiten nicht geprüft)",
+    "lichtstaerke": "28 mm T3.2 (f/2.8), 35 mm T2.0 (Tabelle T1.7), 50 mm T2.0 (Tabelle T1.7)",
     "bildkreis": "Full Frame",
     "gewicht": "28 mm 1,1 kg, 35 mm 1,5 kg, 50 mm 1,3 kg",
     "mount": "PL",
@@ -1796,13 +1960,15 @@
     "quellen": [
      "https://www.pstechnik.de/lens-rehousing/leica-r",
      "https://www.pstechnik.de/tpl/download/Leica-R_Rehousing_TechnicalData_20210519.pdf"
-    ]
+    ],
+    "serie_lang": "Leica R rehoused"
    }
   ]
  },
  {
   "id": "richard-gale",
   "name": "Richard Gale",
+  "kurz": "Clavius",
   "serien": [
    {
     "id": "clavius",
@@ -1813,11 +1979,16 @@
       "id": "28mm",
       "brennweite": "28mm",
       "blende": "T2",
+      "clip": "C022",
       "gesicht": [
        0.494,
        0.382
       ],
       "vimeo": "https://vimeo.com/1256596367/cfa1c4695b",
+      "breathing": {
+       "prozent": 17.7,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_1.jpg",
@@ -1845,11 +2016,16 @@
       "id": "38mm",
       "brennweite": "38mm",
       "blende": "T2",
+      "clip": "C023",
       "gesicht": [
        0.503,
        0.345
       ],
       "vimeo": "https://vimeo.com/1256596397/3224140eb4",
+      "breathing": {
+       "prozent": 15.6,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_1.jpg",
@@ -1877,11 +2053,16 @@
       "id": "58mm",
       "brennweite": "58mm",
       "blende": "T2",
+      "clip": "C024",
       "gesicht": [
        0.519,
        0.378
       ],
       "vimeo": "https://vimeo.com/1256596428/174a7faafa",
+      "breathing": {
+       "prozent": 16.6,
+       "stufe": "sehr stark"
+      },
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_1.jpg",
@@ -1907,7 +2088,7 @@
      }
     ],
     "brennweiten_verfuegbar": "28, 38, 58, 88 mm",
-    "lichtstaerke": "T2",
+    "lichtstaerke": "T2 (Cinelenswiki: T2.3)",
     "bildkreis": "Full Frame / VistaVision",
     "gewicht": "ca. 0,9–1,24 kg (28 mm 1,24, 38 mm 1,13, 58 mm 0,9, 88 mm 1,24)",
     "mount": "PL",
@@ -1917,13 +2098,15 @@
      "https://www.sharegrid.com/learn/lens-sets/richard-gale-optics-uk-clavius",
      "https://hdgear.tv/catalog/lenses/prime/richard-gale-clavius-primes",
      "https://www.newsshooter.com/2024/10/25/richard-gale-optics-clavius-lens-sets-available-to-ship-now/"
-    ]
+    ],
+    "serie_lang": "Clavius"
    }
   ]
  },
  {
   "id": "thypoch",
   "name": "Thypoch",
+  "kurz": "Simera C",
   "serien": [
    {
     "id": "simera-c",
@@ -1934,6 +2117,7 @@
       "id": "28mm",
       "brennweite": "28mm",
       "blende": "T1.5",
+      "clip": "C065",
       "gesicht": [
        0.516,
        0.269
@@ -1966,6 +2150,7 @@
       "id": "35mm",
       "brennweite": "35mm",
       "blende": "T1.5",
+      "clip": "C066",
       "gesicht": [
        0.518,
        0.244
@@ -1978,7 +2163,7 @@
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "Blende 2.8"
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_3.jpg",
@@ -1998,6 +2183,7 @@
       "id": "50mm",
       "brennweite": "50mm",
       "blende": "T1.5",
+      "clip": "C067",
       "gesicht": [
        0.528,
        0.335
@@ -2031,20 +2217,22 @@
     "lichtstaerke": "T1.5 (T1.5–T16)",
     "bildkreis": "Full Frame",
     "gewicht": "ca. 0,38–0,49 kg (28 mm 398 g, 50 mm 416 g, 75 mm 450 g, 21 mm 491 g)",
-    "mount": "E",
+    "mount": "E (M-Mount-Varianten, PL nicht bestätigt)",
     "besonderheiten": "Kompakte Cine-Version mit 16 Lamellen, Front 67 mm, M62-Filter, mit Zahnrädern.",
     "charakter": "Moderne Leica-M-naher Look: scharf, kontrastreich, saubere Farben, runde Blendensterne und cremiges Bokeh.",
     "quellen": [
      "https://www.cined.com/thypoch-simera-c-cine-lenses-released-compact-cinema-primes/",
      "https://petapixel.com/2024/10/17/thypochs-new-simera-c-e-mount-cine-lenses-are-affordable-and-lightweight",
      "https://www.adorama.com/tysc15e.html"
-    ]
+    ],
+    "serie_lang": "Simera C"
    }
   ]
  },
  {
   "id": "tribe7",
   "name": "Tribe7",
+  "kurz": "Blackwing T",
   "serien": [
    {
     "id": "blackwing-t",
@@ -2055,11 +2243,16 @@
       "id": "27mm",
       "brennweite": "27mm",
       "blende": "T1.9",
+      "clip": "C028",
       "gesicht": [
        0.525,
        0.313
       ],
       "vimeo": "https://vimeo.com/1256596557/27a34b49e1",
+      "breathing": {
+       "prozent": 7.0,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_1.jpg",
@@ -2087,11 +2280,16 @@
       "id": "37mm",
       "brennweite": "37mm",
       "blende": "T1.9",
+      "clip": "C029",
       "gesicht": [
        0.54,
        0.265
       ],
       "vimeo": "https://vimeo.com/1256596657/2de3a64f80",
+      "breathing": {
+       "prozent": 6.5,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_1.jpg",
@@ -2119,11 +2317,16 @@
       "id": "47mm",
       "brennweite": "47mm",
       "blende": "T1.9",
+      "clip": "C030",
       "gesicht": [
        0.549,
        0.31
       ],
       "vimeo": "https://vimeo.com/1256596663/99140652d2",
+      "breathing": {
+       "prozent": 6.9,
+       "stufe": "stark"
+      },
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_1.jpg",
@@ -2150,7 +2353,7 @@
     ],
     "brennweiten_verfuegbar": "27, 37, 47, 57, 77, 107, 137 mm",
     "lichtstaerke": "T1.9 (T1.9–T22)",
-    "bildkreis": "Full Frame / Large Format",
+    "bildkreis": "Full Frame / Large Format (nicht bestätigt)",
     "gewicht": "ca. 1,45–1,7 kg (27 mm 1,63, 37 mm 1,5, 47 mm 1,45 kg)",
     "mount": "PL",
     "besonderheiten": "Getunete Fotoobjektive mit Cine-Gehäuse; T-Tuned = Blackwing-Look mit definierten Flares/Kontrast.",
@@ -2159,7 +2362,8 @@
      "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/tribe7-blackwing7-t-tuned-cine-lenses",
      "https://www.keslowcamera.com/gear/tribe7-blackwing7-primes/",
      "https://www.fusion.servicevision.es/en/?p=16788"
-    ]
+    ],
+    "serie_lang": "Blackwing7 T-Tuned"
    }
   ]
  }

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
+<!-- Nur Dark (Holger 18.12.): der Artifact-Rahmen setzt data-theme nach seinem Thema, hier zurück auf dark -->
 <script>{const h=document.documentElement,f=()=>{if(h.dataset.theme!=='dark')h.dataset.theme='dark'};f();new MutationObserver(f).observe(h,{attributes:true,attributeFilter:['data-theme']})}</script>
 <title>Lens Day bei KLT · neoStudio</title>
 <meta name="claude:search" content="Bildvergleich von 54 Kinoobjektiven aus einem Lens Day bei KLT Rental. Man wählt Hersteller und Linse und klickt sich durch fünf Standbilder je Linse: offene Blende, Blende 2.8, Flare und zwei Close-Focus-Bilder. Dunkle Galerie mit großen Bildern und Herstellerkarten.">
@@ -45,6 +46,7 @@
           <div><span>Blende</span><b id="w-blende"></b></div>
           <div><span>Video</span><b id="w-video"></b></div>
         </div>
+        <p class="karte__breathing" id="w-breathing" hidden></p>
       </div>
       <div class="karte__linsen" id="linsen" role="group" aria-label="Linsen"></div>
       <dl class="karte__fakten" id="fakten"></dl>
@@ -59,10 +61,11 @@
     </div>
     <figure class="vergleich__bild" id="v-bild">
       <img id="v-a" alt="">
-      <img id="v-b" alt="">
+      <div class="vergleich__b"><img id="v-b" alt=""></div>
       <div class="vergleich__linie" aria-hidden="true"></div>
       <span class="vergleich__schild" id="v-schild-a" aria-hidden="true"></span>
       <span class="vergleich__schild vergleich__schild--b" id="v-schild-b" aria-hidden="true"></span>
+      <button class="sucher__zoom" id="v-zoom" aria-pressed="false" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
       <input type="range" id="v-regler" min="0" max="100" value="50" aria-label="Trennlinie zwischen linker und rechter Linse">
     </figure>
     <div class="vergleich__wahl">

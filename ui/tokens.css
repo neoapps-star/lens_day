@@ -1,63 +1,71 @@
-
+/* neoCode UI-Baukasten · tokens.css · Version siehe VERSION
+   Eine Liste von Variablennamen für alle WebView-Apps. Keine App-Klassen hier, nur Werte.
+   Farbschema: html[data-theme="dark"|"light"]; ohne Attribut = Auto (folgt macOS).
+   Die Selektoren gelten auch auf beliebigen Elementen ([data-theme] auf einem Container), damit die Galerie
+   Dark und Bright nebeneinander zeigen kann.
+   Schriftgrad Klein/Normal/Groß skaliert NICHT hier, sondern über WKWebView.pageZoom (UIRahmen.swift).
+   Im Browser (Vorschau, Galerie) übernimmt ui.js das mit CSS zoom. */
 
 :root {
-  
+  /* ---------- Schrift (Standard 19.11.2026: Lesetext 14 px, Anmerkung 12 px, nie unter 11 px) ---------- */
   --ui-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
   --ui-font-mono: ui-monospace, "SF Mono", Menlo, monospace;
-  --ui-text: 14px;          
-  --ui-note: 12px;          
-  --ui-note-min: 11px;      
-  --ui-h1: 22px;            
-  --ui-h2: 16px;            
-  --ui-h3: 13px;            
-  --ui-kpi: 28px;           
-  --ui-kpi-gross: 34px;     
-  --ui-zeile: 1.45;         
+  --ui-text: 14px;          /* Lesetext: Fließtext, Zellen, Knöpfe, Reiter, Felder, Erklärsätze */
+  --ui-note: 12px;          /* Anmerkung: Quelle, Stand, Fußnote, Achse, Plakette */
+  --ui-note-min: 11px;      /* Untergrenze, nur Achsenbeschriftung im Diagramm */
+  --ui-h1: 22px;            /* Seitentitel */
+  --ui-h2: 16px;            /* Kartentitel, Abschnitt */
+  --ui-h3: 13px;            /* kleiner Kartenkopf in Nebenfarbe (wie .ds-card h3) */
+  --ui-kpi: 28px;           /* Kennzahl in einer Kachel */
+  --ui-kpi-gross: 34px;     /* Hauptkennzahl oben links */
+  --ui-zeile: 1.45;         /* Zeilenhöhe Lesetext */
 
-  
-  --ui-dichte: 1;           
+  /* ---------- Abstände (4er-Raster) und Dichte ---------- */
+  --ui-dichte: 1;           /* html[data-dichte="kompakt"|"luftig"] ändert nur diesen Faktor */
   --ui-a1: calc(4px * var(--ui-dichte));
   --ui-a2: calc(8px * var(--ui-dichte));
   --ui-a3: calc(12px * var(--ui-dichte));
   --ui-a4: calc(16px * var(--ui-dichte));
   --ui-a5: calc(24px * var(--ui-dichte));
   --ui-a6: calc(32px * var(--ui-dichte));
-  --ui-luecke: 14px;        
+  --ui-luecke: 14px;        /* Abstand zwischen Karten im Raster */
 
-  
-  --ui-r-s: 6px;            
-  --ui-r: 10px;             
-  --ui-r-l: 14px;           
-  --ui-r-pille: 999px;      
+  /* ---------- Radien, Linien, Schatten ---------- */
+  --ui-r-s: 6px;            /* Felder, Knöpfe, Tooltips */
+  --ui-r: 10px;             /* Segment-Schalter, Zustände */
+  --ui-r-l: 14px;           /* Karten */
+  --ui-r-pille: 999px;      /* Chips */
   --ui-rand: 1px;
   --ui-schatten: 0 4px 16px rgb(0 0 0 / 18%);
-  --ui-klick-min: 28px;     
+  --ui-klick-min: 28px;     /* Mindesthöhe Klickfläche (DESIGN.md: ≥ 24 px) */
   --ui-dauer: .18s;
 
-  
+  /* ---------- Farben Dark (Vorgabe, wenn data-theme fehlt und macOS dunkel ist) ----------
+     Seit 1.1.0 (20.11.2026) Markenschicht: warmes Filmschwarz, warmes Weiß, Teal-Akzent (neoCode/MARKE-HOLGER.md).
+     Statusfarben --ui-pos/neg/warn/info und Diagrammreihen unverändert. Prüfung: werkzeug/marke_pruefen.py */
   color-scheme: dark;
-  --ui-bg: #0e0f11;         
-  --ui-surface: #17191c;    
-  --ui-raised: #212327;     
-  --ui-line: #2c2e33;       
-  --ui-fg: #ece8e1;         
-  --ui-muted: #9c968c;      
-  --ui-accent: #3aa39a;     
-  --ui-on-accent: #0e0f11;  
-  --ui-pos: #4cc38a;        
-  --ui-neg: #ff7b72;        
-  --ui-warn: #e3b341;       
-  --ui-info: #5b8ff9;       
-  --ui-focus: #5cc4ba;      
+  --ui-bg: #0e0f11;         /* Seitenhintergrund */
+  --ui-surface: #17191c;    /* Karte */
+  --ui-raised: #212327;     /* Chip, Hover, aktive Fläche, Tabellenkopf */
+  --ui-line: #2c2e33;       /* Rahmen, Trennlinien */
+  --ui-fg: #ece8e1;         /* Text */
+  --ui-muted: #9c968c;      /* Nebentext, Anmerkung */
+  --ui-accent: #3aa39a;     /* Teal (Marke), Auswahl, Links, Fokus von Reitern. Nie Amber: verwechselbar mit --ui-warn */
+  --ui-on-accent: #0e0f11;  /* Text auf Akzentfläche */
+  --ui-pos: #4cc38a;        /* Gewinn, ok, erledigt */
+  --ui-neg: #ff7b72;        /* Verlust, Fehler, hohes Risiko */
+  --ui-warn: #e3b341;       /* Warnung, offen, mittel */
+  --ui-info: #5b8ff9;       /* Hinweis, lädt */
+  --ui-focus: #5cc4ba;      /* Fokusrahmen */
   --ui-pos-flaeche: rgb(76 195 138 / 16%);
   --ui-neg-flaeche: rgb(255 123 114 / 16%);
   --ui-warn-flaeche: rgb(227 179 65 / 16%);
   --ui-neutral-flaeche: rgb(156 150 140 / 10%);
-  
+  /* Diagrammreihen (offline-SVG), unterscheidbar in Dark und Bright */
   --ui-reihe-1: #7aa2ff; --ui-reihe-2: #4cc38a; --ui-reihe-3: #e3b341; --ui-reihe-4: #c792ea; --ui-reihe-5: #ff7b72; --ui-reihe-6: #56c7d6;
 }
 
-
+/* ---------- Bright ---------- */
 :root[data-theme="light"], [data-theme="light"] {
   color-scheme: light;
   --ui-bg: #f4f1ec;
@@ -80,7 +88,7 @@
   --ui-schatten: 0 4px 16px rgb(30 25 20 / 12%);
   --ui-reihe-1: #2f5bd3; --ui-reihe-2: #1a7a43; --ui-reihe-3: #b7791f; --ui-reihe-4: #7b4fc4; --ui-reihe-5: #c23b32; --ui-reihe-6: #0f7f8c;
 }
-
+/* Dark ausdrücklich (für Container in der Galerie, auch wenn :root hell ist) */
 [data-theme="dark"] {
   color-scheme: dark;
   --ui-bg: #0e0f11; --ui-surface: #17191c; --ui-raised: #212327; --ui-line: #2c2e33; --ui-fg: #ece8e1; --ui-muted: #9c968c;
@@ -89,7 +97,7 @@
   --ui-schatten: 0 4px 16px rgb(0 0 0 / 18%);
   --ui-reihe-1: #7aa2ff; --ui-reihe-2: #4cc38a; --ui-reihe-3: #e3b341; --ui-reihe-4: #c792ea; --ui-reihe-5: #ff7b72; --ui-reihe-6: #56c7d6;
 }
-
+/* Auto: kein data-theme, macOS hell */
 @media (prefers-color-scheme: light) {
   :root:not([data-theme]) {
     color-scheme: light;
@@ -101,7 +109,7 @@
   }
 }
 
-
+/* ---------- Einstellungen, die nur Tokens umstellen ---------- */
 html[data-dichte="kompakt"] { --ui-dichte: .75; --ui-luecke: 10px; }
 html[data-dichte="luftig"]  { --ui-dichte: 1.25; --ui-luecke: 18px; }
 html[data-kontrast] { --ui-muted: var(--ui-fg); --ui-line: color-mix(in srgb, var(--ui-fg) 35%, transparent); }
