@@ -133,7 +133,8 @@
      "https://petapixel.com/2026/10/22/cooke-brings-its-legendary-s4-i-s35-lenses-to-full-frame-cinema-cameras/",
      "https://www.newsshooter.com/2026/10/20/cooke-s4-ff-i/"
     ],
-    "serie_lang": "S4/i FF (S4 FF/i)"
+    "serie_lang": "S4/i FF (S4 FF/i)",
+    "bauart": "Sphärisch"
    },
    {
     "id": "ap3",
@@ -264,7 +265,9 @@
      "https://nofilmschool.com/cooke-85mm-macro-anamorphic",
      "https://www.adorama.com/coeaff50.html"
     ],
-    "serie_lang": "Anamorphic/i Full Frame Plus"
+    "serie_lang": "Anamorphic/i Full Frame Plus",
+    "bauart": "Anamorphotisch",
+    "stauchung": "1,8x"
    },
    {
     "id": "panchro-classic",
@@ -358,7 +361,8 @@
      "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/cooke-panchro-classic-full-frame-prime-lenses",
      "https://www.bhphotovideo.com/c/product/1345526-REG/cooke_ckepc_50_50mm_panchro_i_classic.html"
     ],
-    "serie_lang": "Panchro/i Classic (FF)"
+    "serie_lang": "Panchro/i Classic (FF)",
+    "bauart": "Sphärisch"
    },
    {
     "id": "sp3",
@@ -489,7 +493,8 @@
      "https://www.keslowcamera.com/gear/cooke-sp3-primes",
      "https://petapixel.com/2023/09/05/cookes-sp3-lenses-bring-vintage-cooke-look-to-modern-cameras"
     ],
-    "serie_lang": "SP3 (Speed Panchro)"
+    "serie_lang": "SP3 (Speed Panchro)",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -590,7 +595,8 @@
      "https://www.bhphotovideo.com/c/product/1879090-REG/arri_kk_0053525_enso_prime_58mm_t2_1.html",
      "https://www.keslowcamera.com/gear/arri-enso-prime-lenses/"
     ],
-    "serie_lang": "Enso Prime"
+    "serie_lang": "Enso Prime",
+    "bauart": "Sphärisch"
    },
    {
     "id": "signature-prime",
@@ -721,7 +727,8 @@
      "https://www.bhphotovideo.com/c/product/1389617-REG/arri_kk_0019104_arri_signature_prime_47_t1_8.html",
      "https://www.provideocoalition.com/quick-look-signature-primes/"
     ],
-    "serie_lang": "Signature Prime"
+    "serie_lang": "Signature Prime",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -859,7 +866,9 @@
      "https://www.keslowcamera.com/gear/atlas-mercury-anamorphic-primes/",
      "https://www.redsharknews.com/atlas-adds-54mm-95mm-and-138mm-to-mercury-series-lenses"
     ],
-    "serie_lang": "Mercury (1.5x Anamorphic)"
+    "serie_lang": "Mercury (1.5x Anamorphic)",
+    "bauart": "Anamorphotisch",
+    "stauchung": "1,5x"
    }
   ]
  },
@@ -1027,14 +1036,16 @@
     "bildkreis": "Full Frame (36 x 24 mm)",
     "gewicht": "ca. 0,8 kg (1,7 lb)",
     "mount": "PL, E, EF, L, RF, Z (wechselbar)",
-    "besonderheiten": "Leichte 1.33x Anamorphoten, 80 mm Front, 77 mm Filtergewinde; Squeeze real eher ca. 1,4x.",
+    "besonderheiten": "Leichte Anamorphoten mit 1,4x Stauchung (Hersteller nennt 1.33x), 80 mm Front, 77 mm Filtergewinde.",
     "charakter": "Dezent anamorphotisch mit Streaks und leicht ovalem Bokeh, relativ sauber, geringe Verzeichnung, weiche Abbildung.",
     "quellen": [
      "https://cined.com/blazar-mantis-1-33x-anamorphic-full-frame-lightweight-lens-series-announced",
      "https://www.newsshooter.com/2025/04/06/blazar-lens-mantis-1-33x-anamorphic-lenses-first-look/",
      "https://www.rubbermonkey.co.nz/Blazar-MANTIS-75mm-T2-0-1-33x-Anamorphic-Lens-ARRI-PL"
     ],
-    "serie_lang": "Mantis (1.33x Anamorphic)"
+    "serie_lang": "Mantis (1.4x Anamorphic)",
+    "bauart": "Anamorphotisch",
+    "stauchung": "1,4x"
    },
    {
     "id": "remus",
@@ -1165,7 +1176,9 @@
      "https://www.cined.com/blazar-remus-1-5x-anamorphic-lens-series-announced/",
      "https://www.newsshooter.com/2024/07/01/blazar-remus-s35-35mm-t1-6-1-5x-anamorphic-lens-review/"
     ],
-    "serie_lang": "Remus (1.5x Anamorphic)"
+    "serie_lang": "Remus (1.5x Anamorphic)",
+    "bauart": "Anamorphotisch",
+    "stauchung": "1,5x"
    }
   ]
  },
@@ -1265,7 +1278,8 @@
      "https://www.keslowcamera.com/gear/canon-fd-zero-optik-rehoused/",
      "https://www.pstechnik.de/lens-rehousing/canon-fd"
     ],
-    "serie_lang": "FD rehoused (Zero FD)"
+    "serie_lang": "FD rehoused (Zero FD)",
+    "bauart": "Sphärisch"
    },
    {
     "id": "zero",
@@ -1320,7 +1334,8 @@
     "quellen": [
      "https://no-drama.co.uk/?p=3600"
     ],
-    "serie_lang": "Mamiya Super Deluxe rehoused"
+    "serie_lang": "Mamiya Super Deluxe rehoused",
+    "bauart": "Sphärisch"
    },
    {
     "id": "zero-af",
@@ -1375,7 +1390,8 @@
     "quellen": [
      "https://mail.cinelenswiki.com/lens:zero_optikminoltarokkor35mmf1.8"
     ],
-    "serie_lang": "Minolta (AF) rehoused"
+    "serie_lang": "Minolta (AF) rehoused",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -1512,7 +1528,8 @@
      "https://www.newsshooter.com/2026/09/11/dzofilm-arles-25-75mm-65-180mm-t2-6-zooms-prime-matched-full-frame-set-at-ibc-2026/",
      "https://petapixel.com/2026/09/08/dzofilms-full-frame-arles-zooms-promise-prime-level-performance/"
     ],
-    "serie_lang": "Arles Zoom 25-75 T2.6"
+    "serie_lang": "Arles Zoom 25-75 T2.6",
+    "bauart": "Sphärisch"
    },
    {
     "id": "pictor-zoom-20-55",
@@ -1643,7 +1660,8 @@
      "https://www.newsshooter.com/2020/11/03/dzofilm-pictor-zoom-s35-20-55mm-t2-8-50-125mm-t2-8-review/",
      "https://cameradecision.com/lenses/cinelens/DZOFilm-Pictor-20-to-55mm-T2.8-Super35-Parfocal"
     ],
-    "serie_lang": "Pictor Zoom 20-55 T2.8"
+    "serie_lang": "Pictor Zoom 20-55 T2.8",
+    "bauart": "Sphärisch"
    },
    {
     "id": "vespid-2",
@@ -1774,7 +1792,8 @@
      "https://www.adorama.com/dzov26setix.html",
      "https://www.cined.com/dzofilm-vespid-prime-ii-first-look-affordable-full-frame-prime-lenses/"
     ],
-    "serie_lang": "Vespid 2"
+    "serie_lang": "Vespid 2",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -1912,7 +1931,8 @@
      "https://crashzoom.prezly.com/elysas-releases-muse-prime-lenses-with-larger-than-lf-coverage-and-custom-options-for-one-of-a-kind-bokeh-sharpness-and-flare",
      "https://hotrodcameras.com/collections/elysas/products/elysas-muse-prime-3-lens-kit-pl-mount"
     ],
-    "serie_lang": "Muse Prime"
+    "serie_lang": "Muse Prime",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -2049,7 +2069,8 @@
      "https://www.pstechnik.de/lens-rehousing/leica-r",
      "https://www.pstechnik.de/tpl/download/Leica-R_Rehousing_TechnicalData_20210519.pdf"
     ],
-    "serie_lang": "Leica R rehoused"
+    "serie_lang": "Leica R rehoused",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -2187,7 +2208,8 @@
      "https://hdgear.tv/catalog/lenses/prime/richard-gale-clavius-primes",
      "https://www.newsshooter.com/2024/10/25/richard-gale-optics-clavius-lens-sets-available-to-ship-now/"
     ],
-    "serie_lang": "Clavius"
+    "serie_lang": "Clavius",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -2325,7 +2347,8 @@
      "https://petapixel.com/2024/10/17/thypochs-new-simera-c-e-mount-cine-lenses-are-affordable-and-lightweight",
      "https://www.adorama.com/tysc15e.html"
     ],
-    "serie_lang": "Simera C"
+    "serie_lang": "Simera C",
+    "bauart": "Sphärisch"
    }
   ]
  },
@@ -2463,7 +2486,8 @@
      "https://www.keslowcamera.com/gear/tribe7-blackwing7-primes/",
      "https://www.fusion.servicevision.es/en/?p=16788"
     ],
-    "serie_lang": "Blackwing7 T-Tuned"
+    "serie_lang": "Blackwing7 T-Tuned",
+    "bauart": "Sphärisch"
    }
   ]
  }

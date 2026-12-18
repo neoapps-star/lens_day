@@ -90,6 +90,7 @@ function zeichneKarte() {
 
   const fakt = (t, v, breit) => v ? [el('div', { class: breit ? 'breit' : '' }, el('dt', {}, t), el('dd', {}, v))] : [];
   $('fakten').replaceChildren(
+    ...fakt('Bauart', s.bauart), ...fakt('Stauchung', s.stauchung),
     ...fakt('Lichtstärke', s.lichtstaerke, true), ...fakt('Bildkreis', s.bildkreis), ...fakt('Mount', s.mount),
     ...fakt('Gewicht', s.gewicht, true), ...fakt('Brennweiten der Serie', s.brennweiten_verfuegbar, true));
 
@@ -106,11 +107,13 @@ let L = [], v = { a: 0, b: 0, m: 2, z: 1 };
 function vergleichVorbereiten() {
   L = D.flatMap((h) => h.serien.flatMap((s) => s.linsen.map((l) => ({ h, s, l }))));
   v.b = Math.max(0, L.findIndex((x) => x.h !== L[0].h)); // rechts standardmäßig ein anderer Hersteller
-  const opt = (h, s, sel) => s.linsen.map((l) => { const i = L.findIndex((x) => x.l === l); const o = el('option', { value: i }, `${name(h, s)} ${l.brennweite} ${l.blende}`); o.selected = i === sel; return o; });
+  const opt = (h, s, sel) => s.linsen.map((l) => { const i = L.findIndex((x) => x.l === l); const o = el('option', { value: i }, `${name(h, s)} ${l.brennweite} ${l.blende}${s.stauchung ? ` · ${s.stauchung}` : ''}`); o.selected = i === sel; return o; });
   // Holger 18.12.: Rehousings (Marke ≠ Hersteller, z. B. Zero Optics) in einer Gruppe unter dem Hersteller
-  const optionen = (sel) => D.flatMap((h) => h.serien.some((s) => s.marke !== h.name)
-    ? [el('optgroup', { label: h.name }, ...h.serien.flatMap((s) => opt(h, s, sel)))]
-    : h.serien.map((s) => el('optgroup', { label: name(h, s) }, ...opt(h, s, sel))));
+  const gruppen = (sel, bauart) => D.flatMap((h) => { const ss = h.serien.filter((s) => s.bauart === bauart); return !ss.length ? [] : ss.some((s) => s.marke !== h.name)
+    ? [el('optgroup', { label: h.name }, ...ss.flatMap((s) => opt(h, s, sel)))]
+    : ss.map((s) => el('optgroup', { label: name(h, s) }, ...opt(h, s, sel))); });
+  // Holger 18.12.: Liste in Sphärisch / Anamorphotisch geteilt; optgroups lassen sich nicht schachteln -> Kopfzeile als gesperrte Option
+  const optionen = (sel) => ['Sphärisch', 'Anamorphotisch'].flatMap((b) => [el('option', { disabled: '' }, `── ${b.toUpperCase()} ──`), ...gruppen(sel, b)]);
   $('v-wahl-a').replaceChildren(...optionen(v.a));
   $('v-wahl-b').replaceChildren(...optionen(v.b));
   $('v-wahl-a').onchange = (e) => { v.a = +e.target.value; zeichneVergleich(); };
