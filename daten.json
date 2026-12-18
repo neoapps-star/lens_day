@@ -84,18 +84,24 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "10.5, 14, 18, 21, 24, 28, 32, 40, 47, 58, 75, 105, 150, 250 mm (+350/500 mit Extender)",
-    "lichtstaerke": "T2.1 (10.5 mm T2.8, 14 mm T2.5, 150/250 mm T2.5/T2.8)",
-    "bildkreis": "Large Format (ca. 43 mm)",
-    "gewicht": "ca. 1,4 kg (21 mm) bis 2,3 kg (10.5 mm)",
-    "mount": "LPL (LDS/ /i)",
-    "besonderheiten": "Abstimmbar (tuneable) LF-Primes, 14 Brennweiten, Frontdurchmesser meist 95 mm, gleiche Zahnringlage.",
-    "charakter": "Moderner, sauberer ARRI-Look mit sanftem Kontrast und neutralen Farben; wegen Tuning anpassbar (Flare, Bokeh), eher sanft als clinical.",
+    "brennweiten_verfuegbar": "10.5, 14, 18, 21, 24, 28, 32, 40, 47, 58, 75, 105, 150, 250 mm; 350 mm (250 mm + 1.4x) und 500 mm (250 mm + 2.0x) mit Extender",
+    "lichtstaerke": "T2.1 von 18 bis 105 mm; 10.5 mm T2.8, 14 mm T2.5, 150 mm T2.5, 250 mm T2.8 (350 mm T4.0, 500 mm T5.8)",
+    "bildkreis": "Large Format",
+    "gewicht": "1,3–2,9 kg (250 mm 2,9 kg)",
+    "mount": "LPL",
+    "besonderheiten": "Abstimmbare LF-Primes: über externe Vintage Elements lässt sich Charakter (Feldkrümmung, etwas sphärische Aberration) hinzufügen. Elektronische magnetische Rückfilter-Aufnahme an allen Brennweiten; Nahfokus je nach Brennweite bis ca. 1:4.",
+    "charakter": "Moderner ARRI-Look, in Richtung leicht vintage abstimmbar; Flare laut Kameramann-Zitat in ARRI-Material angenehm. Zu Verzeichnung und CA gibt es keinen unabhängigen Messtest, nur die Herstellerangabe, dass das kurze Auflagemaß CA und Verzeichnung reduzieren soll; kaum Focus Breathing laut Kameramann-Aussage.",
     "quellen": [
      "https://www.arri.com/en/cine-lenses/enso-prime-lenses/enso-lenses-technical-data",
+     "https://www.newsshooter.com/2024/10/15/arri-enso-first-look/",
+     "https://www.cined.com/arri-enso-prime-lenses-introduced-tuneable-lenses-aimed-at-mid-budget-productions/",
+     "https://www.fdtimes.com/2024/10/15/arri-enso-prime-lenses",
      "https://www.bhphotovideo.com/c/product/1879090-REG/arri_kk_0053525_enso_prime_58mm_t2_1.html",
      "https://www.keslowcamera.com/gear/arri-enso-prime-lenses/"
     ],
+    "front_filter": "Front 95 mm bei 18–150 mm; 250 mm sowie 350/500 mm mit Extender Front 114 mm; 10.5 und 14 mm laut ARRI-Tabelle mit '134 / 156 mm' angegeben (Zuordnung der beiden Werte nicht eindeutig). Frontfilter-Gewinde unbekannt; ARRI nennt nur die magnetische Rückfilter-Aufnahme.",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Enso Prime",
     "bauart": "Sphärisch"
    },
@@ -216,18 +222,26 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "12, 15, 18, 21, 25, 29, 35, 40, 47, 58, 75, 95, 125, 150, 200, 280 mm",
-    "lichtstaerke": "T1.8 (bis 150 mm), 200 mm T2.5, 280 mm T2.8",
-    "bildkreis": "Large Format (ca. 46 mm)",
-    "gewicht": "ca. 1,8 kg (47 mm) bis ca. 2,8 kg (12 mm)",
-    "mount": "LPL",
-    "besonderheiten": "Für ALEXA LF entwickelt, 16 Brennweiten, große Frontelemente (meist 114 mm), /i und LDS.",
-    "charakter": "Sehr weicher, organischer Look mit sanftem Kontrastabfall, schöne Hauttöne, große cremige Bokeh, Flares eher ruhig.",
+    "brennweiten_verfuegbar": "12, 15, 18, 21, 25, 29, 35, 40, 47, 58, 75, 95, 125, 150, 200, 280 mm (16 Primes)",
+    "lichtstaerke": "T1.8 von 12 bis 150 mm; 200 mm T2.5; 280 mm T2.8",
+    "bildkreis": "Large Format (44,7 mm)",
+    "gewicht": "1,7 kg (35 mm) bis 3,25 kg (150 mm)",
+    "mount": "LPL (alle Signature Primes, kein PL-Bajonett ab Werk)",
+    "besonderheiten": "Magnesium-Gehäuse, Rückfilter-Halter zum Anpassen des Looks, LDS-2 /i-Daten. Bildkreis 44,7 mm; nahezu telezentrisches Design.",
+    "charakter": "Warmer, weicher Look mit schönen Hauttönen und seidigem Bokeh; Flares zart und kontrolliert, nicht eliminiert. Sehr geringe Verzeichnung (ca. unter 1 % selbst bei 12 mm laut Art Adams, zweite Hand), kaum Focus Breathing, CA gering, Restsäume eher gelb/blau. Einzelne Tests nennen dennoch etwas CA; zu Vignette dünne Belegung.",
     "quellen": [
+     "https://www.arri.com/resource/blob/73154/e6c443e63702df830a8d04ba3758bb13/3-2-0-arri-prime-lenses-spherical-data.pdf",
+     "https://www.arrirental.com/resource/blob/225644/19851d0ec1bdff88d86e254dd71f34f3/signature-brochure-data.pdf",
+     "https://www.vahire.com/wp-content/uploads/Arri-Signature-Primes-Specifications.pdf.pdf",
+     "https://www.arri.com/en/cine-lenses/signature-lenses/signature-primes-zooms/arri-signature-lenses-faq",
+     "https://wolfcrow.com/why-should-you-use-arri-signature-primes-for-your-next-project/",
+     "https://www.provideocoalition.com/quick-look-signature-primes/",
      "https://www.keslowcamera.com/gear/arri-signature-primes/",
-     "https://www.bhphotovideo.com/c/product/1389617-REG/arri_kk_0019104_arri_signature_prime_47_t1_8.html",
-     "https://www.provideocoalition.com/quick-look-signature-primes/"
+     "https://www.bhphotovideo.com/c/product/1389617-REG/arri_kk_0019104_arri_signature_prime_47_t1_8.html"
     ],
+    "front_filter": "Front 114 mm bei 18–200 mm; 12 mm und 280 mm Front 134 mm; 15 mm Front 156 mm. Frontfilter-Gewinde unbekannt; ARRI sieht Rückfilter-Halter (magnetisch) vor.",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Signature Prime",
     "bauart": "Sphärisch"
    }
@@ -355,18 +369,25 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "36, 42, 54, 72, 95, 138 mm",
-    "lichtstaerke": "T2.2 (T2.2–T16)",
+    "brennweiten_verfuegbar": "24, 27, 32, 36, 42, 54, 72, 95, 138 mm (neun Brennweiten; 24/27/32 seit 2025 neu)",
+    "lichtstaerke": "T2.2 von 24 bis 95 mm, 138 mm T2.6",
     "bildkreis": "Full Frame (36.7 x 25.54 mm)",
-    "gewicht": "ca. 1,1–1,3 kg (36 mm 1,2 kg, 42 mm 1,1 kg, 54 mm ca. 1,3 kg)",
-    "mount": "PL",
-    "besonderheiten": "1.5x Anamorphot, Frontdurchmesser 95 mm, Close Focus 0,45–0,75 m.",
-    "charakter": "Anamorphotischer Look mit kontrolliertem Kontrast, horizontale blaue Streaks, ovales Bokeh, moderate Verzeichnung, recht sauber und modern.",
+    "gewicht": "1,1 kg (36 mm) bis 2,1 kg (95 mm)",
+    "mount": "PL (alle); Mirrorless per PL-Adapter",
+    "besonderheiten": "Vollformat-Anamorphoten 1.5x (Bildfeld 36,7 x 25,54 mm), 14 Lamellen, 24/27 mm laut Atlas größer als Vollformat; Gewichte 1,1 kg (36 mm) bis 2,1 kg (95 mm), Länge 11–20 cm.",
+    "charakter": "Vintage-geometrischer Look mit goldenen Streak-Flares und ovalem Bokeh; gewollte Tonnenverzeichnung, klassische Bildfeldwölbung/Randabfall (Frame Falloff), CA laut Hersteller nahezu null (nahe apochromatisch), kein Mumping; 27 mm atmet weniger als 36 mm (Herstellerangabe).",
     "quellen": [
+     "https://atlaslensco.com/mercury/",
+     "https://www.newsshooter.com/2025/06/06/atlas-lens-co-24mm-t2-2-27mm-t2-2-32mm-t2-2-mercury-1-5x-anamorphic-lenses/",
+     "https://www.provideocoalition.com/atlas-lens-co-launches-new-mercury-line-of-1-5x-anamorphic-lenses/",
+     "https://cined.com/?p=254864",
      "https://atlaslensco.com/pages/mercury-series-anamorphic-lenses",
      "https://www.keslowcamera.com/gear/atlas-mercury-anamorphic-primes/",
      "https://www.redsharknews.com/atlas-adds-54mm-95mm-and-138mm-to-mercury-series-lenses"
     ],
+    "front_filter": "Front 95 mm bei allen außer 24 mm (114 mm); 86-mm-Schraubfilter nur bei 36–138 mm, 24/27/32 mm ohne Filtergewinde",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Mercury (1.5x Anamorphic)",
     "bauart": "Anamorphotisch",
     "stauchung": "1,5x"
@@ -532,18 +553,25 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "25, 35, 50, 75, 100, 135 mm",
-    "lichtstaerke": "T2.0 (35/50/75), T2.4 (25/100), T3.2 (135)",
+    "brennweiten_verfuegbar": "25, 35, 50, 75, 100, 135 mm (135 mm seit Dez. 2025 als sechstes Objektiv)",
+    "lichtstaerke": "25 mm T2.4, 35/50/75 mm T2.0, 100 mm T2.4, 135 mm T3.2",
     "bildkreis": "Full Frame (36 x 24 mm)",
-    "gewicht": "ca. 0,8 kg (1,7 lb)",
-    "mount": "PL, E, EF, L, RF, Z (wechselbar)",
-    "besonderheiten": "Leichte Anamorphoten mit 1,4x Stauchung (Hersteller nennt 1.33x), 80 mm Front, 77 mm Filtergewinde.",
-    "charakter": "Dezent anamorphotisch mit Streaks und leicht ovalem Bokeh, relativ sauber, geringe Verzeichnung, weiche Abbildung.",
+    "gewicht": "ca. 650–790 g",
+    "mount": "PL und E nativ; EF, RF, Z, L über wechselbare Mounts (Herstellerangabe über Händler/Presse; laut B&H-Nutzerfrage passt die PL-Version nicht ohne Mountwechsel an Z)",
+    "besonderheiten": "Leichte Anamorphoten mit ovaler 14-Lamellen-Blende hinten, die laut Blazar an 1.5x–2x erinnert; Fokusweg 180°. Hersteller nennt 1.33x, unsere Messung ergibt ca. 1,4x.",
+    "charakter": "Dezent anamorphotischer Look mit leicht ovalem Bokeh und Streaks, Flares mit leichtem Amber-Stich; CineD erwartet Schärfe auf Remus-Niveau oder etwas besser. Unabhängige Messungen zu CA, Verzeichnung, Atmung oder Randabfall wurden nicht gefunden (unbekannt).",
     "quellen": [
+     "https://www.cined.com/blazar-mantis-1-33x-anamorphic-full-frame-lightweight-lens-series-announced",
+     "https://www.newsshooter.com/2025/12/13/blazar-mantis-135mm-t3-2-1-33x-ff-anamorphic-lens/",
+     "https://www.bhphotovideo.com/c/product/1908427-REG/blazar_lens_mantis_35mm_t2_0_1_33x.html/reviews",
+     "https://www.bhphotovideo.com/c/product/1891360-REG/blazar_lens_mantis_50mm_t2_0_1_33x.html",
      "https://cined.com/blazar-mantis-1-33x-anamorphic-full-frame-lightweight-lens-series-announced",
      "https://www.newsshooter.com/2025/04/06/blazar-lens-mantis-1-33x-anamorphic-lenses-first-look/",
      "https://www.rubbermonkey.co.nz/Blazar-MANTIS-75mm-T2-0-1-33x-Anamorphic-Lens-ARRI-PL"
     ],
+    "front_filter": "Front 80 mm bei allen; Filtergewinde 77 mm bei allen außer 25 mm (dort laut CineD kein 77-mm-Gewinde)",
+    "hinterlinse": "unbekannt",
+    "poco2": "ja, in der Praxis bestätigt (neoStudio)",
     "serie_lang": "Mantis (1.4x Anamorphic)",
     "bauart": "Anamorphotisch",
     "stauchung": "1,4x"
@@ -665,18 +693,24 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "33, 35, 45, 50, 65, 85, 100, 125 mm",
-    "lichtstaerke": "T1.6 (35 S35) bis T4.0 (125); 33 T1.8, 45/50/65 T2.0, 85/100 T2.8",
+    "brennweiten_verfuegbar": "33, 35 (nur S35), 45, 50, 65, 85, 100, 125 mm",
+    "lichtstaerke": "33 mm T1.8, 35 mm T1.6 (S35), 45/65 mm T2.0, 50 mm T2.0 (CineD-Titel nennt T1.8, Newsshooter/Händler T2.0), 85/100 mm T2.8, 125 mm T4.0",
     "bildkreis": "Full Frame (36 x 24 mm); 35 mm nur S35",
-    "gewicht": "ca. 0,7–0,8 kg (45 mm 720 g, 65 mm 782 g)",
-    "mount": "PL, EF",
-    "besonderheiten": "Frontanamorphoten mit 1.5x, kaum große Hinterlinse (speedboosterbar), erhältlich mit Silver/Blue Flare.",
-    "charakter": "Charaktervoller Budget-Anamorph: kräftige Streaks, deutliche Flares, ovales Bokeh, leicht weich mit Randabfall, warm-neutral.",
+    "gewicht": "ca. 720–820 g",
+    "mount": "PL oder EF, vom Nutzer wechselbar; laut Lens Rentals zusätzlich Remus-M-Varianten (L, RF, E)",
+    "besonderheiten": "1.5x-Frontanamorphot, 16 Lamellen, Fokusweg 150°, Gewicht ca. 720–820 g; Blue- oder Amber-/Silver-Flare-Varianten, S35-Version nur beim 35 mm.",
+    "charakter": "Budget-Anamorph mit auffälligen Streaks und Glow bei allen Blenden; 45 mm: starke Tonnenverzeichnung, deutliche Vignette bei T2, kaum scharf am Rand (best bei T8–T11), stärkste CA; 65 mm: weniger Verzeichnung, mittig weich offen, ab ca. T5.6 gut; 100 mm: schärfster, wenig CA, fast dreieckiges Bokeh außen. Horizontale rot/cyan Farbsäume an Vertikalen (Review, 45/65/100 mm).",
     "quellen": [
-     "https://www.provideocoalition.com/review-blazar-remus-1-5x-anamorphic-lenses/",
      "https://www.cined.com/blazar-remus-1-5x-anamorphic-lens-series-announced/",
-     "https://www.newsshooter.com/2024/07/01/blazar-remus-s35-35mm-t1-6-1-5x-anamorphic-lens-review/"
+     "https://www.cined.com/jp/blazar-remus-50mm-t1-8-85mm-t2-8-and-125-t4-0-anamorphic-full-frame-primes-announced/",
+     "https://petapixel.com/2024/09/04/blazar-expands-anamorphic-remus-series-with-four-full-frame-primes",
+     "https://www.newsshooter.com/2024/07/01/blazar-remus-s35-35mm-t1-6-1-5x-anamorphic-lens-review/",
+     "https://www.lensrentals.com/rent/blazar-remus-anamorphic-5-lens-set-ef-silver-flare",
+     "https://www.provideocoalition.com/review-blazar-remus-1-5x-anamorphic-lenses/"
     ],
+    "front_filter": "Außendurchmesser 80 mm, Filtergewinde 77 mm; laut Händler und CineD gleich bei 33, 45, 50, 65, 85, 100 und 125 mm, beim 35 mm unbekannt",
+    "hinterlinse": "Rear-Element-Fassung sitzt laut Review nahe am Gehäuse (kein langer Überstand); Millimeterwert unbekannt",
+    "poco2": null,
     "serie_lang": "Remus (1.5x Anamorphic)",
     "bauart": "Anamorphotisch",
     "stauchung": "1,5x"
@@ -805,18 +839,21 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "18, 25, 35, 50, 75, 100 mm",
-    "lichtstaerke": "T2.0 (T2–T16)",
+    "brennweiten_verfuegbar": "18, 25, 35, 50, 75, 100 mm (6 Objektive)",
+    "lichtstaerke": "T2.0 bei allen Brennweiten",
     "bildkreis": "Full Frame (36x24 mm, Diagonale 43,27 mm)",
-    "gewicht": null,
-    "mount": "PL (LPL optional)",
-    "besonderheiten": "Neu (Okt. 2026) entwickelte Full-Frame-Version des S4/i-Looks, kein Rehousing des S35-S4; gemeinsamer Frontdurchmesser 87 mm, /i-Metadaten.",
-    "charakter": "Klassischer Cooke-Look: warme, weiche Hauttöne, sanfter Kontrast, kontrollierte Flares, rundes unaufdringliches Bokeh.",
+    "gewicht": "1,45–1,8 kg (18 mm am schwersten)",
+    "mount": "PL oder LPL (PL Standard)",
+    "besonderheiten": "Neukonstruktion für Vollformat (kein Umbau der S35-S4/i), 9 gekrümmte Irislamellen, /i-Metadaten inkl. Shading- und Verzeichnungskarte je Objektiv; im Schnitt 29 % leichter als S4/i S35 (Gewicht 1,45–1,8 kg, 18 mm am schwersten).",
+    "charakter": "Laut Cooke natürliche, weiche Hauttöne mit leichtem Glow in den Lichtern, geschichtete Flares (Veiling Flare nimmt die Lichtfarbe an, ohne das Bild zu vernebeln), sanfter Kontrastabfall zum Rand und Bokeh, das offen rund ist und zum Rand hin katzenaugenförmig wird; unabhängige Messungen zu CA, Verzeichnung und Breathing fehlen bisher (nur Herstellerangaben).",
     "quellen": [
      "https://www.cined.com/cooke-s4-ff-i-announced-full-frame-t2-0-primes-385mm-average-close-focus-87mm-front-diameter/",
-     "https://petapixel.com/2026/10/22/cooke-brings-its-legendary-s4-i-s35-lenses-to-full-frame-cinema-cameras/",
-     "https://www.newsshooter.com/2026/10/20/cooke-s4-ff-i/"
+     "https://www.newsshooter.com/2026/10/20/cooke-s4-ff-i/",
+     "https://petapixel.com/2026/10/22/cooke-brings-its-legendary-s4-i-s35-lenses-to-full-frame-cinema-cameras/"
     ],
+    "front_filter": "Front 87 mm bei allen Brennweiten; Schraubfilter M82 x 0,75 bei allen außer dem 18 mm (dort laut CineD kein M82-Gewinde)",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "S4/i FF (S4 FF/i)",
     "bauart": "Sphärisch"
    },
@@ -937,19 +974,21 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "32, 40, 50, 75, 85 Macro, 100, 135, 180 mm",
-    "lichtstaerke": "T2.3 (85 Macro T2.8)",
-    "bildkreis": "Full Frame plus (über 36x24 mm)",
-    "gewicht": "ca. 3,5–5 kg (50 mm ca. 4 kg, 135 mm ca. 5 kg)",
-    "mount": "PL",
-    "besonderheiten": "1,5x Stauchung",
-    "charakter": "Klassischer Cooke-Anamorph: warm, weiche Hauttöne, kontrollierte blaue Streaks, ovales Bokeh, sanfter Kontrast; SF-Variante mit stärkeren Flares.",
+    "brennweiten_verfuegbar": "35, 50, 85 mm (3 Objektive, Serie Cooke AP3, 1,5x Squeeze)",
+    "lichtstaerke": "T2.4 (T2.4–T16) bei allen drei",
+    "bildkreis": "Full Frame",
+    "gewicht": "1,17 kg (50 mm) bis 1,41 kg (85 mm)",
+    "mount": "Sony E ab Werk, wechselbar auf RF, L, M (Cooke-Seite nennt zusätzlich Z) – kein PL",
+    "besonderheiten": "Eigene Cooke-Serie AP3 (nicht Anamorphic/i FF Plus): 1,5x Squeeze für Mirrorless/Vollformat, Ganzmetallgehäuse, 9 Lamellen, 160° Fokusweg; Fokus-/Blendenlage über das Set abgestimmt; teilt Hardware und Vergütung mit der SP3. Maße: 35 mm 1,27 kg / 153 mm lang, 50 mm 1,17 kg / 142 mm, 85 mm 1,41 kg / 159 mm; Naheinstellgrenze (ab Sensor) 0,5 / 0,6 / 0,9 m.",
+    "charakter": "Laut Cooke anamorphe Streaks mit klassischer Tönung, weiches gleichmäßiges Bokeh, hohe Mittenschärfe offen, Verzeichnung klar anamorph aber nicht dominant, Breathing bewusst als Gestaltungsmittel; unabhängige Tests zu CA oder Randabfall nicht gefunden.",
     "quellen": [
-     "https://cookeoptics.com/wp-content/uploads/2022/10/COOKE_Anamorphic-i-Full-Frame_Specification_110222.pdf",
-     "https://nofilmschool.com/cooke-85mm-macro-anamorphic",
-     "https://www.adorama.com/coeaff50.html"
+     "https://cookeoptics.com/lens/ap3/",
+     "https://www.cined.com/cooke-ap3-1-5x-anamorphic-lenses-released/"
     ],
-    "serie_lang": "Anamorphic/i Full Frame Plus",
+    "front_filter": "Front 87 mm, Schraubfilter M82 x 0,75 (alle Brennweiten)",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
+    "serie_lang": "AP3 (Anamorphic 1,5x)",
     "bauart": "Anamorphotisch",
     "stauchung": "1,5x"
    },
@@ -1033,18 +1072,22 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "18, 21, 25, 32, 40, 50, 65 Macro, 75, 100, 135, 152 mm (Serie 18–152 mm, 12 Objektive)",
-    "lichtstaerke": "T2.2 (65 T2.4, 100 T2.6, 135 T2.8, 152 T3)",
+    "brennweiten_verfuegbar": "18, 21, 25, 27, 32, 40, 50, 65 Macro, 75, 100, 135, 152 mm (12 Objektive)",
+    "lichtstaerke": "T2.2 (18–50 und 75 mm), 65 Macro T2.4, 100 mm T2.6, 135 mm T2.8, 152 mm T3.0; Minimum T22",
     "bildkreis": "Full Frame (36 x 24 mm)",
-    "gewicht": "ca. 1,4–2,8 kg (50 mm 1,5 kg, 75 mm 1,8 kg)",
-    "mount": "PL",
-    "besonderheiten": "Nachbau des historischen Speed-Panchro-Looks mit moderner Mechanik und /i-Metadaten.",
-    "charakter": "Vintage-Look mit niedrigem Kontrast, weichen Highlights, warmen Farben, charakteristischen Flares und leichtem Glow bei Offenblende.",
+    "gewicht": "1,4–2,8 kg (50 mm 1,4 kg, 75 mm 1,8 kg, 65 mm Macro am schwersten)",
+    "mount": "PL (mit /i-Kontakten)",
+    "besonderheiten": "Moderne Neuauflage des Speed-Panchro-Looks mit /i-Metadaten, 9 Lamellen, Hartanodisierung; Baulänge 92–197 mm (40 mm kürzest, 65 Macro längst), Gewicht 1,4–2,8 kg (65 Macro am schwersten, 50 mm 1,4 kg, 75 mm 1,8 kg).",
+    "charakter": "Laut Cooke klassischer Speed-Panchro-Look mit modernem Aufbau, emotionale Hauttöne; Flare, Verzeichnung und sphärische Aberration sind laut Hersteller auch offen gut kontrolliert (Herstellerangabe, kein unabhängiger Test gefunden).",
     "quellen": [
      "https://cookeoptics.com/wp-content/uploads/2021/12/PANCHRO_Specs.pdf",
+     "https://cookeoptics.com/lens/panchro-i-classic-ff/",
      "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/cooke-panchro-classic-full-frame-prime-lenses",
      "https://www.bhphotovideo.com/c/product/1345526-REG/cooke_ckepc_50_50mm_panchro_i_classic.html"
     ],
+    "front_filter": "Front 110 mm bei allen laut Datenblatt (Produktseite nennt für 18 mm 125 mm, Widerspruch); Schraubfilter M105 x 0,75 bei allen",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Panchro/i Classic (FF)",
     "bauart": "Sphärisch"
    },
@@ -1165,18 +1208,22 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "25, 32, 50, 75, 100 mm",
-    "lichtstaerke": "T2.4 (T2.4–T16)",
+    "brennweiten_verfuegbar": "18, 25, 32, 50, 75, 100 mm (6 Objektive; im Datenblatt Stand 02/2024 nur 25–100 mm, 18 mm später ergänzt)",
+    "lichtstaerke": "T2.4 (T2.4–T16) bei allen",
     "bildkreis": "Full Frame (S35 kompatibel)",
-    "gewicht": "ca. 0,5–0,58 kg (25 mm 575 g, übrige 500–520 g)",
-    "mount": "PL (E fest, RF/L/M als Zubehör)",
-    "besonderheiten": "Kompakt, Front 64 mm, 9 Lamellen Iris, 0.8-MOD-Zahnräder.",
-    "charakter": "Cooke-Look mit leichtem Vintage-Einschlag: weich, warme Hauttöne, sanfte Flares, ruhiges Bokeh.",
+    "gewicht": "500 g (50 mm) bis 690 g (100 mm)",
+    "mount": "Interchangeable: E ab Werk, wahlweise RF, L, Z oder M als kostenloses Zubehör – kein PL",
+    "besonderheiten": "Vollsphärisch, kompakt (Gewicht 25 mm 575 g, 32/75 mm 520 g, 50 mm 500 g, 100 mm 690 g), 9 Lamellen, Fokus- und Blendenlage über das Set abgestimmt; Cooke weist darauf hin, bei Fremdkameras/Adaptern den Freiraum hinter der Hinterlinse zu prüfen.",
+    "charakter": "Laut Cooke scharf auf der Achse mit sanftem Schärfeabfall zum Rand, organische Flares und Veiling Glare ohne das Bild zu überladen, glattes rundes Bokeh; Messwerte zu CA oder Verzeichnung nicht gefunden.",
     "quellen": [
+     "https://cookeoptics.com/lens/sp3/",
      "https://cookeoptics.com/wp-content/uploads/2023/08/COOKE_SP3_Specification_022924.pdf",
      "https://www.keslowcamera.com/gear/cooke-sp3-primes",
      "https://petapixel.com/2023/09/05/cookes-sp3-lenses-bring-vintage-cooke-look-to-modern-cameras"
     ],
+    "front_filter": "25, 32, 50, 75 mm: Front 64 mm, Filter M58 x 0,75; 18 mm und 100 mm: Front 82 mm, Filter M77 x 0,75 (Datenblatt nennt beim 100 mm 124 mm, Produktseite 82 mm)",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "SP3 (Speed Panchro)",
     "bauart": "Sphärisch"
    }
@@ -1304,17 +1351,23 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "Zooms 25-75 mm und 65-180 mm (zusätzlich Arles Primes)",
-    "lichtstaerke": "T2.6",
+    "brennweiten_verfuegbar": "Zoom 25–75 mm (Arles Zoom 25-75 T2.6); Schwesterzoom 65–180 mm T2.6",
+    "lichtstaerke": "T2.6 durchgehend",
     "bildkreis": "Full Frame (43,5 mm)",
-    "gewicht": "ca. 1,77 kg (PL)",
-    "mount": "PL",
-    "besonderheiten": "Prime-abgestimmt, leichter als Catta.",
-    "charakter": "Modern, sauber und scharf mit moderatem Kontrast, neutral-warme Farben, wenig Flare; auf die Arles-Primes abgestimmt.",
+    "gewicht": null,
+    "mount": "ARRI PL (wechselbar), optional Canon EF per Wechselkit (99 USD); keine weiteren Mounts belegt",
+    "besonderheiten": "Full-Frame-Zoom (Bildkreis 43,5 mm), 22 Linsen in 8 Gruppen, 16 Lamellen, 270° Fokusweg, Naheinstellgrenze 0,51 m ab Sensor. Passend zu den Arles-Primes abgestimmt.",
+    "charakter": "Malerischer, weicher Look mit niedrigem Kontrast bei Offenblende und natürlichen Farben, rundes Bokeh, laut Hersteller/Presse minimales Focus Breathing. Unabhängige Tests zu CA, Verzeichnung und Flare lagen nicht vor.",
     "quellen": [
+     "https://www.newsshooter.com/2026/09/08/dzofilm-arles-25-75mm-t2-6-65-180mm-t2-6-ff-zoom-cine-lenses/",
+     "https://www.ducloslenses.com/products/arleszoom2575",
+     "https://store.dzofilm.com/products/arles-zoom-25-75-65-180mm",
      "https://www.newsshooter.com/2026/09/11/dzofilm-arles-25-75mm-65-180mm-t2-6-zooms-prime-matched-full-frame-set-at-ibc-2026/",
      "https://petapixel.com/2026/09/08/dzofilms-full-frame-arles-zooms-promise-prime-level-performance/"
     ],
+    "front_filter": "Front 95 mm, Filtergewinde M86 (gilt für den ganzen Zoombereich, kein Unterschied je Brennweite)",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Arles Zoom 25-75 T2.6",
     "bauart": "Sphärisch"
    },
@@ -1435,18 +1488,22 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "20-55 mm und 50-125 mm (Pictor Zoom Serie)",
-    "lichtstaerke": "T2.8",
+    "brennweiten_verfuegbar": "20–55 mm (Schwesterzoom 50–125 mm T2.8)",
+    "lichtstaerke": "T2.8 durchgehend",
     "bildkreis": "Super 35",
     "gewicht": "ca. 1,52 kg",
-    "mount": "PL / EF (wechselbar)",
-    "besonderheiten": "Parfokaler S35-Zoom, 95 mm Front, 86 mm Filter, Close Focus ca. 0,6 m.",
-    "charakter": "Neutraler bis leicht warmer Zoom-Look, moderater Kontrast, wenig Flare, sauber und leicht weich.",
+    "mount": "PL und EF im Lieferumfang, Wechsel per Shim-Anpassung (Back Focus); keine elektronischen Kontakte",
+    "besonderheiten": "Parfokaler Super-35-Zoom, Naheinstellgrenze 0,6 m ab Sensor, ca. 1,52 kg, Länge ca. 164 mm (PL).",
+    "charakter": "Warm, weich, eher vintage als klinisch, schmeichelnd für Haut. Schwächen laut Test: sichtbare Verzeichnung bei 20 mm, chromatische Aberration bei 55 mm T2.8 (Mitte und Rand), insgesamt weich (bester Kompromiss ca. T8); Flare bei Offenblende angenehm, abgeblendet Sternflares; kaum Vignette; sehr geringes Focus Breathing.",
     "quellen": [
-     "https://www.holdan.co.uk/DZOFILM/pictor-zoom-20-55mm-t2-8-pl-ef",
      "https://www.newsshooter.com/2020/11/03/dzofilm-pictor-zoom-s35-20-55mm-t2-8-50-125mm-t2-8-review/",
+     "https://www.holdan.co.uk/DZOFILM/pictor-zoom-20-55mm-t2-8-pl-ef",
+     "https://www.ducloslenses.com/products/dzofilm2055",
      "https://cameradecision.com/lenses/cinelens/DZOFilm-Pictor-20-to-55mm-T2.8-Super35-Parfocal"
     ],
+    "front_filter": "Front 95 mm, Filtergewinde M86×0,75 (gilt für den ganzen Zoombereich)",
+    "hinterlinse": "unbekannt (kein Zahlenwert veröffentlicht; laut Newsshooter-Test ragt die Hinterlinse so weit, dass kein damals getesteter SpeedBooster passte)",
+    "poco2": null,
     "serie_lang": "Pictor Zoom 20-55 T2.8",
     "bauart": "Sphärisch"
    },
@@ -1569,16 +1626,21 @@
     ],
     "brennweiten_verfuegbar": "18, 24, 35, 50, 85, 105 mm",
     "lichtstaerke": "T1.9",
-    "bildkreis": "Full Frame / VistaVision",
-    "gewicht": "ca. 0,78–0,84 kg (24 mm 776 g, 35 mm 800 g, 50 mm 836 g)",
-    "mount": "PL",
-    "besonderheiten": "Zweite Generation, 20 % leichter, 80 mm Front, mit Metadaten-Option.",
-    "charakter": "Moderner, sauberer Look mit weichem Kontrast, leicht warmer Farbe, moderate Flares, rundes Bokeh.",
+    "bildkreis": "Full Frame / VistaVision (bis 46,5 mm)",
+    "gewicht": "ca. 800 g",
+    "mount": "nur ARRI PL (Cooke /i, 5-Pin-Lemo); der EF-Umbau der ersten Generation entfällt",
+    "besonderheiten": "Zweite Generation, Bildkreis bis 46,5 mm (Vollformat/VistaVision, LF), 10 Lamellen, Cooke/i-Metadaten, je ca. 800 g (28,2 oz).",
+    "charakter": "Sauberer, moderner Look; laut Hersteller unterdrückte chromatische Aberration, kontrollierte Verzeichnung für Multikamera-Einsatz und ausdrucksstarkes Bokeh. Unabhängige Messungen zu Flare und CA fehlen.",
     "quellen": [
      "https://theasc.com/articles/dzofilm-unveils-vespid-2",
-     "https://www.adorama.com/dzov26setix.html",
-     "https://www.cined.com/dzofilm-vespid-prime-ii-first-look-affordable-full-frame-prime-lenses/"
+     "https://www.cined.com/dzofilm-vespid-prime-ii-first-look-affordable-full-frame-prime-lenses/",
+     "https://www.bhphotovideo.com/c/product/1898887-REG/dzofilm_dzo_v224ih_24mm_vespid2_t1_9_prime.html",
+     "https://www.bhphotovideo.com/c/product/1898885-REG/dzofilm_dzo_v2105ih_105mm_vespid2_t1_9_prime.html",
+     "https://www.adorama.com/dzov26setix.html"
     ],
+    "front_filter": "Front 80 mm bei allen Brennweiten; Filtergewinde 77 mm belegt für 24 mm und 105 mm, für 18/35/50/85 mm nicht einzeln belegt, dort unbekannt",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Vespid 2",
     "bauart": "Sphärisch"
    }
@@ -1706,18 +1768,22 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "25, 32, 40, 50, 75, 100, 135 Macro mm",
-    "lichtstaerke": "T1.8 (135 mm T2.8)",
+    "brennweiten_verfuegbar": "25, 32, 40, 50, 75, 100 mm (T1.8) und 135 mm Macro (T2.8)",
+    "lichtstaerke": "T1.8; 135 mm Macro T2.8",
     "bildkreis": "Large Format (46,5 mm)",
-    "gewicht": null,
-    "mount": "PL, LPL",
-    "besonderheiten": "Vollmetall, 95 mm Front, 86 mm Filter, anpassbare Optik (Bokeh/Flare/Schärfe).",
-    "charakter": "Modern, schnell, mit sanftem Look und cremigem Bokeh; Flare/Bokeh per Custom-Option veränderbar.",
+    "gewicht": "752–962 g",
+    "mount": "PL und LPL",
+    "besonderheiten": "Bildkreis 46,5 mm (inkl. GFX Open Gate 16:9), 752–962 g je nach Brennweite, 11 Lamellen, Nahgrenze von 158 mm (25 mm) bis 872 mm (100 mm) ab Front, Macro 148 mm. Individuelle Blende und Vergütung gegen Aufpreis bestellbar.",
+    "charakter": "Weicher, „geschmolzener“ Bokeh-Look, gleichmäßig über die Brennweiten, nahezu kein Focus Breathing laut Newsshooter. Zu CA, Verzeichnung und Flare lagen keine unabhängigen Tests vor.",
     "quellen": [
      "https://www.newsshooter.com/2025/04/06/elysas-muse-t1-8-lf-cine-lenses-first-look/",
+     "https://www.ducloslenses.com/products/muse-prime-75mm-t1-8",
      "https://crashzoom.prezly.com/elysas-releases-muse-prime-lenses-with-larger-than-lf-coverage-and-custom-options-for-one-of-a-kind-bokeh-sharpness-and-flare",
      "https://hotrodcameras.com/collections/elysas/products/elysas-muse-prime-3-lens-kit-pl-mount"
     ],
+    "front_filter": "Front 95 mm, Filtergewinde 86 mm (für die Serie angegeben; keine Abweichung je Brennweite belegt)",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Muse Prime",
     "bauart": "Sphärisch"
    }
@@ -1845,17 +1911,21 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "u.a. 28, 35, 50 mm (weitere Brennweiten nicht geprüft)",
-    "lichtstaerke": "28 mm T3.2 (f/2.8), 35 mm T2.0 (Tabelle T1.7), 50 mm T2.0 (Tabelle T1.7)",
+    "brennweiten_verfuegbar": "Zero Optics Leica R: 19 (v1/v2), 21, 24, 28 (v1/v2), 35 (f/1.4 und f/2.0), 50 (f/1.4 und f/2.0), 60 Macro, 80, 90, 100 Macro, 135, 180 (f/2.0 und f/2.8) mm. Zum Vergleich P+S Technik: 19, 24, 28, 35, 50, 80, 135 mm.",
+    "lichtstaerke": "Zero Optics: 28 mm T3.0 (f/2.8), 35 mm f/1.4 = T1.6, 50 mm f/1.4 = T1.5 (f/2.0-Varianten T2.1), 80 mm T1.5. P+S Technik: 28 mm T3.2, 35 mm T1.7, 50 mm T1.7.",
     "bildkreis": "Full Frame",
-    "gewicht": "28 mm 1,1 kg, 35 mm 1,5 kg, 50 mm 1,3 kg",
-    "mount": "PL",
-    "besonderheiten": "Rehousing von Elmarit-R/Summilux-R mit neuer Fokus- und Irismechanik, Datenblatt 2021.",
-    "charakter": "Leica-Look: hoher Mikrokontrast, aber weiche Hauttöne, moderate Flares, schönes Bokeh; leichter Vintage-Charme.",
+    "gewicht": "P+S: 28 mm 1,1 kg, 35 mm 1,5 kg, 50 mm 1,3 kg; Zero Optics: 35 mm 0,97 kg, 50 mm 0,85 kg",
+    "mount": "PL / LPL / EF (Zero Optics); P+S: PL, Wechselmounts.",
+    "besonderheiten": "Zero Optics: 35 mm 0,97 kg, 50 mm 0,85 kg, 28 mm Naheinstellgrenze 6,75\" bis 1'; P+S: 28 mm 1,1 kg, 35 mm 1,5 kg, 50 mm 1,3 kg, Fokusringe in Meter oder Fuß. Zwei verschiedene Rehouser mit unterschiedlichen T-Werten.",
+    "charakter": "Laut Zero Optics subtile Aberrationen, glattes Bokeh, warme Farben, räumlich. Tests zu CA, Verzeichnung und Flare der R-Linsen (Original oder Rehousing) wurden nicht gefunden: unbekannt.",
     "quellen": [
+     "https://zerooptik.squarespace.com/rehouse/leica-r",
      "https://www.pstechnik.de/lens-rehousing/leica-r",
      "https://www.pstechnik.de/tpl/download/Leica-R_Rehousing_TechnicalData_20210519.pdf"
     ],
+    "front_filter": "Zero Optics: Front 95 mm (180 mm: 114 mm). P+S Technik: Front 110 mm. Schraubgewinde der Rehousings unbekannt.",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Leica R rehoused",
     "bauart": "Sphärisch"
    }
@@ -1984,17 +2054,22 @@
      }
     ],
     "brennweiten_verfuegbar": "28, 38, 58, 88 mm",
-    "lichtstaerke": "T2 (Cinelenswiki: T2.3)",
-    "bildkreis": "Full Frame / VistaVision",
-    "gewicht": "ca. 0,9–1,24 kg (28 mm 1,24, 38 mm 1,13, 58 mm 0,9, 88 mm 1,24)",
-    "mount": "PL",
-    "besonderheiten": "Front 95 mm, Filter 86 mm; Optik auf 58/2-MMZ-Block (ca. 1971) beruhend; Close Focus 0,33–1 m.",
-    "charakter": "Starker Vintage-Charakter: kräftige Flares, deutliche Aberrationen, weiche Offenblende, cremiges Bokeh; klärt sich ab T5.6.",
+    "lichtstaerke": "f/2, als T2 (Newsshooter, Händler) oder T2.3 (CineLensWiki) angegeben; kleinste Blende f/16",
+    "bildkreis": "Full Frame / VistaVision (43,5 mm)",
+    "gewicht": "1,2 kg (58 mm) bis 1,8 kg (28 mm)",
+    "mount": "PL (Edelstahl, nativ); mit PL-EOS-Adaptern nutzbar",
+    "besonderheiten": "Alle vier Brennweiten teilen sich einen 58/2-MMZ-Optikblock (ca. 1971), Bildkreis 43,5 mm (FF/VistaVision); austauschbare Blendenscheiben für ovales Bokeh und Farbeffekte. Naheinstellgrenze 28 mm ca. 15 Zoll, 58 mm ca. 1 ft 8 in.",
+    "charakter": "Weicher, kontrastarmer Vintage-Look mit sehr starkem Flare und weich offener Blende; Aberrationen (SA/CA) deutlich laut einem Testauszug, nicht gegengeprüft; Händler behauptet dagegen keine störenden Farbsäume. Vorsicht: Fertigung gilt als weniger robust als übliches Cine-Equipment.",
     "quellen": [
-     "https://www.sharegrid.com/learn/lens-sets/richard-gale-optics-uk-clavius",
+     "https://www.newsshooter.com/2024/10/25/richard-gale-optics-clavius-lens-sets-available-to-ship-now/",
+     "https://cinelenswiki.com/lens:rgo58clavius",
+     "https://cinelenswiki.com/lens:rgo28clavius",
      "https://hdgear.tv/catalog/lenses/prime/richard-gale-clavius-primes",
-     "https://www.newsshooter.com/2024/10/25/richard-gale-optics-clavius-lens-sets-available-to-ship-now/"
+     "https://www.sharegrid.com/learn/lens-sets/richard-gale-optics-uk-clavius"
     ],
+    "front_filter": "Front 95 mm (28 und 58 mm bei CineLensWiki; für 38/88 mm nicht einzeln belegt). Filtergröße unbekannt; der bisherige Wert 'Filter 86 mm' konnte nicht bestätigt werden.",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Clavius",
     "bauart": "Sphärisch"
    }
@@ -2095,8 +2170,9 @@
       ],
       "vimeo": "https://vimeo.com/1256596542/18ee17b44b",
       "breathing": {
-       "prozent": 24,
-       "stufe": "sehr stark"
+       "prozent": 18,
+       "stufe": "sehr stark",
+       "vermerk": "Gegenmessung Schwerpunkte, Holger 19.12."
       },
       "momente": [
        {
@@ -2122,18 +2198,25 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "21, 28, 35, 50, 75 mm",
-    "lichtstaerke": "T1.5 (T1.5–T16)",
-    "bildkreis": "Full Frame",
-    "gewicht": "ca. 0,38–0,49 kg (28 mm 398 g, 50 mm 416 g, 75 mm 450 g, 21 mm 491 g)",
-    "mount": "E (M-Mount-Varianten, PL nicht bestätigt)",
-    "besonderheiten": "Kompakte Cine-Version mit 16 Lamellen, Front 67 mm, M62-Filter, mit Zahnrädern.",
-    "charakter": "Moderne Leica-M-naher Look: scharf, kontrastreich, saubere Farben, runde Blendensterne und cremiges Bokeh.",
+    "brennweiten_verfuegbar": "16, 21, 28, 35, 50, 75, 100 mm (16 mm seit Mai 2026, 100 mm seit Okt. 2026)",
+    "lichtstaerke": "21/28/35/50/75 mm T1.5, 16 mm und 100 mm T1.9",
+    "bildkreis": "Full Frame (43,2 mm)",
+    "gewicht": "ca. 350–490 g",
+    "mount": "Sony E und Leica M, kein PL (PL taucht auf der Herstellerseite nur als Flanschmaß-Vergleich auf); M-Flansch 27,8 mm",
+    "besonderheiten": "Kompakte Vollformat-Cine-Primes mit 16 Lamellen, 210° Fokusweg, Bildkreis 43,2 mm, Gewicht ca. 350–490 g; Naheinstellung 16 mm 0,16 m, 21 mm 0,23 m, 28 mm 0,40 m, 35 mm 0,45 m, 50 mm 0,55 m, 100 mm 0,85 m.",
+    "charakter": "Moderner, Leica-M-naher Look mit kontrollierter Randabbildung; 16 mm laut Hersteller nahezu verzeichnungs- und atmungsfrei, Streulicht beim 75 mm laut Review gut beherrscht, Bokeh gelobt. Unabhängige Messungen zu CA, Vignette und Atmung der Cine-Versionen fehlen (unbekannt).",
     "quellen": [
+     "https://thypoch.com/en/simera-c/16-21-28-35-50-75mm",
+     "https://www.cined.com/thypoch-simera-c-16mm-t1-9-released-new-ultra-wide-cine-prime-and-full-six-lens-kit/",
+     "https://www.cined.com/thypoch-simera-c-100mm-t1-9-announced-telephoto-prime-completes-seven-lens-cine-set/",
      "https://www.cined.com/thypoch-simera-c-cine-lenses-released-compact-cinema-primes/",
+     "https://www.cgmagonline.com/review/hardware/thypoch-simera-c-75mm-t1-5-lens-review",
      "https://petapixel.com/2024/10/17/thypochs-new-simera-c-e-mount-cine-lenses-are-affordable-and-lightweight",
      "https://www.adorama.com/tysc15e.html"
     ],
+    "front_filter": "Filtergewinde M62x0.75 bei 16/21/28/35/50 mm, M67x0.75 bei 75/100 mm; Frontdurchmesser 67 mm (16 mm bestätigt), Tabelle nennt zusätzlich 72 mm, Zuordnung auf Brennweiten nicht eindeutig",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Simera C",
     "bauart": "Sphärisch"
    }
@@ -2261,18 +2344,29 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": "27, 37, 47, 57, 77, 107, 137 mm",
-    "lichtstaerke": "T1.9 (T1.9–T22)",
-    "bildkreis": "Full Frame / Large Format (nicht bestätigt)",
-    "gewicht": "ca. 1,45–1,7 kg (27 mm 1,63, 37 mm 1,5, 47 mm 1,45 kg)",
-    "mount": "PL",
-    "besonderheiten": "Getunete Fotoobjektive mit Cine-Gehäuse; T-Tuned = Blackwing-Look mit definierten Flares/Kontrast.",
-    "charakter": "Charaktervoll: sanfter Kontrast, warme Haut, kräftige Flares und cremiges Bokeh, kontrollierter Randabfall, 'organic' Look.",
+    "brennweiten_verfuegbar": "27, 37, 47, 57, 77, 107, 137 mm (7er-Set); zusätzlich bei Abel gelistet 20.7 und 23.7 mm, bei B&H ein 17 mm",
+    "lichtstaerke": "T1.9 (Abel-Tabelle: alle T1.9; Abel-Set-Seite und RedShark nennen 77 und 107 mm mit T1.8), kleinste Blende T22, 14 Lamellen",
+    "bildkreis": "Large Format (55–62 mm je Brennweite)",
+    "gewicht": "1,4–1,7 kg",
+    "mount": "PL (ARRI PL)",
+    "besonderheiten": "Getunte Fotoobjektiv-Optik im Cine-Gehäuse (Alu); Bildkreis 55 mm (27 mm), 60 mm (37–77 mm), 62 mm (107/137 mm). T-Tuning = 'Transient' mit mehr Flare, weniger Sättigung, stärkerem Randabfall und Randhalation, einschichtig vergütet.",
+    "charakter": "Weich, kontrastarm, mit starkem Flare und weichem Randabfall. CA über den ganzen Satz spürbar, am 137 mm bei hohem Kontrast stärker (Venice-2-Test); Pupil-Flare am stärksten bei 37, 57 und 77 mm; 27 mm kaum Verzeichnung, Flare gering und warm. Exemplare unterschiedlich stark getunt, ein Testsatz zeigte Veiling Glare.",
     "quellen": [
      "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/tribe7-blackwing7-t-tuned-cine-lenses",
+     "https://www.bhphotovideo.com/c/product/1889113-REG/tribe7_bw7_17mm_blackwing_17mm_t1_9_t_tuned.html",
+     "https://www.redsharknews.com/blackwing7-large-format-cine-lenses-now-available-for-pre-order?hs_amp=true",
+     "https://mail.cinelenswiki.com/lens:tribe7blackwing7-107mmt1.8",
+     "https://www.rule.com/product/tribe7-blackwin7/",
+     "https://expresswaycine.com/lens-rentals/cinema-prime-lenses/Blackwing7-T-Tuned-37mm-T1-9",
+     "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/tribe7-blackwing7-37mm-t19-cine-lens-t-tuned-in-feet",
+     "https://grant-macallister-dp.squarespace.com/blog/2023/02/06/sony-venice-2-full-frame-spherical-lens-test",
+     "https://www.fdtimes.com/2019/04/06/blackwing7-from-tribe7-for-review/",
      "https://www.keslowcamera.com/gear/tribe7-blackwing7-primes/",
      "https://www.fusion.servicevision.es/en/?p=16788"
     ],
+    "front_filter": "Front 104 mm (CineLensWiki 37 und 107 mm, Rule, Expressway Cine); Abel und B&H nennen 114 mm. Kein Schraubfiltergewinde (CineLensWiki 107 mm), Filter über Mattebox.",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Blackwing7 T-Tuned",
     "bauart": "Sphärisch"
    }
@@ -2363,17 +2457,24 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": null,
-    "lichtstaerke": "24 mm T1.6; 55 mm ca. T1.3-1.4 (Zero nicht bestätigt)",
+    "brennweiten_verfuegbar": "Zero Optics Canon FD (laut Datenblatt): 10+, 14, 18+, 20, 24 (f/1.4L), 28, 35 (SSC konkav/konvex, nFD, Minolta AF f/1.4), 45 (Yashica f/1.4), 50, 55, 70+, 85, 100 (auch LTM), 135, 200 (f/1.8 und f/2.8), 300 mm. Im Katalog getestet: 24 und 55 mm.",
+    "lichtstaerke": "24 mm T1.6 (f/1.4); 55 mm T1.4 (f/1.2) laut Zero Optics. Weitere: 50 mm T1.3, 85 mm T1.3, 35 mm T2.2 (Minolta AF 35 f/1.4: T1.6), 28 mm T2.2, 100/135 mm T2.1, 20 mm T3.0. Keslow führt das 55 SSC Asph als „1.5“ (Angabe ohne T/f-Kennzeichnung).",
     "bildkreis": "Full Frame (FD-Originalformat)",
-    "gewicht": "24 mm ca. 0,8 kg (1,75 lb)",
-    "mount": "PL",
-    "besonderheiten": "Rehousing der Canon-FD-Asphärenlinsen (Zero Optics, LA): gleiche Zahnräder, 95 mm Front, neue Iris.",
-    "charakter": "Vintage-Look: weicher Mikrokontrast, warme Farben, lebendige Flares, leichter Bildfeldabfall; 24/1.4 asphärisch.",
+    "gewicht": "24 mm 0,79 kg, 55 mm 0,91 kg",
+    "mount": "PL / LPL / EF; Format S35 und Vollformat (Zero-Optics-Datenblatt).",
+    "besonderheiten": "Zero Optics tauscht Fokus- und Irismechanik gegen ein Cine-Gehäuse mit neuer, runder Blende; Brennweitensatz teilt laut Hersteller Wärme und Look mit den Canon K35. Gewicht 24 mm 0,79 kg, 55 mm 0,91 kg, Naheinstellgrenze 24 mm ca. 0,30 m, 55 mm ca. 0,30 m (1').",
+    "charakter": "Warme, weiche Vintage-Optik; laut Zero Optics flaren die lichtstarken Brennweiten großzügig. Bekannt (am Original-Fotoobjektiv, nicht am Rehousing getestet): FD 24/1.4L ist kontrastreich mit wenig Verzeichnung und wenig Flare, am Rand bei f/1.4 etwas weicher (Ken Rockwell); die EF-Nachfolger zeigen deutliche Vignette bei Offenblende. Eigene Rehousing-Tests zu CA/Verzeichnung wurden nicht gefunden.",
     "quellen": [
+     "https://zerooptik.squarespace.com/rehouse/canon-fd",
+     "https://cinelenswiki.com/mfg:zero_optik",
      "https://www.keslowcamera.com/gear/canon-fd-zero-optik-rehoused/",
+     "https://web.mit.edu/dennis/www/canon/fd-lens-info.html",
+     "https://kenrockwell.com/canon/fd/24mm-f14.htm",
      "https://www.pstechnik.de/lens-rehousing/canon-fd"
     ],
+    "front_filter": "Front 95 mm bei 20–135 mm (Zero Optics), 114 mm bei 200/1.8 und 300 mm, 136/156 mm bei 10+/14/18+. Schraubgewinde am rehousten Objektiv nicht angegeben: unbekannt (Original-Fotoobjektive: FD 24/1.4L 72 mm, FD 55/1.2 asph. 58 mm, nur zur Einordnung).",
+    "hinterlinse": "unbekannt (Überstand hinter dem PL-Auflagemaß wird weder von Zero Optics noch von Händlern veröffentlicht).",
+    "poco2": null,
     "serie_lang": "FD rehoused (Zero FD)",
     "bauart": "Sphärisch"
    },
@@ -2420,16 +2521,20 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": null,
-    "lichtstaerke": "T1.7 (48 mm)",
-    "bildkreis": null,
+    "brennweiten_verfuegbar": "Nur 48 mm (f/1.7, T1.7) belegt; die Super-Deluxe-Rangefinder-Kamera hat festes Objektiv, es gibt keine Brennweitenreihe. Mamiya steht nicht auf der Zero-Optics-Rehousing-Liste.",
+    "lichtstaerke": "48 mm T1.7 (Original f/1.7; ein 48-mm-f/1.5-Super-Deluxe mit anderer Konstruktion existiert).",
+    "bildkreis": "Full Frame",
     "gewicht": "ca. 0,66 kg (48 mm)",
-    "mount": "PL",
-    "besonderheiten": "48 mm T1.7 aus Mamiya-Rangefinder-Kamera, Zero-Optics-Rehousing, 95 mm Front, Close Focus ca. 0,48 m.",
-    "charakter": "Einfachvergüteter Vintage-Look: starke bunte Flares, weicher Kontrast, warme Farben, Glow.",
+    "mount": "PL (Verleiher-Angabe).",
+    "besonderheiten": "Einzelstück aus einer Mitte-1960er-Messsucherkamera, laut Verleiher von Zero Optics umgebaut; Vollformat, Naheinstellgrenze 19 Zoll (ca. 0,48 m), ca. 0,66 kg. Zero Optics selbst listet Mamiya nicht.",
+    "charakter": "Einfach vergütete Elemente: große, goldene Flares mit Regenbogenanteilen, mittlerer Kontrast, verträumtes Bokeh, starker Schärfeabfall zum Rand (laut Verleiher). CA und Verzeichnung nicht belegt.",
     "quellen": [
-     "https://no-drama.co.uk/?p=3600"
+     "https://no-drama.co.uk/?p=3600",
+     "https://zerooptik.squarespace.com/rehouse"
     ],
+    "front_filter": "Front 95 mm (nur als „OD“ auf der Verleiher-Seite, nicht eindeutig definiert); Schraubfilter unbekannt.",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Mamiya Super Deluxe rehoused",
     "bauart": "Sphärisch"
    },
@@ -2476,16 +2581,23 @@
       ]
      }
     ],
-    "brennweiten_verfuegbar": null,
-    "lichtstaerke": null,
-    "bildkreis": null,
-    "gewicht": null,
-    "mount": "PL (nicht bestätigt)",
-    "besonderheiten": "Zero Optics rehoust einige AF-Minolta-Linsen; schnelle 35er gelten als stark.",
-    "charakter": "Typischer Rehousing-Vintage-Look: weich, warme Farben, lebendige Flares.",
+    "brennweiten_verfuegbar": "AF-Variante: 35 mm f/1.4 (T1.6) – von Zero Optics in der Canon-FD-Liste geführt. Zero-Optics-Minolta-Rokkor (manuell, MD): 17, 21, 24, 28, 35, 45, 50, 58, 85, 100, 135, 250 mm.",
+    "lichtstaerke": "35 mm AF f/1.4 = T1.6 (Zero Optics). Rokkor-Reihe: 35 mm f/1.8 (T nicht angegeben), 50 mm f/1.2, 58 mm f/1.2 = T1.3, 85 mm f/1.7.",
+    "bildkreis": "Full Frame",
+    "gewicht": "0,94 kg",
+    "mount": "PL / LPL / EF; S35 und Vollformat.",
+    "besonderheiten": "Das AF-Minolta-35 läuft bei Zero Optics unter „Canon FD“ im gleichen Gehäuse (0,94 kg, Naheinstellgrenze 1' 1\" ≈ 0,33 m); passt laut Zero zu den Canon-FD-Sätzen.",
+    "charakter": "Zero Optics nennt die Rokkor-Reihe schön rendernd, das 58/1.2 besonders „painterly“. Zum AF-35/1.4 (Original von 1987) wurden keine CA-, Verzeichnungs- oder Flare-Tests gefunden: unbekannt.",
     "quellen": [
+     "https://zerooptik.squarespace.com/rehouse/canon-fd",
+     "https://zerooptik.squarespace.com/rehouse/minolta-rokkor",
+     "https://kenrockwell.com/minolta/maxxum/35mm-f14.htm",
+     "https://cinelenswiki.com/mfg:zero_optik",
      "https://mail.cinelenswiki.com/lens:zero_optikminoltarokkor35mmf1.8"
     ],
+    "front_filter": "35 mm Minolta AF: Front 95 mm (Zero Optics). Schraubgewinde des Rehousings unbekannt (Original Minolta AF 35/1.4: 55 mm, nur zur Einordnung).",
+    "hinterlinse": "unbekannt",
+    "poco2": null,
     "serie_lang": "Minolta (AF) rehoused",
     "bauart": "Sphärisch"
    }
