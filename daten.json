@@ -258,7 +258,7 @@
     "bildkreis": "Full Frame plus (über 36x24 mm)",
     "gewicht": "ca. 3,5–5 kg (50 mm ca. 4 kg, 135 mm ca. 5 kg)",
     "mount": "PL",
-    "besonderheiten": "1.8x Squeeze",
+    "besonderheiten": "1,5x Stauchung",
     "charakter": "Klassischer Cooke-Anamorph: warm, weiche Hauttöne, kontrollierte blaue Streaks, ovales Bokeh, sanfter Kontrast; SF-Variante mit stärkeren Flares.",
     "quellen": [
      "https://cookeoptics.com/wp-content/uploads/2022/10/COOKE_Anamorphic-i-Full-Frame_Specification_110222.pdf",
@@ -267,7 +267,7 @@
     ],
     "serie_lang": "Anamorphic/i Full Frame Plus",
     "bauart": "Anamorphotisch",
-    "stauchung": "1,8x"
+    "stauchung": "1,5x"
    },
    {
     "id": "panchro-classic",
