@@ -1,504 +1,5 @@
 [
  {
-  "id": "cooke",
-  "name": "Cooke",
-  "kurz": "S4FF, AP3, Panchro Classic, SP3",
-  "serien": [
-   {
-    "id": "s4ff",
-    "marke": "Cooke",
-    "serie": "S4FF",
-    "linsen": [
-     {
-      "id": "25mm",
-      "brennweite": "25mm",
-      "blende": "T2.0",
-      "clip": "C014",
-      "gesicht": [
-       0.505,
-       0.262
-      ],
-      "vimeo": "https://vimeo.com/1256595697/9616ea47fd",
-      "breathing": {
-       "prozent": 7,
-       "stufe": "mittel"
-      },
-      "momente": [
-       {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     },
-     {
-      "id": "35mm",
-      "brennweite": "35mm",
-      "blende": "T2.0",
-      "clip": "C015",
-      "gesicht": [
-       0.493,
-       0.232
-      ],
-      "vimeo": "https://vimeo.com/1256595703/302d86f39d",
-      "breathing": {
-       "prozent": 10,
-       "stufe": "stark"
-      },
-      "momente": [
-       {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     },
-     {
-      "id": "50mm",
-      "brennweite": "50mm",
-      "blende": "T2.0",
-      "clip": "C016",
-      "gesicht": [
-       0.491,
-       0.34
-      ],
-      "vimeo": "https://vimeo.com/1256595702/64feb268c3",
-      "breathing": {
-       "prozent": 6,
-       "stufe": "mittel"
-      },
-      "momente": [
-       {
-        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     }
-    ],
-    "brennweiten_verfuegbar": "18, 25, 35, 50, 75, 100 mm",
-    "lichtstaerke": "T2.0 (T2–T16)",
-    "bildkreis": "Full Frame (36x24 mm, Diagonale 43,27 mm)",
-    "gewicht": null,
-    "mount": "PL (LPL optional)",
-    "besonderheiten": "Neu (Okt. 2026) entwickelte Full-Frame-Version des S4/i-Looks, kein Rehousing des S35-S4; gemeinsamer Frontdurchmesser 87 mm, /i-Metadaten.",
-    "charakter": "Klassischer Cooke-Look: warme, weiche Hauttöne, sanfter Kontrast, kontrollierte Flares, rundes unaufdringliches Bokeh.",
-    "quellen": [
-     "https://www.cined.com/cooke-s4-ff-i-announced-full-frame-t2-0-primes-385mm-average-close-focus-87mm-front-diameter/",
-     "https://petapixel.com/2026/10/22/cooke-brings-its-legendary-s4-i-s35-lenses-to-full-frame-cinema-cameras/",
-     "https://www.newsshooter.com/2026/10/20/cooke-s4-ff-i/"
-    ],
-    "serie_lang": "S4/i FF (S4 FF/i)",
-    "bauart": "Sphärisch"
-   },
-   {
-    "id": "ap3",
-    "marke": "Cooke",
-    "serie": "AP3",
-    "linsen": [
-     {
-      "id": "35mm",
-      "brennweite": "35mm",
-      "blende": "T2.4",
-      "clip": "C059",
-      "gesicht": [
-       0.507,
-       0.329
-      ],
-      "vimeo": "https://vimeo.com/1256595484/c1790b2640",
-      "breathing": {
-       "prozent": 1,
-       "stufe": "keines"
-      },
-      "momente": [
-       {
-        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     },
-     {
-      "id": "50mm",
-      "brennweite": "50mm",
-      "blende": "T2.4",
-      "clip": "C060",
-      "gesicht": [
-       0.526,
-       0.331
-      ],
-      "vimeo": "https://vimeo.com/1256595545/e5e175e0e8",
-      "breathing": {
-       "prozent": 7,
-       "stufe": "mittel"
-      },
-      "momente": [
-       {
-        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     },
-     {
-      "id": "85mm",
-      "brennweite": "85mm",
-      "blende": "T2.4",
-      "clip": "C061",
-      "gesicht": [
-       0.539,
-       0.416
-      ],
-      "vimeo": "https://vimeo.com/1256595549/4b22c94851",
-      "breathing": {
-       "prozent": 3,
-       "stufe": "gering"
-      },
-      "momente": [
-       {
-        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     }
-    ],
-    "brennweiten_verfuegbar": "32, 40, 50, 75, 85 Macro, 100, 135, 180 mm",
-    "lichtstaerke": "T2.3 (85 Macro T2.8)",
-    "bildkreis": "Full Frame plus (über 36x24 mm)",
-    "gewicht": "ca. 3,5–5 kg (50 mm ca. 4 kg, 135 mm ca. 5 kg)",
-    "mount": "PL",
-    "besonderheiten": "1,5x Stauchung",
-    "charakter": "Klassischer Cooke-Anamorph: warm, weiche Hauttöne, kontrollierte blaue Streaks, ovales Bokeh, sanfter Kontrast; SF-Variante mit stärkeren Flares.",
-    "quellen": [
-     "https://cookeoptics.com/wp-content/uploads/2022/10/COOKE_Anamorphic-i-Full-Frame_Specification_110222.pdf",
-     "https://nofilmschool.com/cooke-85mm-macro-anamorphic",
-     "https://www.adorama.com/coeaff50.html"
-    ],
-    "serie_lang": "Anamorphic/i Full Frame Plus",
-    "bauart": "Anamorphotisch",
-    "stauchung": "1,5x"
-   },
-   {
-    "id": "panchro-classic",
-    "marke": "Cooke",
-    "serie": "Panchro Classic",
-    "linsen": [
-     {
-      "id": "25mm",
-      "brennweite": "25mm",
-      "blende": "T2.2",
-      "clip": "C037",
-      "gesicht": [
-       0.524,
-       0.364
-      ],
-      "vimeo": "https://vimeo.com/1256595548/3c2bed4813",
-      "breathing": {
-       "prozent": 19,
-       "stufe": "sehr stark"
-      },
-      "momente": [
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     },
-     {
-      "id": "32mm",
-      "brennweite": "32mm",
-      "blende": "T2.2",
-      "clip": "C038",
-      "gesicht": [
-       0.528,
-       0.221
-      ],
-      "vimeo": "https://vimeo.com/1256595572/82645851c5",
-      "breathing": {
-       "prozent": 14,
-       "stufe": "sehr stark"
-      },
-      "momente": [
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     }
-    ],
-    "brennweiten_verfuegbar": "18, 21, 25, 32, 40, 50, 65 Macro, 75, 100, 135, 152 mm (Serie 18–152 mm, 12 Objektive)",
-    "lichtstaerke": "T2.2 (65 T2.4, 100 T2.6, 135 T2.8, 152 T3)",
-    "bildkreis": "Full Frame (36 x 24 mm)",
-    "gewicht": "ca. 1,4–2,8 kg (50 mm 1,5 kg, 75 mm 1,8 kg)",
-    "mount": "PL",
-    "besonderheiten": "Nachbau des historischen Speed-Panchro-Looks mit moderner Mechanik und /i-Metadaten.",
-    "charakter": "Vintage-Look mit niedrigem Kontrast, weichen Highlights, warmen Farben, charakteristischen Flares und leichtem Glow bei Offenblende.",
-    "quellen": [
-     "https://cookeoptics.com/wp-content/uploads/2021/12/PANCHRO_Specs.pdf",
-     "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/cooke-panchro-classic-full-frame-prime-lenses",
-     "https://www.bhphotovideo.com/c/product/1345526-REG/cooke_ckepc_50_50mm_panchro_i_classic.html"
-    ],
-    "serie_lang": "Panchro/i Classic (FF)",
-    "bauart": "Sphärisch"
-   },
-   {
-    "id": "sp3",
-    "marke": "Cooke",
-    "serie": "SP3",
-    "linsen": [
-     {
-      "id": "25mm",
-      "brennweite": "25mm",
-      "blende": "T2.4",
-      "clip": "C062",
-      "gesicht": [
-       0.518,
-       0.315
-      ],
-      "vimeo": "https://vimeo.com/1256595709/b92da6c250",
-      "breathing": {
-       "prozent": 8,
-       "stufe": "stark"
-      },
-      "momente": [
-       {
-        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     },
-     {
-      "id": "32mm",
-      "brennweite": "32mm",
-      "blende": "T2.4",
-      "clip": "C063",
-      "gesicht": [
-       0.524,
-       0.241
-      ],
-      "vimeo": "https://vimeo.com/1256595760/2d7eb90add",
-      "breathing": {
-       "prozent": 7,
-       "stufe": "mittel"
-      },
-      "momente": [
-       {
-        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     },
-     {
-      "id": "50mm",
-      "brennweite": "50mm",
-      "blende": "T2.4",
-      "clip": "C064",
-      "gesicht": [
-       0.509,
-       0.343
-      ],
-      "vimeo": "https://vimeo.com/1256595788/27355c9327",
-      "breathing": {
-       "prozent": 9,
-       "stufe": "stark"
-      },
-      "momente": [
-       {
-        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     }
-    ],
-    "brennweiten_verfuegbar": "25, 32, 50, 75, 100 mm",
-    "lichtstaerke": "T2.4 (T2.4–T16)",
-    "bildkreis": "Full Frame (S35 kompatibel)",
-    "gewicht": "ca. 0,5–0,58 kg (25 mm 575 g, übrige 500–520 g)",
-    "mount": "PL (E fest, RF/L/M als Zubehör)",
-    "besonderheiten": "Kompakt, Front 64 mm, 9 Lamellen Iris, 0.8-MOD-Zahnräder.",
-    "charakter": "Cooke-Look mit leichtem Vintage-Einschlag: weich, warme Hauttöne, sanfte Flares, ruhiges Bokeh.",
-    "quellen": [
-     "https://cookeoptics.com/wp-content/uploads/2023/08/COOKE_SP3_Specification_022924.pdf",
-     "https://www.keslowcamera.com/gear/cooke-sp3-primes",
-     "https://petapixel.com/2023/09/05/cookes-sp3-lenses-bring-vintage-cooke-look-to-modern-cameras"
-    ],
-    "serie_lang": "SP3 (Speed Panchro)",
-    "bauart": "Sphärisch"
-   }
-  ]
- },
- {
   "id": "arri",
   "name": "ARRI",
   "kurz": "Moderne Large-Format-Primes aus München.",
@@ -1183,214 +684,500 @@
   ]
  },
  {
-  "id": "zero-optics",
-  "name": "Zero Optics",
-  "kurz": "Vintage-Fotoglas, neu gefasst für Kino.",
+  "id": "cooke",
+  "name": "Cooke",
+  "kurz": "S4FF, AP3, Panchro Classic, SP3",
   "serien": [
    {
-    "id": "zero-fd",
-    "marke": "Canon",
-    "serie": "Zero FD",
+    "id": "s4ff",
+    "marke": "Cooke",
+    "serie": "S4FF",
     "linsen": [
      {
-      "id": "24mm",
-      "brennweite": "24mm",
-      "blende": "T1.6",
-      "clip": "C017",
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.0",
+      "clip": "C014",
       "gesicht": [
-       0.492,
-       0.298
+       0.505,
+       0.262
       ],
-      "vimeo": "https://vimeo.com/1256596673/7ad25e3c6b",
+      "vimeo": "https://vimeo.com/1256595697/9616ea47fd",
       "breathing": {
-       "prozent": 5,
+       "prozent": 7,
        "stufe": "mittel"
       },
       "momente": [
        {
-        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_1.jpg",
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_1.jpg",
         "titel": "Offene Blende"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_2.jpg",
-        "titel": "Blende 2.8"
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_3.jpg",
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_3.jpg",
         "titel": "Flare"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_4.jpg",
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_4.jpg",
         "titel": "Close-Focus · offene Blende"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_5.jpg",
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_5.jpg",
         "titel": "Close-Focus · Blende 4"
        }
       ]
      },
      {
-      "id": "55mm",
-      "brennweite": "55mm",
-      "blende": "T1.4",
-      "clip": "C021",
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T2.0",
+      "clip": "C015",
+      "gesicht": [
+       0.493,
+       0.232
+      ],
+      "vimeo": "https://vimeo.com/1256595703/302d86f39d",
+      "breathing": {
+       "prozent": 10,
+       "stufe": "stark"
+      },
+      "momente": [
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.0",
+      "clip": "C016",
       "gesicht": [
        0.491,
-       0.313
+       0.34
       ],
-      "vimeo": "https://vimeo.com/1256596723/d999963726",
+      "vimeo": "https://vimeo.com/1256595702/64feb268c3",
+      "breathing": {
+       "prozent": 6,
+       "stufe": "mittel"
+      },
+      "momente": [
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     }
+    ],
+    "brennweiten_verfuegbar": "18, 25, 35, 50, 75, 100 mm",
+    "lichtstaerke": "T2.0 (T2–T16)",
+    "bildkreis": "Full Frame (36x24 mm, Diagonale 43,27 mm)",
+    "gewicht": null,
+    "mount": "PL (LPL optional)",
+    "besonderheiten": "Neu (Okt. 2026) entwickelte Full-Frame-Version des S4/i-Looks, kein Rehousing des S35-S4; gemeinsamer Frontdurchmesser 87 mm, /i-Metadaten.",
+    "charakter": "Klassischer Cooke-Look: warme, weiche Hauttöne, sanfter Kontrast, kontrollierte Flares, rundes unaufdringliches Bokeh.",
+    "quellen": [
+     "https://www.cined.com/cooke-s4-ff-i-announced-full-frame-t2-0-primes-385mm-average-close-focus-87mm-front-diameter/",
+     "https://petapixel.com/2026/10/22/cooke-brings-its-legendary-s4-i-s35-lenses-to-full-frame-cinema-cameras/",
+     "https://www.newsshooter.com/2026/10/20/cooke-s4-ff-i/"
+    ],
+    "serie_lang": "S4/i FF (S4 FF/i)",
+    "bauart": "Sphärisch"
+   },
+   {
+    "id": "ap3",
+    "marke": "Cooke",
+    "serie": "AP3",
+    "linsen": [
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T2.4",
+      "clip": "C059",
+      "gesicht": [
+       0.507,
+       0.329
+      ],
+      "vimeo": "https://vimeo.com/1256595484/c1790b2640",
+      "breathing": {
+       "prozent": 1,
+       "stufe": "keines"
+      },
+      "momente": [
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.4",
+      "clip": "C060",
+      "gesicht": [
+       0.526,
+       0.331
+      ],
+      "vimeo": "https://vimeo.com/1256595545/e5e175e0e8",
+      "breathing": {
+       "prozent": 7,
+       "stufe": "mittel"
+      },
+      "momente": [
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     },
+     {
+      "id": "85mm",
+      "brennweite": "85mm",
+      "blende": "T2.4",
+      "clip": "C061",
+      "gesicht": [
+       0.539,
+       0.416
+      ],
+      "vimeo": "https://vimeo.com/1256595549/4b22c94851",
+      "breathing": {
+       "prozent": 3,
+       "stufe": "gering"
+      },
+      "momente": [
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     }
+    ],
+    "brennweiten_verfuegbar": "32, 40, 50, 75, 85 Macro, 100, 135, 180 mm",
+    "lichtstaerke": "T2.3 (85 Macro T2.8)",
+    "bildkreis": "Full Frame plus (über 36x24 mm)",
+    "gewicht": "ca. 3,5–5 kg (50 mm ca. 4 kg, 135 mm ca. 5 kg)",
+    "mount": "PL",
+    "besonderheiten": "1,5x Stauchung",
+    "charakter": "Klassischer Cooke-Anamorph: warm, weiche Hauttöne, kontrollierte blaue Streaks, ovales Bokeh, sanfter Kontrast; SF-Variante mit stärkeren Flares.",
+    "quellen": [
+     "https://cookeoptics.com/wp-content/uploads/2022/10/COOKE_Anamorphic-i-Full-Frame_Specification_110222.pdf",
+     "https://nofilmschool.com/cooke-85mm-macro-anamorphic",
+     "https://www.adorama.com/coeaff50.html"
+    ],
+    "serie_lang": "Anamorphic/i Full Frame Plus",
+    "bauart": "Anamorphotisch",
+    "stauchung": "1,5x"
+   },
+   {
+    "id": "panchro-classic",
+    "marke": "Cooke",
+    "serie": "Panchro Classic",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.2",
+      "clip": "C037",
+      "gesicht": [
+       0.524,
+       0.364
+      ],
+      "vimeo": "https://vimeo.com/1256595548/3c2bed4813",
+      "breathing": {
+       "prozent": 19,
+       "stufe": "sehr stark"
+      },
+      "momente": [
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     },
+     {
+      "id": "32mm",
+      "brennweite": "32mm",
+      "blende": "T2.2",
+      "clip": "C038",
+      "gesicht": [
+       0.528,
+       0.221
+      ],
+      "vimeo": "https://vimeo.com/1256595572/82645851c5",
+      "breathing": {
+       "prozent": 14,
+       "stufe": "sehr stark"
+      },
+      "momente": [
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     }
+    ],
+    "brennweiten_verfuegbar": "18, 21, 25, 32, 40, 50, 65 Macro, 75, 100, 135, 152 mm (Serie 18–152 mm, 12 Objektive)",
+    "lichtstaerke": "T2.2 (65 T2.4, 100 T2.6, 135 T2.8, 152 T3)",
+    "bildkreis": "Full Frame (36 x 24 mm)",
+    "gewicht": "ca. 1,4–2,8 kg (50 mm 1,5 kg, 75 mm 1,8 kg)",
+    "mount": "PL",
+    "besonderheiten": "Nachbau des historischen Speed-Panchro-Looks mit moderner Mechanik und /i-Metadaten.",
+    "charakter": "Vintage-Look mit niedrigem Kontrast, weichen Highlights, warmen Farben, charakteristischen Flares und leichtem Glow bei Offenblende.",
+    "quellen": [
+     "https://cookeoptics.com/wp-content/uploads/2021/12/PANCHRO_Specs.pdf",
+     "https://www.abelcine.com/buy/lenses-accessories/cine-lenses/cooke-panchro-classic-full-frame-prime-lenses",
+     "https://www.bhphotovideo.com/c/product/1345526-REG/cooke_ckepc_50_50mm_panchro_i_classic.html"
+    ],
+    "serie_lang": "Panchro/i Classic (FF)",
+    "bauart": "Sphärisch"
+   },
+   {
+    "id": "sp3",
+    "marke": "Cooke",
+    "serie": "SP3",
+    "linsen": [
+     {
+      "id": "25mm",
+      "brennweite": "25mm",
+      "blende": "T2.4",
+      "clip": "C062",
+      "gesicht": [
+       0.518,
+       0.315
+      ],
+      "vimeo": "https://vimeo.com/1256595709/b92da6c250",
+      "breathing": {
+       "prozent": 8,
+       "stufe": "stark"
+      },
+      "momente": [
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     },
+     {
+      "id": "32mm",
+      "brennweite": "32mm",
+      "blende": "T2.4",
+      "clip": "C063",
+      "gesicht": [
+       0.524,
+       0.241
+      ],
+      "vimeo": "https://vimeo.com/1256595760/2d7eb90add",
+      "breathing": {
+       "prozent": 7,
+       "stufe": "mittel"
+      },
+      "momente": [
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     },
+     {
+      "id": "50mm",
+      "brennweite": "50mm",
+      "blende": "T2.4",
+      "clip": "C064",
+      "gesicht": [
+       0.509,
+       0.343
+      ],
+      "vimeo": "https://vimeo.com/1256595788/27355c9327",
       "breathing": {
        "prozent": 9,
        "stufe": "stark"
       },
       "momente": [
        {
-        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_1.jpg",
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_1.jpg",
         "titel": "Offene Blende"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_2.jpg",
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_2.jpg",
         "titel": "Blende 2.8"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_3.jpg",
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_3.jpg",
         "titel": "Flare"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_4.jpg",
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_4.jpg",
         "titel": "Close-Focus · offene Blende"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_5.jpg",
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_5.jpg",
         "titel": "Close-Focus · Blende 4"
        }
       ]
      }
     ],
-    "brennweiten_verfuegbar": null,
-    "lichtstaerke": "24 mm T1.6; 55 mm ca. T1.3-1.4 (Zero nicht bestätigt)",
-    "bildkreis": "Full Frame (FD-Originalformat)",
-    "gewicht": "24 mm ca. 0,8 kg (1,75 lb)",
-    "mount": "PL",
-    "besonderheiten": "Rehousing der Canon-FD-Asphärenlinsen (Zero Optics, LA): gleiche Zahnräder, 95 mm Front, neue Iris.",
-    "charakter": "Vintage-Look: weicher Mikrokontrast, warme Farben, lebendige Flares, leichter Bildfeldabfall; 24/1.4 asphärisch.",
+    "brennweiten_verfuegbar": "25, 32, 50, 75, 100 mm",
+    "lichtstaerke": "T2.4 (T2.4–T16)",
+    "bildkreis": "Full Frame (S35 kompatibel)",
+    "gewicht": "ca. 0,5–0,58 kg (25 mm 575 g, übrige 500–520 g)",
+    "mount": "PL (E fest, RF/L/M als Zubehör)",
+    "besonderheiten": "Kompakt, Front 64 mm, 9 Lamellen Iris, 0.8-MOD-Zahnräder.",
+    "charakter": "Cooke-Look mit leichtem Vintage-Einschlag: weich, warme Hauttöne, sanfte Flares, ruhiges Bokeh.",
     "quellen": [
-     "https://www.keslowcamera.com/gear/canon-fd-zero-optik-rehoused/",
-     "https://www.pstechnik.de/lens-rehousing/canon-fd"
+     "https://cookeoptics.com/wp-content/uploads/2023/08/COOKE_SP3_Specification_022924.pdf",
+     "https://www.keslowcamera.com/gear/cooke-sp3-primes",
+     "https://petapixel.com/2023/09/05/cookes-sp3-lenses-bring-vintage-cooke-look-to-modern-cameras"
     ],
-    "serie_lang": "FD rehoused (Zero FD)",
-    "bauart": "Sphärisch"
-   },
-   {
-    "id": "zero",
-    "marke": "Mamiya",
-    "serie": "Zero",
-    "linsen": [
-     {
-      "id": "48mm",
-      "brennweite": "48mm",
-      "blende": "T1.7",
-      "clip": "C020",
-      "gesicht": [
-       0.463,
-       0.311
-      ],
-      "vimeo": "https://vimeo.com/1256596735/504424a119",
-      "breathing": {
-       "prozent": 13,
-       "stufe": "sehr stark"
-      },
-      "momente": [
-       {
-        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     }
-    ],
-    "brennweiten_verfuegbar": null,
-    "lichtstaerke": "T1.7 (48 mm)",
-    "bildkreis": null,
-    "gewicht": "ca. 0,66 kg (48 mm)",
-    "mount": "PL",
-    "besonderheiten": "48 mm T1.7 aus Mamiya-Rangefinder-Kamera, Zero-Optics-Rehousing, 95 mm Front, Close Focus ca. 0,48 m.",
-    "charakter": "Einfachvergüteter Vintage-Look: starke bunte Flares, weicher Kontrast, warme Farben, Glow.",
-    "quellen": [
-     "https://no-drama.co.uk/?p=3600"
-    ],
-    "serie_lang": "Mamiya Super Deluxe rehoused",
-    "bauart": "Sphärisch"
-   },
-   {
-    "id": "zero-af",
-    "marke": "Minolta",
-    "serie": "Zero AF",
-    "linsen": [
-     {
-      "id": "35mm",
-      "brennweite": "35mm",
-      "blende": "T1.6",
-      "clip": "C018",
-      "gesicht": [
-       0.482,
-       0.273
-      ],
-      "vimeo": "https://vimeo.com/1256596758/ca39f6ef91",
-      "breathing": {
-       "prozent": 16,
-       "stufe": "sehr stark"
-      },
-      "momente": [
-       {
-        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_1.jpg",
-        "titel": "Offene Blende"
-       },
-       {
-        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_2.jpg",
-        "titel": "Blende 2.8"
-       },
-       {
-        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_3.jpg",
-        "titel": "Flare"
-       },
-       {
-        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       }
-      ]
-     }
-    ],
-    "brennweiten_verfuegbar": null,
-    "lichtstaerke": null,
-    "bildkreis": null,
-    "gewicht": null,
-    "mount": "PL (nicht bestätigt)",
-    "besonderheiten": "Zero Optics rehoust einige AF-Minolta-Linsen; schnelle 35er gelten als stark.",
-    "charakter": "Typischer Rehousing-Vintage-Look: weich, warme Farben, lebendige Flares.",
-    "quellen": [
-     "https://mail.cinelenswiki.com/lens:zero_optikminoltarokkor35mmf1.8"
-    ],
-    "serie_lang": "Minolta (AF) rehoused",
+    "serie_lang": "SP3 (Speed Panchro)",
     "bauart": "Sphärisch"
    }
   ]
@@ -2487,6 +2274,219 @@
      "https://www.fusion.servicevision.es/en/?p=16788"
     ],
     "serie_lang": "Blackwing7 T-Tuned",
+    "bauart": "Sphärisch"
+   }
+  ]
+ },
+ {
+  "id": "zero-optics",
+  "name": "Zero Optics",
+  "kurz": "Vintage-Fotoglas, neu gefasst für Kino.",
+  "serien": [
+   {
+    "id": "zero-fd",
+    "marke": "Canon",
+    "serie": "Zero FD",
+    "linsen": [
+     {
+      "id": "24mm",
+      "brennweite": "24mm",
+      "blende": "T1.6",
+      "clip": "C017",
+      "gesicht": [
+       0.492,
+       0.298
+      ],
+      "vimeo": "https://vimeo.com/1256596673/7ad25e3c6b",
+      "breathing": {
+       "prozent": 5,
+       "stufe": "mittel"
+      },
+      "momente": [
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     },
+     {
+      "id": "55mm",
+      "brennweite": "55mm",
+      "blende": "T1.4",
+      "clip": "C021",
+      "gesicht": [
+       0.491,
+       0.313
+      ],
+      "vimeo": "https://vimeo.com/1256596723/d999963726",
+      "breathing": {
+       "prozent": 9,
+       "stufe": "stark"
+      },
+      "momente": [
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     }
+    ],
+    "brennweiten_verfuegbar": null,
+    "lichtstaerke": "24 mm T1.6; 55 mm ca. T1.3-1.4 (Zero nicht bestätigt)",
+    "bildkreis": "Full Frame (FD-Originalformat)",
+    "gewicht": "24 mm ca. 0,8 kg (1,75 lb)",
+    "mount": "PL",
+    "besonderheiten": "Rehousing der Canon-FD-Asphärenlinsen (Zero Optics, LA): gleiche Zahnräder, 95 mm Front, neue Iris.",
+    "charakter": "Vintage-Look: weicher Mikrokontrast, warme Farben, lebendige Flares, leichter Bildfeldabfall; 24/1.4 asphärisch.",
+    "quellen": [
+     "https://www.keslowcamera.com/gear/canon-fd-zero-optik-rehoused/",
+     "https://www.pstechnik.de/lens-rehousing/canon-fd"
+    ],
+    "serie_lang": "FD rehoused (Zero FD)",
+    "bauart": "Sphärisch"
+   },
+   {
+    "id": "zero",
+    "marke": "Mamiya",
+    "serie": "Zero",
+    "linsen": [
+     {
+      "id": "48mm",
+      "brennweite": "48mm",
+      "blende": "T1.7",
+      "clip": "C020",
+      "gesicht": [
+       0.463,
+       0.311
+      ],
+      "vimeo": "https://vimeo.com/1256596735/504424a119",
+      "breathing": {
+       "prozent": 13,
+       "stufe": "sehr stark"
+      },
+      "momente": [
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     }
+    ],
+    "brennweiten_verfuegbar": null,
+    "lichtstaerke": "T1.7 (48 mm)",
+    "bildkreis": null,
+    "gewicht": "ca. 0,66 kg (48 mm)",
+    "mount": "PL",
+    "besonderheiten": "48 mm T1.7 aus Mamiya-Rangefinder-Kamera, Zero-Optics-Rehousing, 95 mm Front, Close Focus ca. 0,48 m.",
+    "charakter": "Einfachvergüteter Vintage-Look: starke bunte Flares, weicher Kontrast, warme Farben, Glow.",
+    "quellen": [
+     "https://no-drama.co.uk/?p=3600"
+    ],
+    "serie_lang": "Mamiya Super Deluxe rehoused",
+    "bauart": "Sphärisch"
+   },
+   {
+    "id": "zero-af",
+    "marke": "Minolta",
+    "serie": "Zero AF",
+    "linsen": [
+     {
+      "id": "35mm",
+      "brennweite": "35mm",
+      "blende": "T1.6",
+      "clip": "C018",
+      "gesicht": [
+       0.482,
+       0.273
+      ],
+      "vimeo": "https://vimeo.com/1256596758/ca39f6ef91",
+      "breathing": {
+       "prozent": 16,
+       "stufe": "sehr stark"
+      },
+      "momente": [
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_1.jpg",
+        "titel": "Offene Blende"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_2.jpg",
+        "titel": "Blende 2.8"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_3.jpg",
+        "titel": "Flare"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
+       }
+      ]
+     }
+    ],
+    "brennweiten_verfuegbar": null,
+    "lichtstaerke": null,
+    "bildkreis": null,
+    "gewicht": null,
+    "mount": "PL (nicht bestätigt)",
+    "besonderheiten": "Zero Optics rehoust einige AF-Minolta-Linsen; schnelle 35er gelten als stark.",
+    "charakter": "Typischer Rehousing-Vintage-Look: weich, warme Farben, lebendige Flares.",
+    "quellen": [
+     "https://mail.cinelenswiki.com/lens:zero_optikminoltarokkor35mmf1.8"
+    ],
+    "serie_lang": "Minolta (AF) rehoused",
     "bauart": "Sphärisch"
    }
   ]
