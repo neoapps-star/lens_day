@@ -79,8 +79,10 @@ let L = [], v = { a: 0, b: 0, m: 2 };
 function vergleichVorbereiten() {
   L = D.flatMap((h) => h.serien.flatMap((s) => s.linsen.map((l) => ({ h, s, l }))));
   v.b = Math.max(0, L.findIndex((x) => x.h !== L[0].h));
-  const optionen = (sel) => D.flatMap((h) => h.serien.map((s) => el('optgroup', { label: name(h, s) },
-    ...s.linsen.map((l) => { const i = L.findIndex((x) => x.l === l); const o = el('option', { value: i }, `${name(h, s)} ${l.brennweite} ${l.blende}`); o.selected = i === sel; return o; }))));
+  const opt = (h, s, sel) => s.linsen.map((l) => { const i = L.findIndex((x) => x.l === l); const o = el('option', { value: i }, `${name(h, s)} ${l.brennweite} ${l.blende}`); o.selected = i === sel; return o; });
+  const optionen = (sel) => D.flatMap((h) => h.serien.some((s) => s.marke !== h.name)
+    ? [el('optgroup', { label: h.name }, ...h.serien.flatMap((s) => opt(h, s, sel)))]
+    : h.serien.map((s) => el('optgroup', { label: name(h, s) }, ...opt(h, s, sel))));
   $('v-wahl-a').replaceChildren(...optionen(v.a));
   $('v-wahl-b').replaceChildren(...optionen(v.b));
   $('v-wahl-a').onchange = (e) => { v.a = +e.target.value; zeichneVergleich(); };
