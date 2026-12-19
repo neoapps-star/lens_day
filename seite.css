@@ -171,5 +171,7 @@ video { max-width: 100%; }
 .karte__text .tabelle { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 14px; font-variant-numeric: tabular-nums; }
 .karte__text .tabelle th { text-align: left; font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--marke-leise); padding: 4px 8px 4px 0; }
 .karte__text .tabelle td { padding: 6px 8px 6px 0; border-top: 1px solid var(--ui-line); white-space: nowrap; }
+.karte__text .tabelle td:last-child { white-space: normal; }   /* Handy: Filter-Spalte und lange Kopfwörter umbrechen statt abschneiden */
+.karte__text .tabelle th { hyphens: auto; -webkit-hyphens: auto; }
 .karte__text .tabelle-rahmen { overflow-x: auto; }
 :lang(zh-Hans) .karte__text .tabelle th { letter-spacing: 0; }
