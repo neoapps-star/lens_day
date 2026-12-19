@@ -175,3 +175,10 @@ video { max-width: 100%; }
 .karte__text .tabelle th { hyphens: auto; -webkit-hyphens: auto; }
 .karte__text .tabelle-rahmen { overflow-x: auto; }
 :lang(zh-Hans) .karte__text .tabelle th { letter-spacing: 0; }
+/* Holger 19.12.: Handy – Namensschilder im Vergleich verdeckten das halbe Bild; jetzt schmale Ecke, max. 2 Zeilen (voller Name steht in den Auswahlfeldern darunter) */
+@media (max-width: 760px) {
+  .vergleich__schild { top: 6px; left: 6px; max-width: calc(50% - 34px); padding: 3px 6px; border-top-width: 2px;
+    font-size: 11px; letter-spacing: 0; text-transform: none; line-height: 1.3;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .vergleich__schild--b { left: auto; right: 6px; }
+}
