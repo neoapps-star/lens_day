@@ -103,7 +103,7 @@ function zeichneKarte() {
   // Holger 18.12.: Focus Breathing je Linse (DaVinci-Messung, breathing.json); fehlt der Wert, bleibt die Zeile weg
   const b = l.breathing;
   $('w-breathing').hidden = !b;
-  if (b) $('w-breathing').textContent = `Focus Breathing: ${t(b.stufe)} (${zahl(b.prozent)} %)`;
+  if (b) $('w-breathing').textContent = `Focus Breathing: ${t(b.stufe)}`; // Holger 19.12.: nur Stufe, keine Zahl
 
   const reihen = [];
   h.serien.forEach((se, si) => {
@@ -135,10 +135,12 @@ function zeichneKarte() {
 const zahlL = (n, st) => n.toLocaleString(SP === 'de' ? 'de-DE' : 'en-US', { maximumFractionDigits: st });
 // Holger 19.12.: Focus Breathing der Serie nur aus unserer Messung (breathing.json), Spanne über die Linsen; ohne Messung keine Zeile
 function breathingSerie(s) {
-  const b = s.linsen.map((l) => l.breathing).filter(Boolean).sort((x, y) => x.prozent - y.prozent);
+  // Holger 19.12.: nur Stufen (Astra-Bewertung), keine Prozentzahl
+  const R = ['keines', 'sehr gering', 'gering', 'mittel', 'stark', 'sehr stark'];
+  const b = s.linsen.map((l) => l.breathing).filter(Boolean).sort((x, y) => R.indexOf(x.stufe) - R.indexOf(y.stufe));
   if (!b.length) return [];
-  const f = (x) => `${t(x.stufe)} (${zahl(x.prozent)} %)`, a = b[0], z = b[b.length - 1];
-  const w = a.prozent === z.prozent ? f(a) : a.stufe === z.stufe ? `${t(a.stufe)} (${zahl(a.prozent)}–${zahl(z.prozent)} %)` : `${f(a)} – ${f(z)}`;
+  const a = b[0], z = b[b.length - 1];
+  const w = a.stufe === z.stufe ? t(a.stufe) : `${t(a.stufe)} – ${t(z.stufe)}`;
   return [el('p', {}, `Focus Breathing: ${w}`)];
 }
 

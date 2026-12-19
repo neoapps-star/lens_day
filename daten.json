@@ -20,8 +20,7 @@
       ],
       "vimeo": "https://vimeo.com/1256594991/629ec244df",
       "breathing": {
-       "prozent": 1,
-       "stufe": "keines"
+       "stufe": "sehr gering"
       },
       "momente": [
        {
@@ -57,7 +56,6 @@
       ],
       "vimeo": "https://vimeo.com/1256594990/c0d6ee09f1",
       "breathing": {
-       "prozent": 2,
        "stufe": "sehr gering"
       },
       "momente": [
@@ -240,8 +238,7 @@
       ],
       "vimeo": "https://vimeo.com/1256594989/d2a1f8684a",
       "breathing": {
-       "prozent": 2,
-       "stufe": "sehr gering"
+       "stufe": "gering"
       },
       "momente": [
        {
@@ -277,8 +274,7 @@
       ],
       "vimeo": "https://vimeo.com/1256594996/9ee7ba86dd",
       "breathing": {
-       "prozent": 1,
-       "stufe": "keines"
+       "stufe": "sehr gering"
       },
       "momente": [
        {
@@ -314,8 +310,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595149/c124baf56a",
       "breathing": {
-       "prozent": 2,
-       "stufe": "sehr gering"
+       "stufe": "keines"
       },
       "momente": [
        {
@@ -524,8 +519,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595164/173823e644",
       "breathing": {
-       "prozent": 17,
-       "stufe": "sehr stark"
+       "stufe": "stark"
       },
       "momente": [
        {
@@ -561,8 +555,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595167/ff5f851dea",
       "breathing": {
-       "prozent": 8,
-       "stufe": "stark"
+       "stufe": "gering"
       },
       "momente": [
        {
@@ -598,8 +591,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595190/736fb71844",
       "breathing": {
-       "prozent": 8,
-       "stufe": "stark"
+       "stufe": "mittel"
       },
       "momente": [
        {
@@ -750,7 +742,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595282/bb245868f2",
       "breathing": {
-       "prozent": 0,
        "stufe": "keines"
       },
       "momente": [
@@ -787,7 +778,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595294/7004d69591",
       "breathing": {
-       "prozent": 5,
        "stufe": "mittel"
       },
       "momente": [
@@ -824,7 +814,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595295/35a613ad2c",
       "breathing": {
-       "prozent": 7,
        "stufe": "mittel"
       },
       "momente": [
@@ -861,7 +850,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595336/f1298dc0f6",
       "breathing": {
-       "prozent": 9,
        "stufe": "stark"
       },
       "momente": [
@@ -988,7 +976,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595433/a326046bf8",
       "breathing": {
-       "prozent": 6,
        "stufe": "mittel"
       },
       "momente": [
@@ -1025,7 +1012,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595434/1df5876659",
       "breathing": {
-       "prozent": 6,
        "stufe": "mittel"
       },
       "momente": [
@@ -1062,7 +1048,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595462/0ddbca0e8e",
       "breathing": {
-       "prozent": 6,
        "stufe": "mittel"
       },
       "momente": [
@@ -1204,8 +1189,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595697/9616ea47fd",
       "breathing": {
-       "prozent": 7,
-       "stufe": "mittel"
+       "stufe": "gering"
       },
       "momente": [
        {
@@ -1241,8 +1225,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595703/302d86f39d",
       "breathing": {
-       "prozent": 10,
-       "stufe": "stark"
+       "stufe": "mittel"
       },
       "momente": [
        {
@@ -1278,7 +1261,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595702/64feb268c3",
       "breathing": {
-       "prozent": 6,
        "stufe": "mittel"
       },
       "momente": [
@@ -1393,7 +1375,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595484/c1790b2640",
       "breathing": {
-       "prozent": 1,
        "stufe": "keines"
       },
       "momente": [
@@ -1430,7 +1411,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595545/e5e175e0e8",
       "breathing": {
-       "prozent": 7,
        "stufe": "mittel"
       },
       "momente": [
@@ -1467,8 +1447,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595549/4b22c94851",
       "breathing": {
-       "prozent": 3,
-       "stufe": "gering"
+       "stufe": "mittel"
       },
       "momente": [
        {
@@ -1558,7 +1537,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595548/3c2bed4813",
       "breathing": {
-       "prozent": 19,
        "stufe": "sehr stark"
       },
       "momente": [
@@ -1595,7 +1573,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595572/82645851c5",
       "breathing": {
-       "prozent": 14,
        "stufe": "sehr stark"
       },
       "momente": [
@@ -1759,8 +1736,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595709/b92da6c250",
       "breathing": {
-       "prozent": 8,
-       "stufe": "stark"
+       "stufe": "mittel"
       },
       "momente": [
        {
@@ -1796,7 +1772,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595760/2d7eb90add",
       "breathing": {
-       "prozent": 7,
        "stufe": "mittel"
       },
       "momente": [
@@ -1833,8 +1808,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595788/27355c9327",
       "breathing": {
-       "prozent": 9,
-       "stufe": "stark"
+       "stufe": "mittel"
       },
       "momente": [
        {
@@ -1956,8 +1930,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595792/8b36d11b13",
       "breathing": {
-       "prozent": 1,
-       "stufe": "keines"
+       "stufe": "sehr gering"
       },
       "momente": [
        {
@@ -1993,8 +1966,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595911/8e394845cf",
       "breathing": {
-       "prozent": 3,
-       "stufe": "gering"
+       "stufe": "sehr gering"
       },
       "momente": [
        {
@@ -2030,8 +2002,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595944/6662f2cd89",
       "breathing": {
-       "prozent": 6,
-       "stufe": "mittel"
+       "stufe": "gering"
       },
       "momente": [
        {
@@ -2107,8 +2078,7 @@
       ],
       "vimeo": "https://vimeo.com/1256595951/79551abe72",
       "breathing": {
-       "prozent": 2,
-       "stufe": "sehr gering"
+       "stufe": "keines"
       },
       "momente": [
        {
@@ -2144,7 +2114,6 @@
       ],
       "vimeo": "https://vimeo.com/1256595962/7df8b840cf",
       "breathing": {
-       "prozent": 4,
        "stufe": "gering"
       },
       "momente": [
@@ -2181,8 +2150,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596048/5a4042dc6b",
       "breathing": {
-       "prozent": 5,
-       "stufe": "mittel"
+       "stufe": "gering"
       },
       "momente": [
        {
@@ -2257,7 +2225,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596079/62fcd2e35b",
       "breathing": {
-       "prozent": 4,
        "stufe": "gering"
       },
       "momente": [
@@ -2294,8 +2261,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596080/5190d43a8f",
       "breathing": {
-       "prozent": 5,
-       "stufe": "mittel"
+       "stufe": "sehr gering"
       },
       "momente": [
        {
@@ -2331,7 +2297,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596106/7d20aef6e2",
       "breathing": {
-       "prozent": 4,
        "stufe": "gering"
       },
       "momente": [
@@ -2456,8 +2421,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596194/aac12b18b2",
       "breathing": {
-       "prozent": 2,
-       "stufe": "sehr gering"
+       "stufe": "keines"
       },
       "momente": [
        {
@@ -2493,7 +2457,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596212/7d42b8f578",
       "breathing": {
-       "prozent": 1,
        "stufe": "keines"
       },
       "momente": [
@@ -2530,8 +2493,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596222/70a3ac6285",
       "breathing": {
-       "prozent": 3,
-       "stufe": "gering"
+       "stufe": "sehr gering"
       },
       "momente": [
        {
@@ -2661,8 +2623,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596246/d70abe8859",
       "breathing": {
-       "prozent": 9,
-       "stufe": "stark"
+       "stufe": "mittel"
       },
       "momente": [
        {
@@ -2698,8 +2659,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596343/86c74af684",
       "breathing": {
-       "prozent": 5,
-       "stufe": "mittel"
+       "stufe": "gering"
       },
       "momente": [
        {
@@ -2735,8 +2695,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596361/9f8df13835",
       "breathing": {
-       "prozent": 13,
-       "stufe": "sehr stark"
+       "stufe": "stark"
       },
       "momente": [
        {
@@ -2833,7 +2792,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596367/cfa1c4695b",
       "breathing": {
-       "prozent": 18,
        "stufe": "sehr stark"
       },
       "momente": [
@@ -2870,7 +2828,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596397/3224140eb4",
       "breathing": {
-       "prozent": 16,
        "stufe": "sehr stark"
       },
       "momente": [
@@ -2907,8 +2864,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596428/174a7faafa",
       "breathing": {
-       "prozent": 17,
-       "stufe": "sehr stark"
+       "stufe": "stark"
       },
       "momente": [
        {
@@ -3015,8 +2971,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596457/9e7334bf4f",
       "breathing": {
-       "prozent": 13,
-       "stufe": "sehr stark"
+       "stufe": "stark"
       },
       "momente": [
        {
@@ -3052,8 +3007,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596524/83dbc0a165",
       "breathing": {
-       "prozent": 11,
-       "stufe": "sehr stark"
+       "stufe": "mittel"
       },
       "momente": [
        {
@@ -3089,9 +3043,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596542/18ee17b44b",
       "breathing": {
-       "prozent": 18,
-       "stufe": "sehr stark",
-       "vermerk": "Gegenmessung Schwerpunkte, Holger 19.12."
+       "stufe": "sehr stark"
       },
       "momente": [
        {
@@ -3225,7 +3177,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596557/27a34b49e1",
       "breathing": {
-       "prozent": 7,
        "stufe": "mittel"
       },
       "momente": [
@@ -3262,7 +3213,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596657/2de3a64f80",
       "breathing": {
-       "prozent": 7,
        "stufe": "mittel"
       },
       "momente": [
@@ -3299,7 +3249,6 @@
       ],
       "vimeo": "https://vimeo.com/1256596663/99140652d2",
       "breathing": {
-       "prozent": 7,
        "stufe": "mittel"
       },
       "momente": [
@@ -3453,8 +3402,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596673/7ad25e3c6b",
       "breathing": {
-       "prozent": 5,
-       "stufe": "mittel"
+       "stufe": "gering"
       },
       "momente": [
        {
@@ -3490,8 +3438,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596723/d999963726",
       "breathing": {
-       "prozent": 9,
-       "stufe": "stark"
+       "stufe": "sehr stark"
       },
       "momente": [
        {
@@ -3576,8 +3523,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596735/504424a119",
       "breathing": {
-       "prozent": 13,
-       "stufe": "sehr stark"
+       "stufe": "stark"
       },
       "momente": [
        {
@@ -3650,8 +3596,7 @@
       ],
       "vimeo": "https://vimeo.com/1256596758/ca39f6ef91",
       "breathing": {
-       "prozent": 16,
-       "stufe": "sehr stark"
+       "stufe": "stark"
       },
       "momente": [
        {
