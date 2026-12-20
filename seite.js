@@ -39,6 +39,9 @@ const aktuell = () => {
   const h = D[z.h], s = h.serien[z.s], l = s.linsen[z.l];
   return { h, s, l, m: l.momente[z.m] };
 };
+// Holger 20.12.: Momente über die Bildnummer (_2 = T2.8, _10 = Fokus ∞) zuordnen, nicht über die Stelle – nicht jede Linse hat jeden Moment
+const nr = (m) => m.bild.match(/_(\d+)\.jpg$/)[1];
+const gleicherMoment = (alt, l, i) => { const j = l.momente.findIndex((m) => nr(m) === nr(alt)); return j >= 0 ? j : Math.min(Math.max(i - 1, 0), l.momente.length - 1); };
 const hashSetzen = () => {
   const { h, s, l } = aktuell();
   history.replaceState(null, '', `#${h.id}/${s.id}/${l.id}/${z.m + 1}`);
@@ -152,7 +155,7 @@ function zeichneKarte() {
 
   const knopf = (se, si, li, lj, zusatz) => el('button', {
     class: 'linse', 'aria-current': String(si === z.s && lj === z.l),
-    onclick: () => { z.s = si; z.l = lj; zeichneBild(); zeichneKarte(); hashSetzen(); },
+    onclick: () => { const alt = aktuell().m; z.s = si; z.l = lj; z.m = gleicherMoment(alt, aktuell().l, z.m); zeichneBild(); zeichneKarte(); hashSetzen(); },
   }, el('span', {}, li.brennweite), el('small', {}, li.blende + zusatz));
   const reihen = [];
   if (h.serien.some((se) => se.marke !== h.name)) {
@@ -306,10 +309,11 @@ $('v-bild').addEventListener('pointermove', (e) => {
   $('v-bild').style.cursor = v.z > 1 && naheLinie(e) ? 'ew-resize' : '';
 });
 function zeichneVergleich() {
-  const n = Math.min(L[v.a].l.momente.length, L[v.b].l.momente.length);   // „Fokus ∞“ fehlt bei Clips ohne ∞-Zug, steht immer am Ende
-  v.m = Math.min(v.m, n - 1);
+  // nur Momente, die beide Linsen haben („T2.8“ und „Fokus ∞“ fehlen bei manchen); fehlt der gewählte, der davor
+  const A = L[v.a].l, B = L[v.b].l, gem = A.momente.flatMap((m, i) => (B.momente.some((x) => nr(x) === nr(m)) ? [i] : []));
+  if (!gem.includes(v.m)) v.m = gem.findLast((i) => i < v.m) ?? gem[0];
   for (const [seite, i] of [['a', v.a], ['b', v.b]]) {
-    const { h, s, l } = L[i], m = l.momente[v.m];
+    const { h, s, l } = L[i], m = l.momente.find((x) => nr(x) === nr(A.momente[v.m]));
     bildSetzen($(`v-${seite}`), m.bild, v.z);
     const [gx, gy] = grundMitte(l, m);
     $(`v-${seite}`).style.transform = zoomForm(l, v.z, m, [gx + v.d[0], gy + v.d[1]]);
@@ -318,8 +322,8 @@ function zeichneVergleich() {
   }
   zoomKnopf($('v-zoom'), v.z);
   $('v-bild').toggleAttribute('data-zoom', v.z > 1);
-  $('v-momente').replaceChildren(...L[v.a].l.momente.slice(0, n).map((x, i) =>
-    el('button', { class: 'chip', 'aria-pressed': String(i === v.m), onclick: () => { v.m = i; v.d = [0, 0]; zeichneVergleich(); } }, t(x.titel))));
+  $('v-momente').replaceChildren(...gem.map((i) =>
+    el('button', { class: 'chip', 'aria-pressed': String(i === v.m), onclick: () => { v.m = i; v.d = [0, 0]; zeichneVergleich(); } }, t(A.momente[i].titel))));
 }
 
 // iPhone: Kacheln stehen untereinander, ohne Sprung sieht man die gewählte Linse nicht
@@ -335,7 +339,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=3ef0888c').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=8f8110dd').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
