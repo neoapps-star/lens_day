@@ -100,7 +100,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .vergleich__kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 24px; padding: 24px 0 16px; border-top: 1px solid var(--ui-line); }
 .vergleich__kopf h2 { margin: 0; font-size: 21px; font-weight: 500; letter-spacing: .18em; }
 .vergleich__kopf p { margin: 0; color: var(--marke-leise); }
-.vergleich__bild { --teil: 50%; position: relative; margin: 0; aspect-ratio: 16 / 9; background: var(--ui-bg); border-radius: 14px; overflow: hidden; }
+.vergleich__bild { touch-action: pan-y; --teil: 50%; position: relative; margin: 0; aspect-ratio: 16 / 9; background: var(--ui-bg); border-radius: 14px; overflow: hidden; }
 .vergleich__bild img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .vergleich__b { position: absolute; inset: 0; overflow: clip; clip-path: inset(0 0 0 var(--teil)); }
 .vergleich__bild img { transition: transform .35s ease; }

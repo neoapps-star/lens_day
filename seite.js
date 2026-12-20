@@ -94,7 +94,7 @@ function ziehen(fig, start) {
     fig.onpointerup = fig.onpointercancel = () => { fig.onpointermove = fig.onpointerup = fig.onpointercancel = null; fig.classList.remove('zieht'); };
   });
 }
-const zoomKnopf = (k, z) => { k.textContent = `${z * 100} %`; k.setAttribute('aria-pressed', String(z > 1)); };
+const zoomKnopf = (k, z) => { k.textContent = `${Math.round(z * 100)} %`; k.setAttribute('aria-pressed', String(z > 1)); };
 // Holger 18.12.: Seite lädt 1600 px; erst beim Zoom das UHD-Bild (JPEG 80) nachladen und tauschen, wenn es da ist
 const bildSetzen = (img, bild, z) => {
   const u = bild.replace('bilder/', 'bilder_uhd/');
@@ -208,7 +208,7 @@ function vergleichVorbereiten() {
   $('v-wahl-b').replaceChildren(...optionen(v.b));
   $('v-wahl-a').onchange = (e) => { v.a = +e.target.value; zeichneVergleich(); };
   $('v-wahl-b').onchange = (e) => { v.b = +e.target.value; zeichneVergleich(); };
-  $('v-zoom').onclick = () => { v.z = v.z === 4 ? 1 : v.z * 2; if (v.z === 1) v.d = [0, 0]; zeichneVergleich(); }; // Holger 18.12.: Zoom auch im Split, jede Seite um ihr eigenes Gesicht
+  $('v-zoom').onclick = () => { v.z = v.z >= 4 ? 1 : v.z < 2 ? 2 : 4; if (v.z === 1) v.d = [0, 0]; zeichneVergleich(); }; // Holger 18.12.: Zoom auch im Split, jede Seite um ihr eigenes Gesicht
   // Holger 20.12.: linkes und rechtes Bild tauschen
   $('v-tausch').onclick = () => { [v.a, v.b] = [v.b, v.a]; $('v-wahl-a').value = v.a; $('v-wahl-b').value = v.b; zeichneVergleich(); };
   $('v-regler').oninput = (e) => $('v-bild').style.setProperty('--teil', `${e.target.value}%`);
@@ -225,6 +225,33 @@ ziehen($('v-bild'), (e) => {
   }
   const [d0x, d0y] = v.d, g = 1 - 1 / v.z;
   return (dx, dy) => { v.d = [Math.max(-g, Math.min(g, d0x - dx / v.z)), Math.max(-g, Math.min(g, d0y - dy / v.z))]; zeichneVergleich(); };
+});
+// Holger 20.12.: Pinch mit zwei Fingern zoomt stufenlos 1–4×; muss nach ziehen() stehen, damit es dessen Ziehen abschaltet
+const finger = new Map(); let pinch = null;
+const abstand = () => { const [p, q] = [...finger.values()]; return Math.hypot(p.x - q.x, p.y - q.y); };
+$('v-bild').addEventListener('pointerdown', (e) => {
+  if (e.pointerType !== 'touch') return;
+  if (!finger.size) linie0 = $('v-regler').value;   // Regler läuft bei 100 % mit dem Finger mit
+  finger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (finger.size !== 2) return;
+  $('v-bild').onpointermove = null;   // Ziehen des ersten Fingers beenden
+  $('v-bild').classList.add('zieht');
+  pinch = { a0: abstand(), z0: v.z };
+});
+let linie0 = 50;
+$('v-bild').addEventListener('pointermove', (e) => {
+  if (!finger.has(e.pointerId)) return;
+  finger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+  if (!pinch || finger.size !== 2) return;
+  v.z = Math.max(1, Math.min(4, pinch.z0 * abstand() / pinch.a0));
+  const g = 1 - 1 / v.z;
+  v.d = v.z === 1 ? [0, 0] : v.d.map((x) => Math.max(-g, Math.min(g, x)));
+  $('v-regler').value = linie0; $('v-regler').dispatchEvent(new Event('input'));
+  zeichneVergleich();
+});
+for (const typ of ['pointerup', 'pointercancel']) $('v-bild').addEventListener(typ, (e) => {
+  finger.delete(e.pointerId);
+  if (pinch && finger.size < 2) { pinch = null; $('v-bild').classList.remove('zieht'); $('v-regler').value = linie0; $('v-regler').dispatchEvent(new Event('input')); }
 });
 $('v-bild').addEventListener('pointermove', (e) => {
   if (e.buttons) return;
@@ -258,7 +285,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=ede581c2').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=9dc3bd41').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
