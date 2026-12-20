@@ -44,14 +44,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -62,6 +54,14 @@
        {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_24mm_T2.1_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -100,14 +100,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/02_ARRI_Enso_47mm_T2.1_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -118,6 +110,14 @@
        {
         "bild": "bilder/02_ARRI_Enso_47mm_T2.1_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/02_ARRI_Enso_47mm_T2.1_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -302,14 +302,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -320,6 +312,14 @@
        {
         "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -358,14 +358,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -376,6 +368,14 @@
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -414,14 +414,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -432,6 +424,14 @@
        {
         "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -643,14 +643,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -661,6 +653,14 @@
        {
         "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -699,14 +699,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -717,6 +709,14 @@
        {
         "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -755,14 +755,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -773,6 +765,14 @@
        {
         "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -926,14 +926,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -944,6 +936,14 @@
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -982,14 +982,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1000,6 +992,14 @@
        {
         "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1038,14 +1038,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1056,6 +1048,14 @@
        {
         "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1094,14 +1094,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1112,6 +1104,14 @@
        {
         "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -1240,14 +1240,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/06_Blazar_Remus_33mm_T1.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1258,6 +1250,14 @@
        {
         "bild": "bilder/06_Blazar_Remus_33mm_T1.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1296,14 +1296,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/06_Blazar_Remus_45mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1314,6 +1306,14 @@
        {
         "bild": "bilder/06_Blazar_Remus_45mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1352,14 +1352,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/06_Blazar_Remus_65mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1370,6 +1362,14 @@
        {
         "bild": "bilder/06_Blazar_Remus_65mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_65mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -1513,14 +1513,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1531,6 +1523,14 @@
        {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1569,14 +1569,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1587,6 +1579,14 @@
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1625,14 +1625,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1643,6 +1635,14 @@
        {
         "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -1759,14 +1759,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1777,6 +1769,14 @@
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1815,14 +1815,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1833,6 +1825,14 @@
        {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -1871,14 +1871,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1889,6 +1881,14 @@
        {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -1981,14 +1981,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -1999,6 +1991,14 @@
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2037,14 +2037,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2055,6 +2047,14 @@
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -2220,14 +2220,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2238,6 +2230,14 @@
        {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2276,14 +2276,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2294,6 +2286,14 @@
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2332,14 +2332,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/10_Cooke_SP3_50mm_T2.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2350,6 +2342,14 @@
        {
         "bild": "bilder/10_Cooke_SP3_50mm_T2.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -2474,14 +2474,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2492,6 +2484,14 @@
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2530,14 +2530,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2548,6 +2540,14 @@
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2586,14 +2586,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2604,6 +2596,14 @@
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -2682,14 +2682,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2700,6 +2692,14 @@
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2738,14 +2738,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2756,6 +2748,14 @@
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2794,14 +2794,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2812,6 +2804,14 @@
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -2889,14 +2889,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2907,6 +2899,14 @@
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -2945,14 +2945,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -2963,6 +2955,14 @@
        {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3001,14 +3001,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3019,6 +3011,14 @@
        {
         "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -3145,14 +3145,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3163,6 +3155,14 @@
        {
         "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3201,14 +3201,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3219,6 +3211,14 @@
        {
         "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3257,14 +3257,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3275,6 +3267,14 @@
        {
         "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -3407,14 +3407,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3425,6 +3417,14 @@
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3463,14 +3463,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3481,6 +3473,14 @@
        {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3519,14 +3519,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/17_PS-Leica_R_50mm_T1.6_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3537,6 +3529,14 @@
        {
         "bild": "bilder/17_PS-Leica_R_50mm_T1.6_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -3636,14 +3636,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3654,6 +3646,14 @@
        {
         "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3692,14 +3692,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3710,6 +3702,14 @@
        {
         "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3748,14 +3748,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3766,6 +3758,14 @@
        {
         "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -3875,14 +3875,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3893,6 +3885,14 @@
        {
         "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3931,14 +3931,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -3949,6 +3941,14 @@
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -3987,14 +3987,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4005,6 +3997,14 @@
        {
         "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -4141,14 +4141,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4159,6 +4151,14 @@
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -4197,14 +4197,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4215,6 +4207,14 @@
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -4253,14 +4253,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4271,6 +4263,14 @@
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -4426,14 +4426,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4444,6 +4436,14 @@
        {
         "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      },
@@ -4482,14 +4482,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4500,6 +4492,14 @@
        {
         "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -4587,14 +4587,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4605,6 +4597,14 @@
        {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
@@ -4680,14 +4680,6 @@
         "titel": "Flare Max 2"
        },
        {
-        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_4.jpg",
-        "titel": "Close-Focus · offene Blende"
-       },
-       {
-        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_5.jpg",
-        "titel": "Close-Focus · Blende 4"
-       },
-       {
         "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_6.jpg",
         "titel": "Fokus Chart",
         "mitte": [
@@ -4698,6 +4690,14 @@
        {
         "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_7.jpg",
         "titel": "Fokus 1 m"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_4.jpg",
+        "titel": "Close-Focus · offene Blende"
+       },
+       {
+        "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_5.jpg",
+        "titel": "Close-Focus · Blende 4"
        }
       ]
      }
