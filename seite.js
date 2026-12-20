@@ -71,7 +71,7 @@ function zeichneBild() {
   $('bild').alt = `${s.marke} ${s.serie} ${l.brennweite}, ${u('moment')}: ${mt(m, l)}`;
   $('momente').replaceChildren(...l.momente.map((x, i) =>
     el('button', { class: 'moment', role: 'tab', 'aria-selected': String(i === z.m), onclick: () => { z.m = i; zeichneBild(); hashSetzen(); } },
-      el('img', { src: x.bild, alt: '', loading: 'lazy' }), el('span', {}, mt(x, l)))));
+      el('img', { src: x.bild, alt: '', loading: 'lazy' }), el('span', { title: mt(x, l) }, mt(x, l).split(' · ')[0]))));   // Symmetrie-Regel: Kachel zeigt nur den Kurznamen
   // nächsten Moment vorladen
   new Image().src = l.momente[(z.m + 1) % l.momente.length].bild;
 }
@@ -297,7 +297,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=930dbb68').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=7bb5302b').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
