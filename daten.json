@@ -23,9 +23,7 @@
        "stufe": "sehr gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6391,
-       "mired": 156.5
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -84,9 +82,7 @@
        "stufe": "sehr gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6332,
-       "mired": 157.9
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -291,9 +287,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6155,
-       "mired": 162.5
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "gering"
@@ -355,9 +349,7 @@
        "stufe": "sehr gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6248,
-       "mired": 160.1
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "gering"
@@ -421,11 +413,6 @@
       "vimeo": "https://vimeo.com/1256595149/c124baf56a",
       "breathing": {
        "stufe": "keines"
-      },
-      "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6241,
-       "mired": 160.2
       },
       "verzeichnung": [
        "gering"
@@ -660,9 +647,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6426,
-       "mired": 155.6
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel"
@@ -728,9 +713,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 7124,
-       "mired": 140.4
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel"
@@ -792,9 +775,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 6949,
-       "mired": 143.9
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel"
@@ -975,9 +956,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6682,
-       "mired": 149.7
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -1036,9 +1015,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6523,
-       "mired": 153.3
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -1101,9 +1078,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6530,
-       "mired": 153.1
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -1166,9 +1141,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6164,
-       "mired": 162.2
+       "stufe": "warm"
       },
       "momente": [
        {
@@ -1317,9 +1290,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6640,
-       "mired": 150.6
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel"
@@ -1385,9 +1356,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6594,
-       "mired": 151.6
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel"
@@ -1453,9 +1422,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 6903,
-       "mired": 144.9
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel"
@@ -1622,9 +1589,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "warm",
-       "kelvin": 5974,
-       "mired": 167.4
+       "stufe": "warm"
       },
       "momente": [
        {
@@ -1683,9 +1648,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6229,
-       "mired": 160.5
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -1748,9 +1711,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6269,
-       "mired": 159.5
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -1887,9 +1848,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 7042,
-       "mired": 142.0
+       "stufe": "kühl"
       },
       "momente": [
        {
@@ -1952,9 +1911,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 6913,
-       "mired": 144.7
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2017,9 +1974,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 6860,
-       "mired": 145.8
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2127,11 +2082,6 @@
       "breathing": {
        "stufe": "sehr stark"
       },
-      "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6603,
-       "mired": 151.5
-      },
       "momente": [
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_1.jpg",
@@ -2191,11 +2141,6 @@
       "vimeo": "https://vimeo.com/1256595572/82645851c5",
       "breathing": {
        "stufe": "sehr stark"
-      },
-      "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6604,
-       "mired": 151.4
       },
       "momente": [
        {
@@ -2385,9 +2330,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 6877,
-       "mired": 145.4
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2446,9 +2389,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 7003,
-       "mired": 142.8
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2507,9 +2448,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "kühl",
-       "kelvin": 7262,
-       "mired": 137.7
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2658,9 +2597,7 @@
        "stufe": "sehr gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6337,
-       "mired": 157.8
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2723,9 +2660,7 @@
        "stufe": "sehr gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6429,
-       "mired": 155.5
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2784,9 +2719,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6429,
-       "mired": 155.5
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2885,9 +2818,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6203,
-       "mired": 161.2
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "vorhanden"
@@ -2953,9 +2884,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6260,
-       "mired": 159.8
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -3016,11 +2945,6 @@
       "vimeo": "https://vimeo.com/1256596048/5a4042dc6b",
       "breathing": {
        "stufe": "gering"
-      },
-      "farbe": {
-       "stufe": "warm",
-       "kelvin": 6091,
-       "mired": 164.2
       },
       "momente": [
        {
@@ -3122,9 +3046,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "warm",
-       "kelvin": 5975,
-       "mired": 167.4
+       "stufe": "warm"
       },
       "verzeichnung": [
        "gering"
@@ -3186,9 +3108,7 @@
        "stufe": "sehr gering"
       },
       "farbe": {
-       "stufe": "warm",
-       "kelvin": 6138,
-       "mired": 162.9
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "gering"
@@ -3254,9 +3174,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "warm",
-       "kelvin": 6144,
-       "mired": 162.8
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "gering"
@@ -3410,9 +3328,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6152,
-       "mired": 162.5
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -3475,9 +3391,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6244,
-       "mired": 160.2
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -3536,9 +3450,7 @@
        "stufe": "sehr gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6401,
-       "mired": 156.2
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -3691,9 +3603,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6498,
-       "mired": 153.9
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel",
@@ -3756,9 +3666,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6499,
-       "mired": 153.9
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel",
@@ -3825,9 +3733,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6410,
-       "mired": 156.0
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel",
@@ -3955,9 +3861,7 @@
        "stufe": "sehr stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6196,
-       "mired": 161.4
+       "stufe": "kühl"
       },
       "momente": [
        {
@@ -4020,9 +3924,7 @@
        "stufe": "sehr stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6379,
-       "mired": 156.8
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -4085,9 +3987,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6505,
-       "mired": 153.7
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel"
@@ -4224,9 +4124,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6725,
-       "mired": 148.7
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Pincushion",
@@ -4293,9 +4191,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6268,
-       "mired": 159.5
+       "stufe": "warm"
       },
       "verzeichnung": [
        "Pincushion",
@@ -4360,11 +4256,6 @@
       "vimeo": "https://vimeo.com/1256596542/18ee17b44b",
       "breathing": {
        "stufe": "sehr stark"
-      },
-      "farbe": {
-       "stufe": "kühl",
-       "kelvin": 6893,
-       "mired": 145.1
       },
       "momente": [
        {
@@ -4525,9 +4416,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6266,
-       "mired": 159.6
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -4590,9 +4479,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6477,
-       "mired": 154.4
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -4655,9 +4542,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "warm",
-       "kelvin": 5953,
-       "mired": 168.0
+       "stufe": "warm"
       },
       "momente": [
        {
@@ -4837,9 +4722,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6689,
-       "mired": 149.5
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -4900,11 +4783,6 @@
       "vimeo": "https://vimeo.com/1256596723/d999963726",
       "breathing": {
        "stufe": "sehr stark"
-      },
-      "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6594,
-       "mired": 151.7
       },
       "momente": [
        {
@@ -5015,11 +4893,6 @@
       "breathing": {
        "stufe": "stark"
       },
-      "farbe": {
-       "stufe": "kühl",
-       "kelvin": 6932,
-       "mired": 144.3
-      },
       "momente": [
        {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_1.jpg",
@@ -5118,9 +4991,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
-       "kelvin": 6499,
-       "mired": 153.9
+       "stufe": "neutral"
       },
       "verzeichnung": [
        "Barrel",
