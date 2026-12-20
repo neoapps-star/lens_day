@@ -83,7 +83,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .karte__video:hover { background: color-mix(in srgb, var(--marke-teal) 12%, transparent); }
 .karte__video[hidden] { display: none; }
 .karte__werte span, .karte__fakten dt { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
-.karte__werte b { display: block; margin-top: 4px; font-size: clamp(16px, 4.6vw, 21px); font-weight: 600; overflow-wrap: anywhere; }   /* A001C003 passt auch bei 375 px */
+.karte__werte b { display: block; margin-top: 4px; font-size: var(--wert-fs, clamp(16px, 4.6vw, 21px)); font-weight: 600; white-space: nowrap; }   /* einzeilig, seite.js werteEinpassen */
 
 .karte__linsen { border-top: 1px solid var(--ui-line); }
 .linse { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 44px; padding: 8px 16px;

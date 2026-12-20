@@ -295,6 +295,9 @@
        "kelvin": 6155,
        "mired": 162.5
       },
+      "verzeichnung": [
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_1.jpg",
@@ -356,6 +359,9 @@
        "kelvin": 6248,
        "mired": 160.1
       },
+      "verzeichnung": [
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_1.jpg",
@@ -417,6 +423,9 @@
        "kelvin": 6241,
        "mired": 160.2
       },
+      "verzeichnung": [
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_1.jpg",
@@ -651,6 +660,9 @@
        "kelvin": 6426,
        "mired": 155.6
       },
+      "verzeichnung": [
+       "Barrel"
+      ],
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_1.jpg",
@@ -712,6 +724,9 @@
        "kelvin": 7124,
        "mired": 140.4
       },
+      "verzeichnung": [
+       "Barrel"
+      ],
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_1.jpg",
@@ -773,6 +788,9 @@
        "kelvin": 6949,
        "mired": 143.9
       },
+      "verzeichnung": [
+       "Barrel"
+      ],
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_1.jpg",
@@ -1283,6 +1301,9 @@
        "kelvin": 6640,
        "mired": 150.6
       },
+      "verzeichnung": [
+       "Barrel"
+      ],
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_33mm_T1.8_1.jpg",
@@ -1344,6 +1365,9 @@
        "kelvin": 6594,
        "mired": 151.6
       },
+      "verzeichnung": [
+       "Barrel"
+      ],
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_45mm_T2.0_1.jpg",
@@ -1405,6 +1429,9 @@
        "kelvin": 6903,
        "mired": 144.9
       },
+      "verzeichnung": [
+       "Barrel"
+      ],
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_65mm_T2.0_1.jpg",
@@ -2810,6 +2837,9 @@
        "kelvin": 6203,
        "mired": 161.2
       },
+      "verzeichnung": [
+       "vorhanden"
+      ],
       "momente": [
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_1.jpg",
@@ -3032,6 +3062,9 @@
        "kelvin": 5975,
        "mired": 167.4
       },
+      "verzeichnung": [
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_1.jpg",
@@ -3093,6 +3126,9 @@
        "kelvin": 6138,
        "mired": 162.9
       },
+      "verzeichnung": [
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_1.jpg",
@@ -3154,6 +3190,9 @@
        "kelvin": 6144,
        "mired": 162.8
       },
+      "verzeichnung": [
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_1.jpg",
@@ -3580,6 +3619,10 @@
        "kelvin": 6498,
        "mired": 153.9
       },
+      "verzeichnung": [
+       "Barrel",
+       "mittel"
+      ],
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_1.jpg",
@@ -3641,6 +3684,10 @@
        "kelvin": 6499,
        "mired": 153.9
       },
+      "verzeichnung": [
+       "Barrel",
+       "mittel"
+      ],
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_1.jpg",
@@ -3702,6 +3749,10 @@
        "kelvin": 6410,
        "mired": 156.0
       },
+      "verzeichnung": [
+       "Barrel",
+       "mittel"
+      ],
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_50mm_T1.6_1.jpg",
@@ -3946,6 +3997,9 @@
        "kelvin": 6505,
        "mired": 153.7
       },
+      "verzeichnung": [
+       "Barrel"
+      ],
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_1.jpg",
@@ -4078,6 +4132,10 @@
        "kelvin": 6725,
        "mired": 148.7
       },
+      "verzeichnung": [
+       "Pincushion",
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_1.jpg",
@@ -4139,6 +4197,10 @@
        "kelvin": 6268,
        "mired": 159.5
       },
+      "verzeichnung": [
+       "Pincushion",
+       "gering"
+      ],
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_1.jpg",
@@ -4928,6 +4990,10 @@
        "kelvin": 6499,
        "mired": 153.9
       },
+      "verzeichnung": [
+       "Barrel",
+       "mittel"
+      ],
       "momente": [
        {
         "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_1.jpg",
