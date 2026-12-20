@@ -414,6 +414,9 @@
       "breathing": {
        "stufe": "keines"
       },
+      "farbe": {
+       "stufe": "neutral"
+      },
       "verzeichnung": [
        "gering"
       ],
@@ -2082,6 +2085,9 @@
       "breathing": {
        "stufe": "sehr stark"
       },
+      "farbe": {
+       "stufe": "neutral"
+      },
       "momente": [
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_1.jpg",
@@ -2141,6 +2147,9 @@
       "vimeo": "https://vimeo.com/1256595572/82645851c5",
       "breathing": {
        "stufe": "sehr stark"
+      },
+      "farbe": {
+       "stufe": "neutral"
       },
       "momente": [
        {
@@ -2945,6 +2954,9 @@
       "vimeo": "https://vimeo.com/1256596048/5a4042dc6b",
       "breathing": {
        "stufe": "gering"
+      },
+      "farbe": {
+       "stufe": "warm"
       },
       "momente": [
        {
@@ -4257,6 +4269,9 @@
       "breathing": {
        "stufe": "sehr stark"
       },
+      "farbe": {
+       "stufe": "kühl"
+      },
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_1.jpg",
@@ -4784,6 +4799,9 @@
       "breathing": {
        "stufe": "sehr stark"
       },
+      "farbe": {
+       "stufe": "neutral"
+      },
       "momente": [
        {
         "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_1.jpg",
@@ -4892,6 +4910,9 @@
       "vimeo": "https://vimeo.com/1256596735/504424a119",
       "breathing": {
        "stufe": "stark"
+      },
+      "farbe": {
+       "stufe": "kühl"
       },
       "momente": [
        {
