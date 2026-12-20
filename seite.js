@@ -197,13 +197,14 @@ let L = [], v = { a: 0, b: 0, m: 2, z: 1, d: [0, 0] };   // d: gemeinsame Versch
 function vergleichVorbereiten() {
   L = D.flatMap((h) => h.serien.flatMap((s) => s.linsen.map((l) => ({ h, s, l }))));
   if (!v.b) v.b = Math.max(0, L.findIndex((x) => x.h !== L[0].h)); // rechts standardmäßig ein anderer Hersteller; beim Sprachwechsel bleibt die Wahl
-  const opt = (h, s, sel) => s.linsen.map((l) => { const i = L.findIndex((x) => x.l === l); const o = el('option', { value: i }, `${name(h, s)} ${l.brennweite} ${l.blende}${s.stauchung ? ` · ${t(s.stauchung)}` : ''}`); o.selected = i === sel; return o; });
+  // Holger 20.12.: in jeder Gruppe nach Brennweite (Zero Optics mischt Canon/Mamiya/Minolta)
+  const opt = (h, ss, sel) => ss.flatMap((s) => s.linsen.map((l) => [s, l])).sort((p, q) => parseFloat(p[1].brennweite) - parseFloat(q[1].brennweite)).map(([s, l]) => { const i = L.findIndex((x) => x.l === l); const o = el('option', { value: i }, `${name(h, s)} ${l.brennweite} ${l.blende}${s.stauchung ? ` · ${t(s.stauchung)}` : ''}`); o.selected = i === sel; return o; });
   // Holger 18.12.: Rehousings (Marke ≠ Hersteller, z. B. Zero Optics) in einer Gruppe unter dem Hersteller
   const gruppen = (sel, bauart) => D.flatMap((h) => { const ss = h.serien.filter((s) => s.bauart === bauart); return !ss.length ? [] : ss.some((s) => s.marke !== h.name)
-    ? [el('optgroup', { label: h.name }, ...ss.flatMap((s) => opt(h, s, sel)))]
-    : ss.map((s) => el('optgroup', { label: name(h, s) }, ...opt(h, s, sel))); });
+    ? [el('optgroup', { label: h.name }, ...opt(h, ss, sel))]
+    : ss.map((s) => el('optgroup', { label: name(h, s) }, ...opt(h, [s], sel))); });
   // Holger 18.12.: Liste in Sphärisch / Anamorphotisch geteilt; optgroups lassen sich nicht schachteln -> Kopfzeile als gesperrte Option
-  const optionen = (sel) => ['Sphärisch', 'Anamorphotisch'].flatMap((b) => [el('option', { disabled: '' }, `── ${t(b).toUpperCase()} ──`), ...gruppen(sel, b)]);
+  const optionen = (sel) => ['Sphärisch', 'Anamorphotisch'].flatMap((b) => [el('option', { disabled: '' }, `— ${t(b)} —`), ...gruppen(sel, b)]);
   $('v-wahl-a').replaceChildren(...optionen(v.a));
   $('v-wahl-b').replaceChildren(...optionen(v.b));
   $('v-wahl-a').onchange = (e) => { v.a = +e.target.value; zeichneVergleich(); };
@@ -290,7 +291,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=ff0bb764').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=2c2fa43f').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
