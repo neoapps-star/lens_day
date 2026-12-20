@@ -22,6 +22,11 @@
       "breathing": {
        "stufe": "sehr gering"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6391,
+       "mired": 156.5
+      },
       "momente": [
        {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_1.jpg",
@@ -77,6 +82,11 @@
       "vimeo": "https://vimeo.com/1256594990/c0d6ee09f1",
       "breathing": {
        "stufe": "sehr gering"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6332,
+       "mired": 157.9
       },
       "momente": [
        {
@@ -280,6 +290,11 @@
       "breathing": {
        "stufe": "gering"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6155,
+       "mired": 162.5
+      },
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_1.jpg",
@@ -336,6 +351,11 @@
       "breathing": {
        "stufe": "sehr gering"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6248,
+       "mired": 160.1
+      },
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_1.jpg",
@@ -391,6 +411,11 @@
       "vimeo": "https://vimeo.com/1256595149/c124baf56a",
       "breathing": {
        "stufe": "keines"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6241,
+       "mired": 160.2
       },
       "momente": [
        {
@@ -621,6 +646,11 @@
       "breathing": {
        "stufe": "stark"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6426,
+       "mired": 155.6
+      },
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_1.jpg",
@@ -677,6 +707,11 @@
       "breathing": {
        "stufe": "gering"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 7124,
+       "mired": 140.4
+      },
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_1.jpg",
@@ -732,6 +767,11 @@
       "vimeo": "https://vimeo.com/1256595190/736fb71844",
       "breathing": {
        "stufe": "mittel"
+      },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6949,
+       "mired": 143.9
       },
       "momente": [
        {
@@ -904,6 +944,11 @@
       "breathing": {
        "stufe": "keines"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6682,
+       "mired": 149.7
+      },
       "momente": [
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_1.jpg",
@@ -959,6 +1004,11 @@
       "vimeo": "https://vimeo.com/1256595294/7004d69591",
       "breathing": {
        "stufe": "mittel"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6523,
+       "mired": 153.3
       },
       "momente": [
        {
@@ -1016,6 +1066,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6530,
+       "mired": 153.1
+      },
       "momente": [
        {
         "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_1.jpg",
@@ -1071,6 +1126,11 @@
       "vimeo": "https://vimeo.com/1256595336/f1298dc0f6",
       "breathing": {
        "stufe": "stark"
+      },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6164,
+       "mired": 162.2
       },
       "momente": [
        {
@@ -1218,6 +1278,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6640,
+       "mired": 150.6
+      },
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_33mm_T1.8_1.jpg",
@@ -1274,6 +1339,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6594,
+       "mired": 151.6
+      },
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_45mm_T2.0_1.jpg",
@@ -1329,6 +1399,11 @@
       "vimeo": "https://vimeo.com/1256595462/0ddbca0e8e",
       "breathing": {
        "stufe": "mittel"
+      },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6903,
+       "mired": 144.9
       },
       "momente": [
        {
@@ -1491,6 +1566,11 @@
       "breathing": {
        "stufe": "gering"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 5974,
+       "mired": 167.4
+      },
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_1.jpg",
@@ -1547,6 +1627,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6229,
+       "mired": 160.5
+      },
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_1.jpg",
@@ -1602,6 +1687,11 @@
       "vimeo": "https://vimeo.com/1256595702/64feb268c3",
       "breathing": {
        "stufe": "mittel"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6269,
+       "mired": 159.5
       },
       "momente": [
        {
@@ -1737,6 +1827,11 @@
       "breathing": {
        "stufe": "keines"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 7042,
+       "mired": 142.0
+      },
       "momente": [
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_1.jpg",
@@ -1793,6 +1888,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6913,
+       "mired": 144.7
+      },
       "momente": [
        {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_1.jpg",
@@ -1848,6 +1948,11 @@
       "vimeo": "https://vimeo.com/1256595549/4b22c94851",
       "breathing": {
        "stufe": "mittel"
+      },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6860,
+       "mired": 145.8
       },
       "momente": [
        {
@@ -1959,6 +2064,11 @@
       "breathing": {
        "stufe": "sehr stark"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6603,
+       "mired": 151.5
+      },
       "momente": [
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_1.jpg",
@@ -2014,6 +2124,11 @@
       "vimeo": "https://vimeo.com/1256595572/82645851c5",
       "breathing": {
        "stufe": "sehr stark"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6604,
+       "mired": 151.4
       },
       "momente": [
        {
@@ -2198,6 +2313,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6877,
+       "mired": 145.4
+      },
       "momente": [
        {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_1.jpg",
@@ -2254,6 +2374,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 7003,
+       "mired": 142.8
+      },
       "momente": [
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_1.jpg",
@@ -2309,6 +2434,11 @@
       "vimeo": "https://vimeo.com/1256595788/27355c9327",
       "breathing": {
        "stufe": "mittel"
+      },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 7262,
+       "mired": 137.7
       },
       "momente": [
        {
@@ -2452,6 +2582,11 @@
       "breathing": {
        "stufe": "sehr gering"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6337,
+       "mired": 157.8
+      },
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_1.jpg",
@@ -2508,6 +2643,11 @@
       "breathing": {
        "stufe": "sehr gering"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6429,
+       "mired": 155.5
+      },
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_1.jpg",
@@ -2563,6 +2703,11 @@
       "vimeo": "https://vimeo.com/1256595944/6662f2cd89",
       "breathing": {
        "stufe": "gering"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6429,
+       "mired": 155.5
       },
       "momente": [
        {
@@ -2660,6 +2805,11 @@
       "breathing": {
        "stufe": "keines"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6203,
+       "mired": 161.2
+      },
       "momente": [
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_1.jpg",
@@ -2716,6 +2866,11 @@
       "breathing": {
        "stufe": "gering"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6260,
+       "mired": 159.8
+      },
       "momente": [
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_1.jpg",
@@ -2771,6 +2926,11 @@
       "vimeo": "https://vimeo.com/1256596048/5a4042dc6b",
       "breathing": {
        "stufe": "gering"
+      },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6091,
+       "mired": 164.2
       },
       "momente": [
        {
@@ -2867,6 +3027,11 @@
       "breathing": {
        "stufe": "gering"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 5975,
+       "mired": 167.4
+      },
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_1.jpg",
@@ -2923,6 +3088,11 @@
       "breathing": {
        "stufe": "sehr gering"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6138,
+       "mired": 162.9
+      },
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_1.jpg",
@@ -2978,6 +3148,11 @@
       "vimeo": "https://vimeo.com/1256596106/7d20aef6e2",
       "breathing": {
        "stufe": "gering"
+      },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6144,
+       "mired": 162.8
       },
       "momente": [
        {
@@ -3123,6 +3298,11 @@
       "breathing": {
        "stufe": "keines"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6152,
+       "mired": 162.5
+      },
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_1.jpg",
@@ -3179,6 +3359,11 @@
       "breathing": {
        "stufe": "keines"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6244,
+       "mired": 160.2
+      },
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_1.jpg",
@@ -3234,6 +3419,11 @@
       "vimeo": "https://vimeo.com/1256596222/70a3ac6285",
       "breathing": {
        "stufe": "sehr gering"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6401,
+       "mired": 156.2
       },
       "momente": [
        {
@@ -3385,6 +3575,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6498,
+       "mired": 153.9
+      },
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_1.jpg",
@@ -3441,6 +3636,11 @@
       "breathing": {
        "stufe": "gering"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6499,
+       "mired": 153.9
+      },
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_1.jpg",
@@ -3496,6 +3696,11 @@
       "vimeo": "https://vimeo.com/1256596361/9f8df13835",
       "breathing": {
        "stufe": "stark"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6410,
+       "mired": 156.0
       },
       "momente": [
        {
@@ -3614,6 +3819,11 @@
       "breathing": {
        "stufe": "sehr stark"
       },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 6196,
+       "mired": 161.4
+      },
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_1.jpg",
@@ -3670,6 +3880,11 @@
       "breathing": {
        "stufe": "sehr stark"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6379,
+       "mired": 156.8
+      },
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_1.jpg",
@@ -3725,6 +3940,11 @@
       "vimeo": "https://vimeo.com/1256596428/174a7faafa",
       "breathing": {
        "stufe": "stark"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6505,
+       "mired": 153.7
       },
       "momente": [
        {
@@ -3853,6 +4073,11 @@
       "breathing": {
        "stufe": "stark"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6725,
+       "mired": 148.7
+      },
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_1.jpg",
@@ -3909,6 +4134,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6268,
+       "mired": 159.5
+      },
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_1.jpg",
@@ -3964,6 +4194,11 @@
       "vimeo": "https://vimeo.com/1256596542/18ee17b44b",
       "breathing": {
        "stufe": "sehr stark"
+      },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6893,
+       "mired": 145.1
       },
       "momente": [
        {
@@ -4119,6 +4354,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6266,
+       "mired": 159.6
+      },
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_1.jpg",
@@ -4175,6 +4415,11 @@
       "breathing": {
        "stufe": "mittel"
       },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6477,
+       "mired": 154.4
+      },
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_1.jpg",
@@ -4230,6 +4475,11 @@
       "vimeo": "https://vimeo.com/1256596663/99140652d2",
       "breathing": {
        "stufe": "mittel"
+      },
+      "farbe": {
+       "stufe": "warm",
+       "kelvin": 5953,
+       "mired": 168.0
       },
       "momente": [
        {
@@ -4404,6 +4654,11 @@
       "breathing": {
        "stufe": "gering"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6689,
+       "mired": 149.5
+      },
       "momente": [
        {
         "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_1.jpg",
@@ -4459,6 +4714,11 @@
       "vimeo": "https://vimeo.com/1256596723/d999963726",
       "breathing": {
        "stufe": "sehr stark"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6594,
+       "mired": 151.7
       },
       "momente": [
        {
@@ -4565,6 +4825,11 @@
       "breathing": {
        "stufe": "stark"
       },
+      "farbe": {
+       "stufe": "kühl",
+       "kelvin": 6932,
+       "mired": 144.3
+      },
       "momente": [
        {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_1.jpg",
@@ -4657,6 +4922,11 @@
       "vimeo": "https://vimeo.com/1256596758/ca39f6ef91",
       "breathing": {
        "stufe": "stark"
+      },
+      "farbe": {
+       "stufe": "neutral",
+       "kelvin": 6499,
+       "mired": 153.9
       },
       "momente": [
        {
