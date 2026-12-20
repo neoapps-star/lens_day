@@ -81,7 +81,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .karte__werte--mess > div { padding: 0 8px; }   /* „Farbtemperatur“ stößt mobil sonst an die Linie */
 .karte__werte--mess > div[hidden] { display: none; }
 .karte__werte--mess > div[hidden] + div { border-left: 0; }
-#w-farbe { cursor: help; }
 .karte__werte > div + div { border-left: 1px solid color-mix(in srgb, var(--marke-text) 60%, transparent); }
 .karte__werte span, .karte__fakten dt { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
 .karte__werte b { display: block; margin-top: 4px; font-size: clamp(16px, 4.6vw, 21px); font-weight: 600; overflow-wrap: anywhere; }   /* A001C003 passt auch bei 375 px */
@@ -199,3 +198,6 @@ video { max-width: 100%; }
 .zieht, .zieht input { cursor: grabbing !important; }
 .zieht img { transition: none !important; }
 .sucher__bild img, .vergleich__bild img { -webkit-user-drag: none; user-select: none; }
+/* Holger 20.12.: EN-Labels einzeilig („FOCAL LENGTH“, „COLOUR TEMPERATURE“), auch mobil */
+:lang(en) .karte__werte span { white-space: nowrap; letter-spacing: .08em; }
+@media (max-width: 760px) { :lang(en) .karte__werte span { font-size: 12px; letter-spacing: .04em; } }

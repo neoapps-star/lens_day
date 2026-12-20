@@ -134,7 +134,6 @@ function zeichneKarte() {
   $('w-mess').style.gridTemplateColumns = b && f ? '' : '1fr';
   $('w-breathing').textContent = b ? t(b.stufe) : '';   // Holger 19.12.: nur Stufe, keine Zahl
   $('w-farbe').textContent = f ? t(f.stufe) : '';
-  $('w-farbe').title = f ? `${f.kelvin} K · ${f.mired} Mired` : '';   // Kelvin/Mired nur als Tooltip
 
   const knopf = (se, si, li, lj, zusatz) => el('button', {
     class: 'linse', 'aria-current': String(si === z.s && lj === z.l),
@@ -298,7 +297,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=01e91fde').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=930dbb68').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
