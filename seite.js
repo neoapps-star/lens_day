@@ -105,13 +105,19 @@ function zeichneKarte() {
   $('w-breathing').hidden = !b;
   if (b) $('w-breathing').textContent = `Focus Breathing: ${t(b.stufe)}`; // Holger 19.12.: nur Stufe, keine Zahl
 
+  const knopf = (se, si, li, lj, zusatz) => el('button', {
+    class: 'linse', 'aria-current': String(si === z.s && lj === z.l),
+    onclick: () => { z.s = si; z.l = lj; zeichneBild(); zeichneKarte(); hashSetzen(); },
+  }, el('span', {}, li.brennweite), el('small', {}, li.blende + zusatz));
   const reihen = [];
-  h.serien.forEach((se, si) => {
+  if (h.serien.some((se) => se.marke !== h.name)) {
+    // Holger 20.12.: Rehousings (z. B. Zero Optics) eine Liste nach Brennweite, Donor Lens nur als Zusatz
+    h.serien.flatMap((se, si) => se.linsen.map((li, lj) => ({ se, si, li, lj })))
+      .sort((a, b) => parseFloat(a.li.brennweite) - parseFloat(b.li.brennweite))
+      .forEach((x) => reihen.push(knopf(x.se, x.si, x.li, x.lj, ` · ${x.se.marke}`)));
+  } else h.serien.forEach((se, si) => {
     reihen.push(el('div', { class: 'linse__gruppe' }, `${se.marke} ${se.serie}`));
-    se.linsen.forEach((li, lj) => reihen.push(el('button', {
-      class: 'linse', 'aria-current': String(si === z.s && lj === z.l),
-      onclick: () => { z.s = si; z.l = lj; zeichneBild(); zeichneKarte(); hashSetzen(); },
-    }, el('span', {}, li.brennweite), el('small', {}, li.blende))));
+    se.linsen.forEach((li, lj) => reihen.push(knopf(se, si, li, lj, '')));
   });
   $('linsen').replaceChildren(...reihen);
 
@@ -208,7 +214,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=ec8c7678').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
