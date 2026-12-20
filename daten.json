@@ -291,7 +291,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "warm",
        "kelvin": 6155,
        "mired": 162.5
       },
@@ -963,7 +963,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "kühl",
        "kelvin": 6682,
        "mired": 149.7
       },
@@ -1146,7 +1146,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "warm",
        "kelvin": 6164,
        "mired": 162.2
       },
@@ -1655,7 +1655,7 @@
        "stufe": "mittel"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "warm",
        "kelvin": 6229,
        "mired": 160.5
       },
@@ -2833,7 +2833,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "warm",
        "kelvin": 6203,
        "mired": 161.2
       },
@@ -3338,7 +3338,7 @@
        "stufe": "keines"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "warm",
        "kelvin": 6152,
        "mired": 162.5
       },
@@ -3871,7 +3871,7 @@
        "stufe": "sehr stark"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "warm",
        "kelvin": 6196,
        "mired": 161.4
       },
@@ -4128,7 +4128,7 @@
        "stufe": "stark"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "kühl",
        "kelvin": 6725,
        "mired": 148.7
       },
@@ -4717,7 +4717,7 @@
        "stufe": "gering"
       },
       "farbe": {
-       "stufe": "neutral",
+       "stufe": "kühl",
        "kelvin": 6689,
        "mired": 149.5
       },
