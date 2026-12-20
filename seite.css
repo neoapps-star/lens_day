@@ -71,17 +71,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .karte__kopf { padding: 12px 16px 16px; }
 .karte__titel { margin: 0; padding-bottom: 10px; border-bottom: 1px solid color-mix(in srgb, var(--marke-text) 60%, transparent);
   text-align: center; font-size: 21px; font-weight: 500; text-transform: uppercase; letter-spacing: var(--marke-sperrung); word-spacing: .3em; }
-.karte__werte { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto auto; margin-top: 10px; text-align: center; }
-/* Holger 20.12.: „bringe das auf eine Höhe“ – Subgrid: alle Labels eine Zeile, alle Werte eine Zeile, auch wenn ein Label umbricht */
-.karte__werte > div { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
-.karte__werte > div > span { align-self: end; }
-.karte__werte > div > b { align-self: center; }
-/* Holger 20.12.: zweite Zeile im gleichen Raster, 2 Spalten; Messhinweis auf Holgers Wunsch entfernt */
-.karte__werte--mess { grid-template-columns: repeat(2, 1fr); margin-top: 12px; padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--marke-text) 25%, transparent); }
-.karte__werte--mess > div { padding: 0 8px; }   /* „Farbtemperatur“ stößt mobil sonst an die Linie */
-.karte__werte--mess > div[hidden] { display: none; }
-.karte__werte--mess > div[hidden] + div { border-left: 0; }
-.karte__werte > div + div { border-left: 1px solid color-mix(in srgb, var(--marke-text) 60%, transparent); }
+/* Holger 20.12.: ein Raster für alle Eigenschaften, 2 Spalten am Rechner und Handy, gleiche Zellen, Linien übereinander */
+.karte__werte { display: grid; grid-template-columns: 1fr 1fr; margin-top: 4px; text-align: center; }
+.karte__werte > div { padding: 10px 8px; min-width: 0; }
+.karte__werte > div:nth-child(even) { border-left: 1px solid color-mix(in srgb, var(--marke-text) 60%, transparent); }
+.karte__werte > div:nth-child(n+3) { border-top: 1px solid color-mix(in srgb, var(--marke-text) 25%, transparent); }
+.karte__werte > .breit { grid-column: 1 / -1; }
+/* Holger 20.12.: Video als eigener Knopf statt Rasterfeld */
+.karte__video { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 8px;
+  border: 1px solid var(--marke-teal); color: var(--marke-teal); text-decoration: none; font-weight: 600; white-space: nowrap; }
+.karte__video:hover { background: color-mix(in srgb, var(--marke-teal) 12%, transparent); }
+.karte__video[hidden] { display: none; }
 .karte__werte span, .karte__fakten dt { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
 .karte__werte b { display: block; margin-top: 4px; font-size: clamp(16px, 4.6vw, 21px); font-weight: 600; overflow-wrap: anywhere; }   /* A001C003 passt auch bei 375 px */
 
@@ -161,8 +161,6 @@ video { max-width: 100%; }
 @media (max-width: 760px) { body { font-size: 16px; }
   .moment span, .linse small, .vergleich__schild, .fuss, .karte__text .hinweis, .karte__text h3 small,
   .wahl span, .karte__werte span, .karte__fakten dt, .linse__gruppe, .karte__text h3 { font-size: 14px; } }
-/* Vimeo-Link im Wertefeld in Markenfarbe statt Browser-Lila, eine Zeile, ≥ 44 px */
-.karte__werte a { color: var(--marke-teal); text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
 @media (min-width: 1101px) { .sucher { position: sticky; top: 72px; } }
 @media (max-width: 760px) { .kachel { aspect-ratio: 16 / 5; } }
 .buehne { scroll-margin-top: 80px; }   /* fester Kopf verdeckt sonst den Bildanfang nach dem Sprung */
@@ -199,7 +197,7 @@ video { max-width: 100%; }
 .karte__werte span, .moment span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 :is(:lang(de), :lang(en)) .karte__werte span { letter-spacing: .08em; }
 @media (max-width: 760px) {
-  :is(:lang(de), :lang(en)) .karte__werte span { font-size: 12px; letter-spacing: 0; }   /* „COLOUR TEMPERATURE“ passt sonst nicht in 139 px */
+  :is(:lang(de), :lang(en)) .karte__werte span { font-size: 12px; letter-spacing: 0; }
   .moment span { font-size: 13px; }
 }
 .karte__titel { font-size: 18px; white-space: nowrap; }   /* Symmetrie-Regel: längster Serienname („Cooke Panchro Classic“) passt bei 375–1280 px in eine Zeile */

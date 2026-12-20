@@ -7,7 +7,7 @@
 <!-- Nur Dark (Holger 18.12.): der Artifact-Rahmen setzt data-theme nach seinem Thema, hier zurück auf dark -->
 <script>{const h=document.documentElement,f=()=>{if(h.dataset.theme!=='dark')h.dataset.theme='dark'};f();new MutationObserver(f).observe(h,{attributes:true,attributeFilter:['data-theme']})}</script>
 <title>KLT Lens Day · neoStudio</title>
-<meta name="claude:search" content="Bildvergleich von 54 Kinoobjektiven aus einem Lens Day bei KLT Rental. Man wählt Hersteller und Linse und klickt sich durch fünf Standbilder je Linse: offene Blende, Blende 2.8, Flare und zwei Close-Focus-Bilder. Dunkle Galerie mit großen Bildern und Herstellerkarten.">
+<meta name="claude:search" content="Bildvergleich von 54 Kinoobjektiven aus einem Lens Day bei KLT Rental. Man wählt Hersteller und Linse und klickt sich durch die Standbilder je Linse: offene Blende, T2.8, Flares, Fokus, Close Focus und Fokus ∞. Dunkle Galerie mit großen Bildern und Herstellerkarten.">
 <meta name="description" content="Side-by-side lens comparison.">
 <link rel="icon" href="logo.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -29,7 +29,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://lens-day.vercel.app/zh.html">
 <link rel="stylesheet" href="ui/tokens.css">
 <link rel="stylesheet" href="ui/marke.css">
-<link rel="stylesheet" href="seite.css?v=3749c643">
+<link rel="stylesheet" href="seite.css?v=e3ddf58b">
 <script defer src="/_vercel/insights/script.js"></script><!-- Holger 19.12.: Vercel Web Analytics, ohne Cookies -->
 </head>
 <body>
@@ -62,15 +62,8 @@
     <aside class="karte" id="karte">
       <div class="karte__kopf">
         <h2 class="karte__titel" id="titel" aria-live="polite"></h2>
-        <div class="karte__werte">
-          <div><span data-t="brennweite">焦距</span><b id="w-brennweite"></b></div>
-          <div><span data-t="blende">光圈</span><b id="w-blende"></b></div>
-          <div><span data-t="video">视频</span><b id="w-video"></b></div>
-        </div>
-        <div class="karte__werte karte__werte--mess" id="w-mess" hidden>
-          <div id="z-breathing"><span data-t="breathing">呼吸效应</span><b id="w-breathing"></b></div>
-          <div id="z-farbe"><span data-t="farbe">色温</span><b id="w-farbe"></b></div>
-        </div>
+        <div class="karte__werte" id="werte"></div>
+        <a class="karte__video" id="w-video" target="_blank" rel="noopener" hidden></a>
       </div>
       <div class="karte__linsen" id="linsen" role="group" aria-label="镜头" data-ta="linsen"></div>
       <dl class="karte__fakten" id="fakten"></dl>
@@ -106,6 +99,6 @@
   <span data-t="fuss">KLT Rental Lens Day。每支镜头使用同一场景。</span>
   <a href="rechtliches.html" style="color:inherit">Impressum · Datenschutz</a>
 </footer>
-<script src="seite.js?v=3749c643"></script>
+<script src="seite.js?v=e3ddf58b"></script>
 </body>
 </html>
