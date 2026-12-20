@@ -82,6 +82,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border: 1px solid var(--marke-teal); color: var(--marke-teal); text-decoration: none; font-weight: 600; white-space: nowrap; }
 .karte__video:hover { background: color-mix(in srgb, var(--marke-teal) 12%, transparent); }
 .karte__video[hidden] { display: none; }
+/* Holger 20.12.: eingebettetes Video, Player erst nach Klick (seite.js) */
+.karte__film { position: relative; margin-top: 12px; aspect-ratio: 16 / 9; background: #000; }
+.karte__film[hidden] { display: none; }
+.karte__film > button { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.karte__film img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .7; }
+.karte__film span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: grid; place-items: center;
+  width: 56px; height: 56px; border-radius: 50%; background: var(--marke-teal); color: #000; font-size: 22px; }
+.karte__film > button:hover span { transform: translate(-50%, -50%) scale(1.08); }
+.karte__film iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .karte__werte span, .karte__fakten dt { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
 .karte__werte b { display: block; margin-top: 4px; font-size: var(--wert-fs, clamp(16px, 4.6vw, 21px)); font-weight: 600; white-space: nowrap; }   /* einzeilig, seite.js werteEinpassen */
 
