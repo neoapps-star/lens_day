@@ -76,11 +76,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .karte__werte > div { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
 .karte__werte > div > span { align-self: end; }
 .karte__werte > div > b { align-self: center; }
-.karte__breathing { margin: 12px 0 0; text-align: center; font-size: 14px; color: var(--marke-leise); }
-#w-farbe { margin-top: 6px; }
-.farbchip { display: inline-block; padding: 1px 10px; border-radius: 999px; border: 1px solid currentColor; color: var(--marke-text); cursor: help; }
-.farbchip[data-stufe="kühl"] { color: #8cc4ff; }
-.farbchip[data-stufe="warm"] { color: var(--marke-amber); }
+/* Holger 20.12.: zweite Zeile im gleichen Raster, 2 Spalten; Hinweis klein unter dem Wert */
+.karte__werte--mess { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto auto auto; margin-top: 12px; padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--marke-text) 25%, transparent); }
+.karte__werte--mess > div { grid-row: span 3; padding: 0 8px; }   /* „Farbtemperatur“ stößt mobil sonst an die Linie */
+.karte__werte--mess > div[hidden] { display: none; }
+.karte__werte--mess > div[hidden] + div { border-left: 0; }
+.karte__werte--mess small { font-size: 11px; color: var(--marke-leise); margin-top: 2px; }
+#w-farbe { cursor: help; }
 .karte__werte > div + div { border-left: 1px solid color-mix(in srgb, var(--marke-text) 60%, transparent); }
 .karte__werte span, .karte__fakten dt { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .2em; color: var(--marke-leise); }
 .karte__werte b { display: block; margin-top: 4px; font-size: clamp(16px, 4.6vw, 21px); font-weight: 600; overflow-wrap: anywhere; }   /* A001C003 passt auch bei 375 px */

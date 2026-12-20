@@ -29,7 +29,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://lens-day.vercel.app/zh.html">
 <link rel="stylesheet" href="ui/tokens.css">
 <link rel="stylesheet" href="ui/marke.css">
-<link rel="stylesheet" href="seite.css?v=93122914">
+<link rel="stylesheet" href="seite.css?v=7f8db959">
 <script defer src="/_vercel/insights/script.js"></script><!-- Holger 19.12.: Vercel Web Analytics, ohne Cookies -->
 </head>
 <body>
@@ -67,8 +67,10 @@
           <div><span data-t="blende">Blende</span><b id="w-blende"></b></div>
           <div><span data-t="video">Video</span><b id="w-video"></b></div>
         </div>
-        <p class="karte__breathing" id="w-breathing" hidden></p>
-        <p class="karte__breathing" id="w-farbe" hidden></p>
+        <div class="karte__werte karte__werte--mess" id="w-mess" hidden>
+          <div id="z-breathing"><span data-t="breathing">Focus Breathing</span><b id="w-breathing"></b><small></small></div>
+          <div id="z-farbe"><span data-t="farbe">Farbtemperatur</span><b id="w-farbe"></b><small data-t="farbe_hinweis"></small></div>
+        </div>
       </div>
       <div class="karte__linsen" id="linsen" role="group" aria-label="Linsen" data-ta="linsen"></div>
       <dl class="karte__fakten" id="fakten"></dl>
@@ -104,6 +106,6 @@
   <span data-t="fuss">Lens Day bei KLT Rental. Gleiches Set für jede Linse.</span>
   <a href="rechtliches.html" style="color:inherit">Impressum · Datenschutz</a>
 </footer>
-<script src="seite.js?v=93122914"></script>
+<script src="seite.js?v=7f8db959"></script>
 </body>
 </html>
