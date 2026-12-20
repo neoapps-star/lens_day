@@ -48,7 +48,7 @@ const hashLesen = () => {
   const h = Math.max(0, D.findIndex((x) => x.id === hi));
   const s = Math.max(0, D[h].serien.findIndex((x) => x.id === si));
   const l = Math.max(0, D[h].serien[s].linsen.findIndex((x) => x.id === li));
-  const m = Math.min(4, Math.max(0, (parseInt(mi, 10) || 1) - 1));
+  const m = Math.min(D[h].serien[s].linsen[l].momente.length - 1, Math.max(0, (parseInt(mi, 10) || 1) - 1));   // Holger 20.12.: 9 Momente, nicht 5
   z = { h, s, l, m };
 };
 
@@ -198,7 +198,7 @@ function zeichneVergleich() {
 // iPhone: Kacheln stehen untereinander, ohne Sprung sieht man die gewählte Linse nicht
 const bühneZeigen = () => { const b = document.querySelector('.buehne'); if (b.getBoundingClientRect().top > innerHeight / 2) b.scrollIntoView({ behavior: 'smooth' }); };
 function alles() { zeichneHersteller(); zeichneBild(); zeichneKarte(); hashSetzen(); }
-const schritt = (d) => { z.m = (z.m + d + 5) % 5; zeichneBild(); hashSetzen(); };
+const schritt = (d) => { const n = aktuell().l.momente.length; z.m = (z.m + d + n) % n; zeichneBild(); hashSetzen(); };
 
 $('zurueck').onclick = () => schritt(-1);
 $('vor').onclick = () => schritt(1);
