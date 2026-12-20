@@ -109,7 +109,7 @@ function zoomSetzen() {
   bildSetzen($('bild'), m.bild, zoom); $('bild').style.transform = zoomForm(l, zoom, m, zentrum); zoomKnopf($('zoom'), zoom);
   $('bild').parentElement.toggleAttribute('data-zoom', zoom > 1);
 }
-$('zoom').onclick = () => { zoom = zoom === 4 ? 1 : zoom * 2; zoomSetzen(); };
+$('zoom').onclick = () => { zoom = zoom >= 4 ? 1 : zoom < 2 ? 2 : 4; zoomSetzen(); };
 ziehen($('bild').parentElement, () => {
   if (zoom === 1) return null;
   const { l, m } = aktuell(), [x0, y0] = (zentrum || grundMitte(l, m)).map((g) => begrenzt(g, zoom));
@@ -226,33 +226,38 @@ ziehen($('v-bild'), (e) => {
   const [d0x, d0y] = v.d, g = 1 - 1 / v.z;
   return (dx, dy) => { v.d = [Math.max(-g, Math.min(g, d0x - dx / v.z)), Math.max(-g, Math.min(g, d0y - dy / v.z))]; zeichneVergleich(); };
 });
-// Holger 20.12.: Pinch mit zwei Fingern zoomt stufenlos 1–4×; muss nach ziehen() stehen, damit es dessen Ziehen abschaltet
-const finger = new Map(); let pinch = null;
-const abstand = () => { const [p, q] = [...finger.values()]; return Math.hypot(p.x - q.x, p.y - q.y); };
-$('v-bild').addEventListener('pointerdown', (e) => {
-  if (e.pointerType !== 'touch') return;
-  if (!finger.size) linie0 = $('v-regler').value;   // Regler läuft bei 100 % mit dem Finger mit
-  finger.set(e.pointerId, { x: e.clientX, y: e.clientY });
-  if (finger.size !== 2) return;
-  $('v-bild').onpointermove = null;   // Ziehen des ersten Fingers beenden
-  $('v-bild').classList.add('zieht');
-  pinch = { a0: abstand(), z0: v.z };
-});
-let linie0 = 50;
-$('v-bild').addEventListener('pointermove', (e) => {
-  if (!finger.has(e.pointerId)) return;
-  finger.set(e.pointerId, { x: e.clientX, y: e.clientY });
-  if (!pinch || finger.size !== 2) return;
-  v.z = Math.max(1, Math.min(4, pinch.z0 * abstand() / pinch.a0));
-  const g = 1 - 1 / v.z;
-  v.d = v.z === 1 ? [0, 0] : v.d.map((x) => Math.max(-g, Math.min(g, x)));
-  $('v-regler').value = linie0; $('v-regler').dispatchEvent(new Event('input'));
+// Holger 20.12.: Pinch mit zwei Fingern zoomt stufenlos 1–4×; muss nach ziehen() stehen, damit es dessen Ziehen abschaltet.
+// zoomen(z) setzt den Zoom und zeichnet; fertig() läuft bei jedem Pinch-Schritt und am Ende (Vergleich: Trennlinie zurück)
+function pinchen(fig, holeZ, zoomen, fertig = () => {}) {
+  const finger = new Map(); let pinch = null;
+  const abstand = () => { const [p, q] = [...finger.values()]; return Math.hypot(p.x - q.x, p.y - q.y); };
+  fig.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'touch') return;
+    finger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (finger.size !== 2) return;
+    fig.onpointermove = null;   // Ziehen des ersten Fingers beenden
+    fig.classList.add('zieht');
+    pinch = { a0: abstand(), z0: holeZ() };
+  });
+  fig.addEventListener('pointermove', (e) => {
+    if (!finger.has(e.pointerId)) return;
+    finger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (!pinch || finger.size !== 2) return;
+    zoomen(Math.max(1, Math.min(4, pinch.z0 * abstand() / pinch.a0))); fertig();
+  });
+  for (const typ of ['pointerup', 'pointercancel']) fig.addEventListener(typ, (e) => {
+    finger.delete(e.pointerId);
+    if (pinch && finger.size < 2) { pinch = null; fig.classList.remove('zieht'); fertig(); }
+  });
+}
+pinchen($('bild').parentElement, () => zoom, (z) => { zoom = z; zoomSetzen(); });
+let linie0 = 50;   // Regler läuft bei 100 % mit dem ersten Finger mit: Stand vor dem Pinch merken
+$('v-bild').addEventListener('pointerdown', (e) => { if (e.isPrimary) linie0 = $('v-regler').value; });
+pinchen($('v-bild'), () => v.z, (z) => {
+  v.z = z; const g = 1 - 1 / z;
+  v.d = z === 1 ? [0, 0] : v.d.map((x) => Math.max(-g, Math.min(g, x)));
   zeichneVergleich();
-});
-for (const typ of ['pointerup', 'pointercancel']) $('v-bild').addEventListener(typ, (e) => {
-  finger.delete(e.pointerId);
-  if (pinch && finger.size < 2) { pinch = null; $('v-bild').classList.remove('zieht'); $('v-regler').value = linie0; $('v-regler').dispatchEvent(new Event('input')); }
-});
+}, () => { $('v-regler').value = linie0; $('v-regler').dispatchEvent(new Event('input')); });
 $('v-bild').addEventListener('pointermove', (e) => {
   if (e.buttons) return;
   $('v-bild').style.cursor = v.z > 1 && naheLinie(e) ? 'ew-resize' : '';
@@ -285,7 +290,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=9dc3bd41').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=ff0bb764').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
