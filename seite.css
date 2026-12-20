@@ -199,6 +199,7 @@ video { max-width: 100%; }
 .karte__werte span, .moment span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 :is(:lang(de), :lang(en)) .karte__werte span { letter-spacing: .08em; }
 @media (max-width: 760px) {
-  :is(:lang(de), :lang(en)) .karte__werte span { font-size: 12px; letter-spacing: .04em; }
+  :is(:lang(de), :lang(en)) .karte__werte span { font-size: 12px; letter-spacing: 0; }   /* „COLOUR TEMPERATURE“ passt sonst nicht in 139 px */
   .moment span { font-size: 13px; }
 }
+.karte__titel { font-size: 18px; white-space: nowrap; }   /* Symmetrie-Regel: längster Serienname („Cooke Panchro Classic“) passt bei 375–1280 px in eine Zeile */
