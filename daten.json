@@ -402,6 +402,10 @@
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -703,6 +707,10 @@
        {
         "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -831,6 +839,10 @@
        {
         "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -1068,6 +1080,10 @@
        {
         "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -1129,6 +1145,10 @@
        {
         "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -1344,6 +1364,10 @@
        {
         "bild": "bilder/06_Blazar_Remus_33mm_T1.8_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_33mm_T1.8_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -1408,6 +1432,10 @@
        {
         "bild": "bilder/06_Blazar_Remus_45mm_T2.0_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/06_Blazar_Remus_45mm_T2.0_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -1699,6 +1727,10 @@
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -1899,6 +1931,10 @@
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_35mm_T2.4_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -1960,6 +1996,10 @@
        {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_50mm_T2.4_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -2136,6 +2176,10 @@
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -2197,6 +2241,10 @@
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -2385,6 +2433,10 @@
        {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -2446,6 +2498,10 @@
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -2507,6 +2563,10 @@
        {
         "bild": "bilder/10_Cooke_SP3_50mm_T2.4_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_50mm_T2.4_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -2654,6 +2714,10 @@
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -2880,6 +2944,10 @@
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -2941,6 +3009,10 @@
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -3002,6 +3074,10 @@
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -3105,6 +3181,10 @@
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -3169,6 +3249,10 @@
        {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -3233,6 +3317,10 @@
        {
         "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -3382,6 +3470,10 @@
        {
         "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -3728,6 +3820,10 @@
        {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_35mm_T1.6_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -3793,6 +3889,10 @@
        {
         "bild": "bilder/17_PS-Leica_R_50mm_T1.6_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/17_PS-Leica_R_50mm_T1.6_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -3915,6 +4015,10 @@
        {
         "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -3976,6 +4080,10 @@
        {
         "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -4040,6 +4148,10 @@
        {
         "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -4176,6 +4288,10 @@
        {
         "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -4241,6 +4357,10 @@
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -4302,6 +4422,10 @@
        {
         "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -4461,6 +4585,10 @@
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -4522,6 +4650,10 @@
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -4583,6 +4715,10 @@
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -4761,6 +4897,10 @@
        {
         "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      },
@@ -4822,6 +4962,10 @@
        {
         "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
@@ -4932,6 +5076,10 @@
        {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_5.jpg",
         "titel": "Close-Focus T4"
+       },
+       {
+        "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_10.jpg",
+        "titel": "Fokus ∞"
        }
       ]
      }
