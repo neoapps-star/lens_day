@@ -986,7 +986,7 @@
        },
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_8.jpg",
@@ -1898,7 +1898,7 @@
        },
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_8.jpg",
@@ -2395,6 +2395,10 @@
         "titel": "Offen"
        },
        {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_2.jpg",
+        "titel": "Nicht abgeblendet · wie offene Blende"
+       },
+       {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_8.jpg",
         "titel": "Flare Min"
        },
@@ -2669,7 +2673,7 @@
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_8.jpg",
