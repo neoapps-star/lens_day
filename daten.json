@@ -1604,10 +1604,6 @@
         "titel": "Offen"
        },
        {
-        "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_2.jpg",
-        "titel": "T2.8"
-       },
-       {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_8.jpg",
         "titel": "Flare Min"
        },
@@ -1661,10 +1657,6 @@
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_1.jpg",
         "titel": "Offen"
-       },
-       {
-        "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_2.jpg",
-        "titel": "T2.8"
        },
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_8.jpg",
@@ -3073,10 +3065,6 @@
         "titel": "Offen"
        },
        {
-        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_2.jpg",
-        "titel": "T2.8"
-       },
-       {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_8.jpg",
         "titel": "Flare Min"
        },
@@ -4217,10 +4205,6 @@
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_1.jpg",
         "titel": "Offen"
-       },
-       {
-        "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_2.jpg",
-        "titel": "T2.8"
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_8.jpg",
