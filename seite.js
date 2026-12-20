@@ -76,11 +76,24 @@ function zeichneBild() {
 
 // Holger 18.12.: Zoom 100 → 200 → 400 %, Ausschnitt um das Gesicht, am Bildrand angehalten (kein leerer Rand)
 let zoom = 1;
-const zoomForm = (l, z, m) => {   // Holger 19.12.: Moment mit eigener Mitte (Fokus Chart → Chart) statt Gesicht
-  const [gx, gy] = m?.mitte || l.gesicht || [0.5, 0.5];
-  const mitte = (g) => Math.min(1 - 0.5 / z, Math.max(0.5 / z, g));
-  return z === 1 ? '' : `scale(${z}) translate(${(0.5 - mitte(gx)) * 100}%, ${(0.5 - mitte(gy)) * 100}%)`;
+const begrenzt = (g, z) => Math.min(1 - 0.5 / z, Math.max(0.5 / z, g));
+const grundMitte = (l, m) => m?.mitte || l.gesicht || [0.5, 0.5];   // Holger 19.12.: Moment mit eigener Mitte (Fokus Chart → Chart) statt Gesicht
+const zoomForm = (l, z, m, zen) => {
+  const [gx, gy] = zen || grundMitte(l, m);
+  return z === 1 ? '' : `scale(${z}) translate(${(0.5 - begrenzt(gx, z)) * 100}%, ${(0.5 - begrenzt(gy, z)) * 100}%)`;
 };
+// Holger 20.12.: eingezoomt mit gehaltener Maustaste im Still verschieben (Einzel- und Splitansicht).
+// start() gibt null (nicht gezoomt) oder bewege(dx, dy) zurück; dx/dy = Mausweg als Anteil der Bildbreite/-höhe
+function ziehen(fig, start) {
+  fig.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0 || e.target.closest('button, select, input')) return;   // Trennlinie (input) behält Vorrang
+    const bewege = start(); if (!bewege) return;
+    e.preventDefault(); fig.setPointerCapture(e.pointerId); fig.classList.add('zieht');
+    const { width: w, height: h } = fig.getBoundingClientRect(), sx = e.clientX, sy = e.clientY;
+    fig.onpointermove = (f) => bewege((f.clientX - sx) / w, (f.clientY - sy) / h);
+    fig.onpointerup = fig.onpointercancel = () => { fig.onpointermove = fig.onpointerup = fig.onpointercancel = null; fig.classList.remove('zieht'); };
+  });
+}
 const zoomKnopf = (k, z) => { k.textContent = `${z * 100} %`; k.setAttribute('aria-pressed', String(z > 1)); };
 // Holger 18.12.: Seite lädt 1600 px; erst beim Zoom das UHD-Bild (JPEG 80) nachladen und tauschen, wenn es da ist
 const bildSetzen = (img, bild, z) => {
@@ -89,8 +102,19 @@ const bildSetzen = (img, bild, z) => {
   if (z === 1 || img.getAttribute('src') === u) return;
   const n = new Image(); n.onload = () => { if (img.getAttribute('src') === bild) img.src = u; }; n.src = u;
 };
-function zoomSetzen() { bildSetzen($('bild'), aktuell().m.bild, zoom); $('bild').style.transform = zoomForm(aktuell().l, zoom, aktuell().m); zoomKnopf($('zoom'), zoom); }
+let zentrum = null, zentrumBild = '';   // von Hand verschobene Mitte, gilt nur für dieses Still
+function zoomSetzen() {
+  const { l, m } = aktuell();
+  if (zoom === 1 || zentrumBild !== m.bild) zentrum = null;
+  bildSetzen($('bild'), m.bild, zoom); $('bild').style.transform = zoomForm(l, zoom, m, zentrum); zoomKnopf($('zoom'), zoom);
+  $('bild').parentElement.toggleAttribute('data-zoom', zoom > 1);
+}
 $('zoom').onclick = () => { zoom = zoom === 4 ? 1 : zoom * 2; zoomSetzen(); };
+ziehen($('bild').parentElement, () => {
+  if (zoom === 1) return null;
+  const { l, m } = aktuell(), [x0, y0] = (zentrum || grundMitte(l, m)).map((g) => begrenzt(g, zoom));
+  return (dx, dy) => { zentrum = [begrenzt(x0 - dx / zoom, zoom), begrenzt(y0 - dy / zoom, zoom)]; zentrumBild = m.bild; zoomSetzen(); };
+});
 
 function zeichneKarte() {
   const { h, s, l } = aktuell();
@@ -169,7 +193,7 @@ function besonderheiten(s) {
 
 // Vergleich: zwei beliebige Linsen (auch über Hersteller hinweg) im selben Moment, Trennlinie per Regler
 const name = (h, s) => (h.name === s.marke ? `${s.marke} ${s.serie}` : `${h.name} / ${s.marke}`);
-let L = [], v = { a: 0, b: 0, m: 2, z: 1 };
+let L = [], v = { a: 0, b: 0, m: 2, z: 1, d: [0, 0] };   // d: gemeinsame Verschiebung beider Seiten beim Ziehen
 function vergleichVorbereiten() {
   L = D.flatMap((h) => h.serien.flatMap((s) => s.linsen.map((l) => ({ h, s, l }))));
   if (!v.b) v.b = Math.max(0, L.findIndex((x) => x.h !== L[0].h)); // rechts standardmäßig ein anderer Hersteller; beim Sprachwechsel bleibt die Wahl
@@ -184,21 +208,34 @@ function vergleichVorbereiten() {
   $('v-wahl-b').replaceChildren(...optionen(v.b));
   $('v-wahl-a').onchange = (e) => { v.a = +e.target.value; zeichneVergleich(); };
   $('v-wahl-b').onchange = (e) => { v.b = +e.target.value; zeichneVergleich(); };
-  $('v-zoom').onclick = () => { v.z = v.z === 4 ? 1 : v.z * 2; zeichneVergleich(); }; // Holger 18.12.: Zoom auch im Split, jede Seite um ihr eigenes Gesicht
+  $('v-zoom').onclick = () => { v.z = v.z === 4 ? 1 : v.z * 2; if (v.z === 1) v.d = [0, 0]; zeichneVergleich(); }; // Holger 18.12.: Zoom auch im Split, jede Seite um ihr eigenes Gesicht
   $('v-regler').oninput = (e) => $('v-bild').style.setProperty('--teil', `${e.target.value}%`);
   zeichneVergleich();
 }
+ziehen($('v-bild'), () => {
+  if (v.z === 1) return null;
+  const [d0x, d0y] = v.d, g = 1 - 1 / v.z;
+  return (dx, dy) => { v.d = [Math.max(-g, Math.min(g, d0x - dx / v.z)), Math.max(-g, Math.min(g, d0y - dy / v.z))]; zeichneVergleich(); };
+});
+$('v-bild').addEventListener('pointermove', (e) => {
+  if (e.buttons) return;
+  const r = $('v-bild').getBoundingClientRect(), nah = Math.abs(e.clientX - r.left - r.width * $('v-regler').value / 100) < 24;
+  $('v-regler').style.pointerEvents = v.z > 1 && !nah ? 'none' : '';
+});
 function zeichneVergleich() {
   for (const [seite, i] of [['a', v.a], ['b', v.b]]) {
     const { h, s, l } = L[i], m = l.momente[v.m];
     bildSetzen($(`v-${seite}`), m.bild, v.z);
-    $(`v-${seite}`).style.transform = zoomForm(l, v.z, m);
+    const [gx, gy] = grundMitte(l, m);
+    $(`v-${seite}`).style.transform = zoomForm(l, v.z, m, [gx + v.d[0], gy + v.d[1]]);
     $(`v-schild-${seite}`).textContent = `${name(h, s)} · ${l.brennweite} · ${l.blende}`;
     $(`v-${seite}`).alt =`${u(seite === 'a' ? 'links' : 'rechts')}: ${name(h, s)} ${l.brennweite}, ${t(m.titel)}`;
   }
   zoomKnopf($('v-zoom'), v.z);
+  $('v-bild').toggleAttribute('data-zoom', v.z > 1);
+  if (v.z === 1) $('v-regler').style.pointerEvents = '';
   $('v-momente').replaceChildren(...L[v.a].l.momente.map((x, i) =>
-    el('button', { class: 'chip', 'aria-pressed': String(i === v.m), onclick: () => { v.m = i; zeichneVergleich(); } }, t(x.titel))));
+    el('button', { class: 'chip', 'aria-pressed': String(i === v.m), onclick: () => { v.m = i; v.d = [0, 0]; zeichneVergleich(); } }, t(x.titel))));
 }
 
 // iPhone: Kacheln stehen untereinander, ohne Sprung sieht man die gewählte Linse nicht
@@ -214,7 +251,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=cad7324a').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=aee6462d').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
