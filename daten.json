@@ -365,7 +365,7 @@
        },
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_8.jpg",
@@ -972,7 +972,7 @@
        },
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_8.jpg",
@@ -1605,7 +1605,7 @@
        },
        {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_8.jpg",
@@ -1664,7 +1664,7 @@
        },
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_8.jpg",
@@ -1864,7 +1864,7 @@
        },
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_8.jpg",
@@ -1987,6 +1987,10 @@
        {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_1.jpg",
         "titel": "Offen"
+       },
+       {
+        "bild": "bilder/08_Cooke_AP3_85mm_T2.4_2.jpg",
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_8.jpg",
@@ -2351,6 +2355,10 @@
         "titel": "Offen"
        },
        {
+        "bild": "bilder/10_Cooke_SP3_25mm_T2.4_2.jpg",
+        "titel": "T2.8"
+       },
+       {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_8.jpg",
         "titel": "Flare Min"
        },
@@ -2408,6 +2416,10 @@
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_1.jpg",
         "titel": "Offen"
+       },
+       {
+        "bild": "bilder/10_Cooke_SP3_32mm_T2.4_2.jpg",
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_8.jpg",
@@ -2619,7 +2631,7 @@
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_8.jpg",
@@ -2682,7 +2694,7 @@
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_8.jpg",
@@ -2741,7 +2753,7 @@
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_8.jpg",
@@ -2842,10 +2854,6 @@
         "titel": "Offen"
        },
        {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_2.jpg",
-        "titel": "Offenblende 2.8 · kein Abblenden"
-       },
-       {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_8.jpg",
         "titel": "Flare Min"
        },
@@ -2905,10 +2913,6 @@
         "titel": "Offen"
        },
        {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_2.jpg",
-        "titel": "Offenblende 2.8 · kein Abblenden"
-       },
-       {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_8.jpg",
         "titel": "Flare Min"
        },
@@ -2966,10 +2970,6 @@
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_1.jpg",
         "titel": "Offen"
-       },
-       {
-        "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_2.jpg",
-        "titel": "Offenblende 2.8 · kein Abblenden"
        },
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_8.jpg",
@@ -3071,6 +3071,10 @@
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_1.jpg",
         "titel": "Offen"
+       },
+       {
+        "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_2.jpg",
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_8.jpg",
@@ -3629,10 +3633,6 @@
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_1.jpg",
         "titel": "Offen"
-       },
-       {
-        "bild": "bilder/17_PS-Leica_R_28mm_T2.8_2.jpg",
-        "titel": "Offenblende 2.8 · kein Abblenden"
        },
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_8.jpg",
@@ -4220,7 +4220,7 @@
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_2.jpg",
-        "titel": "Nicht abgeblendet · wie offene Blende"
+        "titel": "T2.8"
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_8.jpg",
