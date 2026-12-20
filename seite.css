@@ -186,6 +186,7 @@ video { max-width: 100%; }
 
 /* Holger 20.12.: eingezoomt mit gehaltener Maustaste verschieben */
 .sucher__bild[data-zoom], .vergleich__bild[data-zoom] { cursor: grab; touch-action: none; }
+.vergleich__bild[data-zoom] input { pointer-events: none; } /* Holger 20.12.: im Zoom zieht ziehen() Bild oder Linie, auch per Finger */
 .zieht, .zieht input { cursor: grabbing !important; }
 .zieht img { transition: none !important; }
 .sucher__bild img, .vergleich__bild img { -webkit-user-drag: none; user-select: none; }

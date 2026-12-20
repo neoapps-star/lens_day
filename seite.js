@@ -87,7 +87,7 @@ const zoomForm = (l, z, m, zen) => {
 function ziehen(fig, start) {
   fig.addEventListener('pointerdown', (e) => {
     if (e.button !== 0 || e.target.closest('button, select, input')) return;   // Trennlinie (input) behält Vorrang
-    const bewege = start(); if (!bewege) return;
+    const bewege = start(e); if (!bewege) return;
     e.preventDefault(); fig.setPointerCapture(e.pointerId); fig.classList.add('zieht');
     const { width: w, height: h } = fig.getBoundingClientRect(), sx = e.clientX, sy = e.clientY;
     fig.onpointermove = (f) => bewege((f.clientX - sx) / w, (f.clientY - sy) / h);
@@ -214,15 +214,21 @@ function vergleichVorbereiten() {
   $('v-regler').oninput = (e) => $('v-bild').style.setProperty('--teil', `${e.target.value}%`);
   zeichneVergleich();
 }
-ziehen($('v-bild'), () => {
+// Holger 20.12.: im Zoom liegt der Regler nicht mehr über dem Bild (iPhone: er schluckte jede Berührung);
+// Griff nahe der Trennlinie verschiebt die Linie, sonst das Bild – gleich für Maus und Finger
+const naheLinie = (e) => { const r = $('v-bild').getBoundingClientRect(); return Math.abs(e.clientX - r.left - r.width * $('v-regler').value / 100) < 24; };
+ziehen($('v-bild'), (e) => {
   if (v.z === 1) return null;
+  if (naheLinie(e)) {
+    const t0 = +$('v-regler').value;
+    return (dx) => { $('v-regler').value = Math.max(0, Math.min(100, t0 + dx * 100)); $('v-regler').dispatchEvent(new Event('input')); };
+  }
   const [d0x, d0y] = v.d, g = 1 - 1 / v.z;
   return (dx, dy) => { v.d = [Math.max(-g, Math.min(g, d0x - dx / v.z)), Math.max(-g, Math.min(g, d0y - dy / v.z))]; zeichneVergleich(); };
 });
 $('v-bild').addEventListener('pointermove', (e) => {
   if (e.buttons) return;
-  const r = $('v-bild').getBoundingClientRect(), nah = Math.abs(e.clientX - r.left - r.width * $('v-regler').value / 100) < 24;
-  $('v-regler').style.pointerEvents = v.z > 1 && !nah ? 'none' : '';
+  $('v-bild').style.cursor = v.z > 1 && naheLinie(e) ? 'ew-resize' : '';
 });
 function zeichneVergleich() {
   for (const [seite, i] of [['a', v.a], ['b', v.b]]) {
@@ -235,7 +241,6 @@ function zeichneVergleich() {
   }
   zoomKnopf($('v-zoom'), v.z);
   $('v-bild').toggleAttribute('data-zoom', v.z > 1);
-  if (v.z === 1) $('v-regler').style.pointerEvents = '';
   $('v-momente').replaceChildren(...L[v.a].l.momente.map((x, i) =>
     el('button', { class: 'chip', 'aria-pressed': String(i === v.m), onclick: () => { v.m = i; v.d = [0, 0]; zeichneVergleich(); } }, t(x.titel))));
 }
@@ -253,7 +258,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=0059ddd2').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=ede581c2').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
