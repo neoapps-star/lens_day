@@ -210,3 +210,15 @@ video { max-width: 100%; }
   .moment span { font-size: 13px; }
 }
 .karte__titel { font-size: 18px; white-space: nowrap; }   /* Symmetrie-Regel: längster Serienname („Cooke Panchro Classic“) passt bei 375–1280 px in eine Zeile */
+/* Holger 20.12.: Stills ⇄ Video im großen Fenster und im Vergleich; Player (Vimeo) nur im Videomodus, sonst leer */
+.film { position: absolute; inset: 0; pointer-events: none; }
+.film iframe { width: 100%; height: 100%; border: 0; display: block; }
+.sucher__bild[data-video] .film { pointer-events: auto; }   /* großes Fenster: Vimeo-Steuerung bedienbar */
+.sucher__bild[data-video] > img, .vergleich__bild[data-video] img { visibility: hidden; }
+.sucher__bild[data-video] .sucher__zoom:not(.sucher__modus), .vergleich__bild[data-video] #v-zoom { display: none; }
+.sucher__modus { right: auto; left: 12px; z-index: 2; }
+.sucher__bild[data-video] .sucher__modus { top: 12px; bottom: auto; }   /* unten liegt die Vimeo-Leiste */
+.sucher__bild[data-video] .sucher__pfeil { z-index: 2; }
+.vergleich__modus { left: 64px; }
+.vergleich__spiel { display: none; right: auto; left: 50%; translate: -50% 0; min-width: 56px; font-size: 18px; z-index: 2; }
+.vergleich__bild[data-video] .vergleich__spiel { display: block; }

@@ -29,7 +29,7 @@
 <link rel="alternate" hreflang="zh-Hans" href="https://lens-day.vercel.app/zh.html">
 <link rel="stylesheet" href="ui/tokens.css">
 <link rel="stylesheet" href="ui/marke.css">
-<link rel="stylesheet" href="seite.css?v=103e61d9">
+<link rel="stylesheet" href="seite.css?v=da28069e">
 <script defer src="/_vercel/insights/script.js"></script><!-- Holger 19.12.: Vercel Web Analytics, ohne Cookies -->
 </head>
 <body>
@@ -52,9 +52,11 @@
     <div class="sucher">
       <figure class="sucher__bild">
         <img id="bild" alt="">
+        <div class="film" id="film"></div>
         <button class="sucher__pfeil sucher__pfeil--zurueck" id="zurueck" aria-label="Previous moment" data-ta="zurueck">‹</button>
         <button class="sucher__pfeil sucher__pfeil--vor" id="vor" aria-label="Next moment" data-ta="vor">›</button>
         <button class="sucher__zoom" id="zoom" aria-pressed="false" data-tt="zoom" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
+        <button class="sucher__zoom sucher__modus" id="modus" aria-pressed="false" hidden>▶ Video</button>
       </figure>
       <div class="momente" id="momente" role="tablist" aria-label="Moments" data-ta="momente"></div>
     </div>
@@ -79,12 +81,15 @@
     </div>
     <figure class="vergleich__bild" id="v-bild">
       <img id="v-a" alt="">
-      <div class="vergleich__b"><img id="v-b" alt=""></div>
+      <div class="film" id="v-film-a"></div>
+      <div class="vergleich__b"><img id="v-b" alt=""><div class="film" id="v-film-b"></div></div>
       <div class="vergleich__linie" aria-hidden="true"></div>
       <span class="vergleich__schild" id="v-schild-a" aria-hidden="true"></span>
       <span class="vergleich__schild vergleich__schild--b" id="v-schild-b" aria-hidden="true"></span>
       <button class="sucher__zoom" id="v-zoom" aria-pressed="false" data-tt="zoom" title="Vergrößern: 100 → 200 → 400 %, Gesicht bleibt im Bild">100 %</button>
       <button class="sucher__zoom vergleich__tausch" id="v-tausch" data-tt="tauschen" data-ta="tauschen" title="Links und rechts tauschen" aria-label="Links und rechts tauschen">⇄</button>
+      <button class="sucher__zoom sucher__modus vergleich__modus" id="v-modus" aria-pressed="false">▶ Video</button>
+      <button class="sucher__zoom vergleich__spiel" id="v-spiel" aria-label="Play or pause both videos" data-ta="spielen">▶</button>
       <input type="range" id="v-regler" min="0" max="100" value="50" aria-label="Divider between left and right lens" data-ta="trennlinie">
     </figure>
     <div class="vergleich__wahl">
@@ -100,6 +105,6 @@
   <span data-t="fuss">Lens Day at KLT Rental.</span>
   <a href="rechtliches.html" style="color:inherit">Impressum · Datenschutz</a>
 </footer>
-<script src="seite.js?v=103e61d9"></script>
+<script src="seite.js?v=da28069e"></script>
 </body>
 </html>
