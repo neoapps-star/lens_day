@@ -1229,7 +1229,7 @@
        "cf_m": 0.38,
        "cf_ab_front": false,
        "gewicht_g": 670,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": 80
       },
       {
@@ -1237,7 +1237,7 @@
        "cf_m": 0.48,
        "cf_ab_front": false,
        "gewicht_g": 792,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": 80
       },
       {
@@ -1245,7 +1245,7 @@
        "cf_m": 0.48,
        "cf_ab_front": false,
        "gewicht_g": 760,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": 80
       },
       {
@@ -1253,7 +1253,7 @@
        "cf_m": null,
        "cf_ab_front": false,
        "gewicht_g": 785,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": 80
       },
       {
@@ -1261,7 +1261,7 @@
        "cf_m": 0.67,
        "cf_ab_front": false,
        "gewicht_g": 770,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": 80
       },
       {
@@ -1269,7 +1269,7 @@
        "cf_m": 1.0,
        "cf_ab_front": false,
        "gewicht_g": 800,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": 80
       }
      ]
@@ -1796,7 +1796,7 @@
        "cf_m": 0.28,
        "cf_ab_front": false,
        "gewicht_g": 1650,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       },
       {
@@ -1804,7 +1804,7 @@
        "cf_m": 0.28,
        "cf_ab_front": false,
        "gewicht_g": 1700,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       },
       {
@@ -1812,7 +1812,7 @@
        "cf_m": 0.35,
        "cf_ab_front": false,
        "gewicht_g": 1450,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       },
       {
@@ -1820,7 +1820,7 @@
        "cf_m": 0.45,
        "cf_ab_front": false,
        "gewicht_g": 1600,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       },
       {
@@ -1828,7 +1828,7 @@
        "cf_m": 0.65,
        "cf_ab_front": false,
        "gewicht_g": 1650,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       }
      ]
@@ -2048,7 +2048,7 @@
        "cf_m": 0.5,
        "cf_ab_front": false,
        "gewicht_g": 1270,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       },
       {
@@ -2056,7 +2056,7 @@
        "cf_m": 0.6,
        "cf_ab_front": false,
        "gewicht_g": 1170,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       },
       {
@@ -2064,7 +2064,7 @@
        "cf_m": 0.9,
        "cf_ab_front": false,
        "gewicht_g": 1410,
-       "filter": "M82x0.75",
+       "filter": "82 mm",
        "front_mm": 87
       }
      ]
@@ -2226,7 +2226,7 @@
        "cf_m": 0.25,
        "cf_ab_front": false,
        "gewicht_g": 2200,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": null
       },
       {
@@ -2234,7 +2234,7 @@
        "cf_m": 0.3,
        "cf_ab_front": false,
        "gewicht_g": 1900,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2242,7 +2242,7 @@
        "cf_m": 0.33,
        "cf_ab_front": false,
        "gewicht_g": 2000,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2250,7 +2250,7 @@
        "cf_m": 0.33,
        "cf_ab_front": false,
        "gewicht_g": 2100,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2258,7 +2258,7 @@
        "cf_m": 0.35,
        "cf_ab_front": false,
        "gewicht_g": 1900,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2266,7 +2266,7 @@
        "cf_m": 0.35,
        "cf_ab_front": false,
        "gewicht_g": 1500,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2274,7 +2274,7 @@
        "cf_m": 0.55,
        "cf_ab_front": false,
        "gewicht_g": 1400,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2282,7 +2282,7 @@
        "cf_m": 0.33,
        "cf_ab_front": false,
        "gewicht_g": 2800,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2290,7 +2290,7 @@
        "cf_m": 0.8,
        "cf_ab_front": false,
        "gewicht_g": 1800,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2298,7 +2298,7 @@
        "cf_m": 0.95,
        "cf_ab_front": false,
        "gewicht_g": 1800,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2306,7 +2306,7 @@
        "cf_m": 0.85,
        "cf_ab_front": false,
        "gewicht_g": 2100,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       },
       {
@@ -2314,7 +2314,7 @@
        "cf_m": 1.1,
        "cf_ab_front": false,
        "gewicht_g": 2100,
-       "filter": "M105x0.75",
+       "filter": "105 mm",
        "front_mm": 110
       }
      ]
@@ -2536,7 +2536,7 @@
        "cf_m": null,
        "cf_ab_front": true,
        "gewicht_g": 688,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": 82
       },
       {
@@ -2544,7 +2544,7 @@
        "cf_m": 0.25,
        "cf_ab_front": false,
        "gewicht_g": 575,
-       "filter": "M58x0.75",
+       "filter": "58 mm",
        "front_mm": 64
       },
       {
@@ -2552,7 +2552,7 @@
        "cf_m": 0.35,
        "cf_ab_front": false,
        "gewicht_g": 520,
-       "filter": "M58x0.75",
+       "filter": "58 mm",
        "front_mm": 64
       },
       {
@@ -2560,7 +2560,7 @@
        "cf_m": 0.5,
        "cf_ab_front": false,
        "gewicht_g": 500,
-       "filter": "M58x0.75",
+       "filter": "58 mm",
        "front_mm": 64
       },
       {
@@ -2568,7 +2568,7 @@
        "cf_m": 0.8,
        "cf_ab_front": false,
        "gewicht_g": 520,
-       "filter": "M58x0.75",
+       "filter": "58 mm",
        "front_mm": 64
       },
       {
@@ -2576,7 +2576,7 @@
        "cf_m": 0.8,
        "cf_ab_front": false,
        "gewicht_g": 690,
-       "filter": "M77x0.75",
+       "filter": "77 mm",
        "front_mm": null
       }
      ]
@@ -3031,7 +3031,7 @@
        "cf_m": 0.6,
        "cf_ab_front": false,
        "gewicht_g": 1520,
-       "filter": "M86x0.75",
+       "filter": "86 mm",
        "front_mm": 95
       }
      ]
@@ -4335,7 +4335,7 @@
        "cf_m": 0.16,
        "cf_ab_front": false,
        "gewicht_g": 490,
-       "filter": "M62x0.75",
+       "filter": "62 mm",
        "front_mm": 67
       },
       {
@@ -4343,7 +4343,7 @@
        "cf_m": 0.23,
        "cf_ab_front": false,
        "gewicht_g": 491,
-       "filter": "M62x0.75",
+       "filter": "62 mm",
        "front_mm": 67
       },
       {
@@ -4351,7 +4351,7 @@
        "cf_m": 0.4,
        "cf_ab_front": false,
        "gewicht_g": 395,
-       "filter": "M62x0.75",
+       "filter": "62 mm",
        "front_mm": 67
       },
       {
@@ -4359,7 +4359,7 @@
        "cf_m": 0.45,
        "cf_ab_front": false,
        "gewicht_g": 402,
-       "filter": "M62x0.75",
+       "filter": "62 mm",
        "front_mm": 67
       },
       {
@@ -4367,7 +4367,7 @@
        "cf_m": 0.45,
        "cf_ab_front": false,
        "gewicht_g": 369,
-       "filter": "M62x0.75",
+       "filter": "62 mm",
        "front_mm": 67
       },
       {
@@ -4375,7 +4375,7 @@
        "cf_m": 0.55,
        "cf_ab_front": false,
        "gewicht_g": null,
-       "filter": "M67x0.75",
+       "filter": "67 mm",
        "front_mm": null
       },
       {
@@ -4383,7 +4383,7 @@
        "cf_m": 0.85,
        "cf_ab_front": false,
        "gewicht_g": 477,
-       "filter": "M67x0.75",
+       "filter": "67 mm",
        "front_mm": null
       }
      ]
