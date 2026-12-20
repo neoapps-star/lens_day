@@ -104,7 +104,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .vergleich__bild img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .vergleich__b { position: absolute; inset: 0; overflow: clip; clip-path: inset(0 0 0 var(--teil)); }
 .vergleich__bild img { transition: transform .35s ease; }
-.vergleich__bild .sucher__zoom { z-index: 2; } /* über dem unsichtbaren Regler, sonst nicht antippbar */
+.vergleich__bild .sucher__zoom { z-index: 2; }
+.vergleich__tausch { right: auto; left: 12px; min-width: 44px; font-size: 20px; line-height: 1; } /* Holger 20.12.: Seiten tauschen, Gegenstück zum Zoom */ /* über dem unsichtbaren Regler, sonst nicht antippbar */
 .vergleich__linie { position: absolute; top: 0; bottom: 0; left: var(--teil); width: 2px; translate: -1px 0; background: var(--marke-teal); pointer-events: none; }
 .vergleich__linie::after { content: '‹ ›'; position: absolute; top: 50%; left: 50%; translate: -50% -50%; display: grid; place-items: center;
   width: 48px; height: 48px; border-radius: 999px; background: var(--karte-flaeche); border: 2px solid var(--marke-teal); font-size: 17px; }
