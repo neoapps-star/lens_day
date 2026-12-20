@@ -25,7 +25,7 @@
       "momente": [
        {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/02_ARRI_Enso_24mm_T2.1_2.jpg",
@@ -81,7 +81,7 @@
       "momente": [
        {
         "bild": "bilder/02_ARRI_Enso_47mm_T2.1_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/02_ARRI_Enso_47mm_T2.1_2.jpg",
@@ -283,7 +283,7 @@
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/03_ARRI_Signature-Prime_25mm_T1.8_2.jpg",
@@ -339,7 +339,7 @@
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/03_ARRI_Signature-Prime_35mm_T1.8_2.jpg",
@@ -395,7 +395,7 @@
       "momente": [
        {
         "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/03_ARRI_Signature-Prime_50mm_T1.8_2.jpg",
@@ -624,7 +624,7 @@
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/04_Atlas_Mercury_36mm_T2.2_2.jpg",
@@ -680,7 +680,7 @@
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/04_Atlas_Mercury_42mm_T2.2_2.jpg",
@@ -736,7 +736,7 @@
       "momente": [
        {
         "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/04_Atlas_Mercury_54mm_T2.2_2.jpg",
@@ -907,7 +907,7 @@
       "momente": [
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/05_Blazar_Mantis_25mm_T2.4_2.jpg",
@@ -963,7 +963,7 @@
       "momente": [
        {
         "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/05_Blazar_Mantis_35mm_T2.0_2.jpg",
@@ -1019,7 +1019,7 @@
       "momente": [
        {
         "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/05_Blazar_Mantis_50mm_T2.0_2.jpg",
@@ -1075,7 +1075,7 @@
       "momente": [
        {
         "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/05_Blazar_Mantis_75mm_T2.0_2.jpg",
@@ -1221,7 +1221,7 @@
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_33mm_T1.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/06_Blazar_Remus_33mm_T1.8_2.jpg",
@@ -1277,7 +1277,7 @@
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_45mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/06_Blazar_Remus_45mm_T2.0_2.jpg",
@@ -1333,7 +1333,7 @@
       "momente": [
        {
         "bild": "bilder/06_Blazar_Remus_65mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/06_Blazar_Remus_65mm_T2.0_2.jpg",
@@ -1494,7 +1494,7 @@
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/01_Cooke_S4FF_25mm_T2.0_2.jpg",
@@ -1550,7 +1550,7 @@
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/01_Cooke_S4FF_35mm_T2.0_2.jpg",
@@ -1606,7 +1606,7 @@
       "momente": [
        {
         "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/01_Cooke_S4FF_50mm_T2.0_2.jpg",
@@ -1740,7 +1740,7 @@
       "momente": [
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/08_Cooke_AP3_35mm_T2.4_2.jpg",
@@ -1796,7 +1796,7 @@
       "momente": [
        {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/08_Cooke_AP3_50mm_T2.4_2.jpg",
@@ -1852,7 +1852,7 @@
       "momente": [
        {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/08_Cooke_AP3_85mm_T2.4_2.jpg",
@@ -1962,7 +1962,7 @@
       "momente": [
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_25mm_T2.2_2.jpg",
@@ -2018,7 +2018,7 @@
       "momente": [
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/09_Cooke_Panchro-Classic_32mm_T2.2_2.jpg",
@@ -2201,7 +2201,7 @@
       "momente": [
        {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/10_Cooke_SP3_25mm_T2.4_2.jpg",
@@ -2257,7 +2257,7 @@
       "momente": [
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/10_Cooke_SP3_32mm_T2.4_2.jpg",
@@ -2313,7 +2313,7 @@
       "momente": [
        {
         "bild": "bilder/10_Cooke_SP3_50mm_T2.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/10_Cooke_SP3_50mm_T2.4_2.jpg",
@@ -2455,7 +2455,7 @@
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_25mm_T2.6_2.jpg",
@@ -2511,7 +2511,7 @@
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_35mm_T2.6_2.jpg",
@@ -2567,7 +2567,7 @@
       "momente": [
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/11_DZO_Arles-Zoom-25-75_50mm_T2.6_2.jpg",
@@ -2663,7 +2663,7 @@
       "momente": [
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_25mm_T2.8_2.jpg",
@@ -2719,7 +2719,7 @@
       "momente": [
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_35mm_T2.8_2.jpg",
@@ -2775,7 +2775,7 @@
       "momente": [
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/12_DZO_Pictor-Zoom-20-55_50mm_T2.8_2.jpg",
@@ -2870,7 +2870,7 @@
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/13_DZO_Vespid-2_24mm_T1.9_2.jpg",
@@ -2926,7 +2926,7 @@
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/13_DZO_Vespid-2_35mm_T1.9_2.jpg",
@@ -2982,7 +2982,7 @@
       "momente": [
        {
         "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/13_DZO_Vespid-2_50mm_T1.9_2.jpg",
@@ -3126,7 +3126,7 @@
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/14_Elysas_Muse-Prime_25mm_T1.8_2.jpg",
@@ -3182,7 +3182,7 @@
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/14_Elysas_Muse-Prime_32mm_T1.8_2.jpg",
@@ -3238,7 +3238,7 @@
       "momente": [
        {
         "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/14_Elysas_Muse-Prime_40mm_T1.8_2.jpg",
@@ -3388,7 +3388,7 @@
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/17_PS-Leica_R_28mm_T2.8_2.jpg",
@@ -3444,7 +3444,7 @@
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/17_PS-Leica_R_35mm_T1.6_2.jpg",
@@ -3500,7 +3500,7 @@
       "momente": [
        {
         "bild": "bilder/17_PS-Leica_R_50mm_T1.6_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/17_PS-Leica_R_50mm_T1.6_2.jpg",
@@ -3617,7 +3617,7 @@
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/18_Richard-Gale_Clavius_28mm_T2_2.jpg",
@@ -3673,7 +3673,7 @@
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/18_Richard-Gale_Clavius_38mm_T2_2.jpg",
@@ -3729,7 +3729,7 @@
       "momente": [
        {
         "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/18_Richard-Gale_Clavius_58mm_T2_2.jpg",
@@ -3856,7 +3856,7 @@
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_28mm_T1.5_2.jpg",
@@ -3912,7 +3912,7 @@
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_35mm_T1.5_2.jpg",
@@ -3968,7 +3968,7 @@
       "momente": [
        {
         "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/19_Thypoch_Simera-C_50mm_T1.5_2.jpg",
@@ -4122,7 +4122,7 @@
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_27mm_T1.9_2.jpg",
@@ -4178,7 +4178,7 @@
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_37mm_T1.9_2.jpg",
@@ -4234,7 +4234,7 @@
       "momente": [
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/20_Tribe7_Blackwing-T_47mm_T1.9_2.jpg",
@@ -4407,7 +4407,7 @@
       "momente": [
        {
         "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/07_Canon_Zero-FD_24mm_T1.6_2.jpg",
@@ -4463,7 +4463,7 @@
       "momente": [
        {
         "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/07_Canon_Zero-FD_55mm_T1.4_2.jpg",
@@ -4568,7 +4568,7 @@
       "momente": [
        {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/15_Mamiya_Zero_48mm_T1.7_2.jpg",
@@ -4661,7 +4661,7 @@
       "momente": [
        {
         "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_1.jpg",
-        "titel": "Offene Blende"
+        "titel": "Offen"
        },
        {
         "bild": "bilder/16_Minolta_Zero-AF_35mm_T1.6_2.jpg",
