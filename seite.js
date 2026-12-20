@@ -317,7 +317,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=51ad0a7f').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=8adbd111').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
