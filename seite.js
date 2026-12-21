@@ -40,7 +40,10 @@ const aktuell = () => {
   return { h, s, l, m: l.momente[z.m] };
 };
 // Holger 20.12.: Momente über die Bildnummer (_2 = T2.8, _10 = Fokus ∞) zuordnen, nicht über die Stelle – nicht jede Linse hat jeden Moment
-const nr = (m) => m.bild.match(/_(\d+)\.jpg$/)[1] + (m.titel === 'Close-Focus T2.8' ? 'cf' : '');   // Close-Focus T2.8 ist kein echtes T2.8
+const nr = (m) => m.nr || m.bild.match(/_(\d+)\.jpg$/)[1] + (m.titel === 'Close-Focus T2.8' ? 'cf' : '');   // Close-Focus T2.8 ist kein echtes T2.8
+// Holger 21.12.: Linse ist offen T2.8 und hat kein eigenes T2.8-Bild → im Vergleich gilt ihr Offen-Bild zusätzlich als „T2.8“
+const mom = (l) => l.blende !== 'T2.8' || l.momente.some((m) => nr(m) === '2') ? l.momente
+  : l.momente.flatMap((m) => (nr(m) === '1' ? [m, { ...m, titel: 'T2.8', nr: '2' }] : [m]));
 const gleicherMoment = (alt, l, i) => { const j = l.momente.findIndex((m) => nr(m) === nr(alt)); return j >= 0 ? j : Math.min(Math.max(i - 1, 0), l.momente.length - 1); };
 const hashSetzen = () => {
   const { h, s, l } = aktuell();
@@ -251,7 +254,7 @@ function vergleichVideo() {
   const A = L[v.a].l, B = L[v.b].l, an = !!(v.vid && vidId(A) && vidId(B));
   modusKnopf($('v-modus'), an); $('v-bild').toggleAttribute('data-video', an);
   if (!an) { if (VP) { $('v-film-a').replaceChildren(); $('v-film-b').replaceChildren(); VP = null; } return; }
-  const ma = A.momente[v.m], mb = B.momente.find((x) => nr(x) === nr(ma)), neu = !VP || VP.la !== A || VP.lb !== B;
+  const ma = mom(A)[v.m], mb = mom(B).find((x) => nr(x) === nr(ma)), neu = !VP || VP.la !== A || VP.lb !== B;
   if (neu) {
     VP = { la: A, lb: B, a: spieler($('v-film-a'), A, `${u('links')}: ${A.brennweite}`, '&autoplay=0&controls=0'), b: spieler($('v-film-b'), B, `${u('rechts')}: ${B.brennweite}`, '&autoplay=0&controls=0&muted=1') };
     koppeln(VP);
@@ -285,7 +288,7 @@ let L = [], v = { a: 0, b: 0, m: 2, z: 1, d: [0, 0], eigen: false, vid: false };
 // nächste Brennweite (Gleichstand: die kürzere); ist oben schon diese Serie gewählt, eine andere Brennweite davon
 function vergleichKoppeln() {
   const { s, l } = aktuell(), mm = (x) => parseFloat(x.brennweite), ab = (x) => Math.abs(mm(x.l) - mm(l));
-  v.a = L.findIndex((x) => x.l === l); v.m = z.m;
+  v.a = L.findIndex((x) => x.l === l); v.m = mom(l).indexOf(l.momente[z.m]);
   if (!v.eigen) {
     const serie = s.bauart === 'Anamorphotisch' ? 'Mantis' : 'Signature Prime';
     const k = L.filter((x) => x.s.serie === serie && x.l !== l).sort((p, q) => ab(p) - ab(q) || mm(p.l) - mm(q.l))[0];
@@ -366,10 +369,10 @@ $('v-bild').addEventListener('pointermove', (e) => {
 });
 function zeichneVergleich() {
   // nur Momente, die beide Linsen haben („T2.8“ und „Fokus ∞“ fehlen bei manchen); fehlt der gewählte, der davor
-  const A = L[v.a].l, B = L[v.b].l, gem = A.momente.flatMap((m, i) => (B.momente.some((x) => nr(x) === nr(m)) ? [i] : []));
+  const A = L[v.a].l, B = L[v.b].l, gem = mom(A).flatMap((m, i) => (mom(B).some((x) => nr(x) === nr(m)) ? [i] : []));
   if (!gem.includes(v.m)) v.m = gem.findLast((i) => i < v.m) ?? gem[0];
   for (const [seite, i] of [['a', v.a], ['b', v.b]]) {
-    const { h, s, l } = L[i], m = l.momente.find((x) => nr(x) === nr(A.momente[v.m]));
+    const { h, s, l } = L[i], m = mom(l).find((x) => nr(x) === nr(mom(A)[v.m]));
     bildSetzen($(`v-${seite}`), m.bild, v.z);
     const [gx, gy] = grundMitte(l, m);
     $(`v-${seite}`).style.transform = zoomForm(l, v.z, m, [gx + v.d[0], gy + v.d[1]]);
@@ -379,7 +382,7 @@ function zeichneVergleich() {
   zoomKnopf($('v-zoom'), v.z);
   $('v-bild').toggleAttribute('data-zoom', v.z > 1);
   $('v-momente').replaceChildren(...gem.map((i) =>
-    el('button', { class: 'chip', 'aria-pressed': String(i === v.m), onclick: () => { v.m = i; v.d = [0, 0]; zeichneVergleich(); } }, t(A.momente[i].titel))));
+    el('button', { class: 'chip', 'aria-pressed': String(i === v.m), onclick: () => { v.m = i; v.d = [0, 0]; zeichneVergleich(); } }, t(mom(A)[i].titel))));
   vergleichVideo();
 }
 
@@ -396,7 +399,7 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'ArrowLeft') schritt(-1);
 });
 
-fetch('daten.json?v=3251c8bb').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
+fetch('daten.json?v=86389e15').then((r) => r.json()).then((d) => { D = d; hashLesen(); alles(); vergleichVorbereiten(); })
   .catch(() => { $('titel').textContent = u('nicht_geladen'); });
 // geteilte Links und Zurück-Taste (replaceState löst kein hashchange aus, also keine Schleife)
 addEventListener('hashchange', () => { if (D) { hashLesen(); alles(); } });
