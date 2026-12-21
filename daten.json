@@ -3150,11 +3150,11 @@
    {
     "id": "pictor-zoom-20-55",
     "marke": "DZO",
-    "serie": "Pictor Zoom 20-55",
+    "serie": "Pictor Zoom 20-55 S35",
     "linsen": [
      {
       "id": "25mm",
-      "brennweite": "25mm",
+      "brennweite": "25mm · 120% Crop",
       "blende": "T2.8",
       "clip": "C039",
       "gesicht": [
@@ -3225,7 +3225,7 @@
      },
      {
       "id": "35mm",
-      "brennweite": "35mm",
+      "brennweite": "35mm · 115% Crop",
       "blende": "T2.8",
       "clip": "C040",
       "gesicht": [
@@ -3293,7 +3293,7 @@
      },
      {
       "id": "50mm",
-      "brennweite": "50mm",
+      "brennweite": "50mm · 110% Crop",
       "blende": "T2.8",
       "clip": "C041",
       "gesicht": [
